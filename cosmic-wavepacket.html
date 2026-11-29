@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive CERM explainer by Salman Akhtar: Fourier wavepackets, quantum clock–curvature uncertainty, finite-volume averaging, and Chronos history.">
+  <meta name="author" content="Salman Akhtar">
+  <meta name="theme-color" content="#0a101d">
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/cosmic-wavepacket.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Cosmic Wavepacket — CERM">
+  <meta property="og:description" content="Why proto-time and curvature form a quantum pair. Explore five interactive demonstrations.">
+  <meta property="og:url" content="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/cosmic-wavepacket.html">
+  <meta name="twitter:card" content="summary">
+
+  <title>The Cosmic Wavepacket: Why Proto-Time and Curvature Form a Quantum Pair</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.css">
+
+  <style>
+    :root {
+      color-scheme: dark;
+
+      /* Page and surfaces: Prussian midnight steps */
+      --background: #0a101d;
+      --surface-container-low: #0e1626;
+      --surface-container: #111b2e;
+      --surface-container-high: #17243c;
+
+      /* Text */
+      --on-surface: #f2ece1;
+      --on-surface-variant: #9ba8bf;
+
+      /* Borders */
+      --outline: #384d73;
+      --outline-variant: #21304d;
+
+      /* Accents */
+      --primary: #dfaa5b;
+      --on-primary: #0a101d;
+      --primary-container: #2b261c;
+      --on-primary-container: #f5dcb0;
+      --secondary: #687a99;
+      --tertiary: #7cc4e8;
+      --error: #f27474;
+      --on-error: #1a0606;
+
+      /* Data series, in order of use */
+      --data-1: #dfaa5b;
+      --data-2: #7cc4e8;
+      --data-3: #52d19c;
+      --data-4: #e07a5f;
+      --data-context: #4a5d80;
+
+      /* Fonts */
+      --font-headline: 'EB Garamond', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'JetBrains Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --hairline: 1px solid var(--outline-variant);
+      --hairline-strong: 1px solid var(--outline);
+      --panel-highlight: inset 0 1px 0 rgba(242, 236, 225, 0.05);
+      --brass-glow: radial-gradient(circle at 88% 12%, rgba(223, 170, 91, 0.08), transparent 45%);
+      --heading-tracking: -0.015em;
+      --label-tracking: 0.06em;
+      --sky-tint: color-mix(in srgb, var(--tertiary) 12%, transparent);
+      --brass-tint: color-mix(in srgb, var(--primary) 14%, transparent);
+      --mint-tint: color-mix(in srgb, var(--data-3) 12%, transparent);
+      --coral-tint: color-mix(in srgb, var(--data-4) 14%, transparent);
+      --sky-border: 1px solid color-mix(in srgb, var(--tertiary) 35%, transparent);
+      --brass-border: 1px solid color-mix(in srgb, var(--primary) 38%, transparent);
+      --mint-border: 1px solid color-mix(in srgb, var(--data-3) 35%, transparent);
+      --coral-border: 1px solid color-mix(in srgb, var(--data-4) 38%, transparent);
+
+      /* Shared tokens */
+      --positive: #52d19c;
+      --warning: #dfaa5b;
+      --focus: #dfaa5b;
+
+      /* Narrative type scale */
+      --display-size: clamp(2.5rem, 1.45rem + 4vw, 4.5rem);
+      --headline-size: clamp(1.75rem, 1.25rem + 1.9vw, 2.5rem);
+      --subhead-size: clamp(1.2rem, 1.08rem + 0.5vw, 1.45rem);
+      --body-size: clamp(1.0625rem, 1rem + 0.22vw, 1.15rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page-shell {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 var(--space-lg) var(--space-3xl);
+    }
+    .page-shell * { min-width: 0; }
+
+    /* Hero Observatory Header */
+    .hero-header {
+      background-color: var(--background);
+      background-image: var(--brass-glow);
+      border-bottom: var(--hairline);
+      padding: var(--space-2xl) 0 var(--space-xl);
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 var(--space-lg);
+    }
+    .coord-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--tertiary);
+      margin: 0 0 var(--space-sm);
+    }
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.06;
+      color: var(--on-surface);
+      margin: 0;
+      max-width: 18ch;
+    }
+    .title em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--primary);
+    }
+    .deck-brass {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--primary);
+      margin: var(--space-md) 0 0;
+    }
+    .hero-lede {
+      margin: var(--space-lg) 0 0;
+      max-width: 64ch;
+      color: var(--on-surface-variant);
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.22rem);
+      line-height: 1.65;
+    }
+    .hero-lede strong {
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+
+    /* Chapter Jump Navigation Strip */
+    .chapter-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-xl);
+      padding-top: var(--space-lg);
+      border-top: var(--hairline);
+    }
+    .chapter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+    }
+    .chapter-pill:hover {
+      background: var(--surface-container-high);
+      color: var(--on-surface);
+      border-color: var(--outline);
+    }
+    .chapter-pill:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .chapter-pill .pill-num {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* Narrative Chapters */
+    .chapter {
+      padding: var(--space-2xl) 0 0;
+      border-top: var(--hairline);
+      margin-top: var(--space-2xl);
+    }
+    .chapter:first-of-type {
+      border-top: none;
+      margin-top: var(--space-xl);
+    }
+    .chapter-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-md);
+      margin-bottom: var(--space-sm);
+    }
+    .chapter-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+    .badge {
+      background: var(--sky-tint);
+      color: var(--tertiary);
+      border: var(--sky-border);
+      border-radius: var(--rounded);
+      padding: var(--space-xs) var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+    }
+    .badge-brass {
+      background: var(--brass-tint);
+      color: var(--primary);
+      border: var(--brass-border);
+    }
+    .badge-mint {
+      background: var(--mint-tint);
+      color: var(--data-3);
+      border: var(--mint-border);
+    }
+    .badge-coral {
+      background: var(--coral-tint);
+      color: var(--data-4);
+      border: var(--coral-border);
+    }
+
+    .chapter-title {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--headline-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.12;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-lg);
+      max-width: 28ch;
+    }
+    .chapter-title em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--primary);
+    }
+
+    /* Prose + Equation Step Columns */
+    .narrative-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-xl);
+      align-items: start;
+      margin-bottom: var(--space-xl);
+    }
+    .prose {
+      max-width: 65ch;
+      color: var(--on-surface);
+    }
+    .prose p {
+      margin: 0 0 var(--space-md);
+    }
+    .prose p:last-child {
+      margin-bottom: 0;
+    }
+    .prose strong {
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+    .hl-brass {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .hl-sky {
+      color: var(--tertiary);
+      font-weight: 600;
+    }
+
+    /* Step-by-Step Math Card */
+    .panel {
+      background: var(--surface-container);
+      border: var(--hairline);
+      box-shadow: var(--panel-highlight);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .math-derivation {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .math-step {
+      padding-bottom: var(--space-md);
+      border-bottom: var(--hairline);
+    }
+    .math-step:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .math-step-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--tertiary);
+      margin-bottom: var(--space-xs);
+    }
+    .math-step-desc {
+      font-size: 0.94rem;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-sm);
+    }
+    .math-block {
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      overflow-x: auto;
+      text-align: center;
+      color: var(--on-surface);
+    }
+    .katex { font-size: 1.05em; }
+    .katex-display { margin: 0.35em 0 !important; }
+
+    /* Interactive Observatory Panels */
+    .lab-panel {
+      background: var(--surface-container);
+      border: var(--hairline);
+      box-shadow: var(--panel-highlight);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .lab-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      margin-bottom: var(--space-lg);
+      border-bottom: var(--hairline);
+    }
+    .lab-title {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .lab-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    /* Recessed Canvas Well */
+    .observation-well {
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      font-family: var(--font-label);
+      color: var(--on-surface);
+    }
+    .canvas-wrap {
+      position: relative;
+      width: 100%;
+      min-height: 360px;
+    }
+    .canvas-wrap.canvas-tall {
+      min-height: 390px;
+    }
+    .synthesis-panel {
+      margin-top: var(--space-xl);
+    }
+    .synthesis-eyebrow {
+      margin-bottom: var(--space-xs);
+    }
+    .canvas-wrap canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .canvas-caption {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-top: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: var(--hairline);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .legend-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .legend-swatch {
+      display: inline-block;
+      width: 12px;
+      height: 3px;
+      border-radius: 1px;
+    }
+    .swatch-brass { background-color: var(--data-1); }
+    .swatch-sky { background-color: var(--data-2); }
+    .swatch-mint { background-color: var(--data-3); }
+    .swatch-coral { background-color: var(--data-4); }
+
+    /* Telemetry & Controls Rail */
+    .rail {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .control-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .control-val {
+      color: var(--primary);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      background: var(--background);
+      border: var(--hairline-strong);
+      border-radius: var(--rounded-full);
+      margin: var(--space-sm) 0;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid var(--background);
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out);
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid var(--background);
+      cursor: pointer;
+    }
+    input[type="range"]:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 4px;
+    }
+    .range-endpoints {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: end;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+    }
+    .btn:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+    }
+    .btn-primary:hover {
+      background: var(--on-primary-container);
+      border-color: var(--on-primary-container);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--on-surface);
+      border: var(--hairline-strong);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container-high);
+      border-color: var(--tertiary);
+    }
+    .btn-secondary[aria-pressed="true"] {
+      background: var(--brass-tint);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-sm {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      font-size: 0.75rem;
+    }
+
+    /* Telemetry Readouts */
+    .telemetry-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .metric-tile {
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .metric-label {
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .metric-value {
+      font-family: var(--font-label);
+      font-size: 1.05rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+    .metric-value.accent-brass { color: var(--primary); }
+    .metric-value.accent-sky { color: var(--tertiary); }
+    .metric-value.accent-mint { color: var(--data-3); }
+    .metric-value.accent-coral { color: var(--data-4); }
+
+    .note-box {
+      background: var(--surface-container-low);
+      border-left: 2px solid var(--primary);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.92rem;
+      color: var(--on-surface-variant);
+    }
+    .note-box strong {
+      color: var(--on-surface);
+    }
+    .note-box.sky-accent {
+      border-left-color: var(--tertiary);
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: var(--space-lg);
+    }
+    table.atlas-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    table.atlas-table th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--tertiary);
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--hairline-strong);
+    }
+    table.atlas-table td {
+      padding: var(--space-md);
+      border-bottom: var(--hairline);
+      vertical-align: top;
+      color: var(--on-surface-variant);
+    }
+    table.atlas-table td:first-child {
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+    table.atlas-table td.mono-cell {
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+      color: var(--primary);
+    }
+
+    /* Mode Toggle Segmented Switch */
+    .segmented {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    /* Footer / Sources Attribution */
+    .atlas-footer {
+      margin-top: var(--space-2xl);
+      padding-top: var(--space-xl);
+      border-top: var(--hairline-strong);
+      color: var(--on-surface-variant);
+      font-size: 0.9rem;
+    }
+    .atlas-footer h3 {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+    .source-list {
+      list-style: none;
+      padding: 0;
+      margin: var(--space-md) 0 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-sm) var(--space-lg);
+    }
+    .source-list li {
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      color: var(--on-surface-variant);
+      padding: var(--space-xs) 0;
+      border-bottom: var(--hairline);
+    }
+    .source-list li strong {
+      color: var(--tertiary);
+      font-weight: 500;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .narrative-split,
+      .lab-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .page-shell {
+        padding: 0 var(--space-md) var(--space-2xl);
+      }
+      .hero-inner {
+        padding: 0 var(--space-md);
+      }
+      .panel, .lab-panel {
+        padding: var(--space-md);
+      }
+      .telemetry-grid,
+      .segmented {
+        grid-template-columns: 1fr;
+      }
+      .canvas-wrap {
+        min-height: 300px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    a { color: var(--tertiary); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+    .site-nav { display:flex; flex-wrap:wrap; gap:1rem 1.5rem; align-items:center; margin-bottom:2rem; font-size:.95rem; }
+    .site-nav .brand { color:var(--on-surface); font-weight:700; letter-spacing:.12em; margin-right:auto; }
+    .chapter-pill { text-decoration:none; font-size:.875rem; }
+    .skip-link { position:absolute; top:-6rem; left:1rem; padding:.8rem; background:var(--surface-container); z-index:10; }
+    .skip-link:focus { top:1rem; }
+    .control-label,.metric-label,.range-endpoints,.legend-item,.source-list li { font-size:.875rem; }
+    .control-label { flex-wrap:wrap; gap:.4rem; }
+    .control-label,.metric-label,.range-endpoints,.legend-item,.badge,.canvas-caption { text-transform:none; letter-spacing:.02em; }
+    .range-endpoints { gap:1rem; }
+    .range-endpoints > span { max-width:47%; }
+    .range-endpoints > span:last-child { text-align:right; }
+    .coord-label,.chapter-tag,.badge,.math-step-label { font-size:.875rem; }
+    .metric-value { overflow-wrap:anywhere; }
+    .canvas-wrap { height:390px; }
+    .canvas-wrap.canvas-tall { height:420px; }
+    .canvas-wrap canvas { position:absolute; inset:0; }
+    .math-block:focus-visible { outline:2px solid var(--focus); outline-offset:3px; }
+    .source-list { line-height:1.7; }
+    .source-list li { padding:.7rem 0; }
+    .byline { font-size:.9rem; color:var(--on-surface-variant); margin-top:1.3rem; }
+    .noscript-note { padding:1rem; border:var(--hairline); margin-top:1.5rem; }
+    @media (max-width: 640px) {
+      .site-nav { gap:.7rem 1rem; font-size:.875rem; }
+      .canvas-wrap,.canvas-wrap.canvas-tall { height:420px; }
+      .lab-grid { gap:1.2rem; }
+      .lab-panel { padding:.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="hero-header">
+    <div class="hero-inner">
+      <nav class="site-nav" aria-label="Site navigation"><a class="brand" href="index.html">Ω CERM</a><a href="index.html#papers">The papers</a><a href="index.html#explorers">Interactive</a><a href="index.html#videos">Videos</a></nav>
+
+      <p class="coord-label">Observatory Atlas · Conformal Emergent Reality Model</p>
+      <h1 class="title">The Cosmic <em>Wavepacket</em></h1>
+      <p class="deck-brass">Why Proto-Time and Curvature Form a Quantum Pair</p>
+      <p class="hero-lede">
+        A short sound needs a broad spectrum. A sharply localized particle needs a broad range of momenta. In the <strong>Conformal Emergent Reality Model (CERM)</strong>, a related quantum trade-off connects an internal geometric clock with curvature. Follow the mathematics from a musical tone to the proposal that <strong>geometry supplies its own clock</strong>.
+      </p>
+
+      <p class="byline">Salman Akhtar · Interactive explainer · Updated November 29, 2026</p>
+      <nav class="chapter-nav" aria-label="Explainer chapters">
+        <a class="chapter-pill" href="#ch-1"><span class="pill-num">I</span> Acoustic Trade-Off</a>
+        <a class="chapter-pill" href="#ch-2"><span class="pill-num">II</span> Heisenberg Waves</a>
+        <a class="chapter-pill" href="#ch-3"><span class="pill-num">III</span> The Geometric Clock</a>
+        <a class="chapter-pill" href="#ch-4"><span class="pill-num">IV</span> Measurement Volume</a>
+        <a class="chapter-pill" href="#ch-5"><span class="pill-num">V</span> Records &amp; Chronos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell" id="main-content">
+    <noscript><p class="noscript-note">The article and equations are available below. Enable JavaScript to render mathematical notation and use the interactive plots and audio.</p></noscript>
+
+    <!-- CHAPTER I: ACOUSTICS & FOURIER BANDWIDTH -->
+    <section id="ch-1" class="chapter" aria-labelledby="ch-1-title">
+      <div class="chapter-meta">
+        <span class="chapter-tag">Chapter I · Acoustics &amp; Signal Processing</span>
+        <span class="badge">Fourier Conjugate Pair (t, &omega;)</span>
+      </div>
+      <h2 id="ch-1-title" class="chapter-title">A pure note cannot have a <em>sharp</em> beginning</h2>
+
+      <div class="narrative-split">
+        <div class="prose">
+<p>Strike a 440 Hz tuning fork and let it ring. You hear a well-defined pitch because the sound persists for many cycles. A real fork has an onset, decay, and finite bandwidth. The perfectly pure tone is its ideal limit: one frequency extending without beginning or end.</p>
+          <p>Now snap your fingers. The brief pressure pulse contains a broad mixture of frequencies. Building a sharply localized pulse requires those components to reinforce one another near the snap and cancel elsewhere. Shorten the pulse, and its spectrum must broaden.</p>
+          <p>This is the <strong>Fourier uncertainty relation</strong>. For a finite-energy signal with finite variances, the duration and spectral spread cannot both be arbitrarily small. Here the spreads are standard deviations calculated from the normalized intensities \(|s(t)|^2\) and \(|\tilde s(\omega)|^2\).</p>
+        </div>
+
+        <aside class="panel math-derivation" aria-label="Classical Fourier uncertainty">
+<div class="math-step">
+            <div class="math-step-label">Step 1 · Fourier Transform</div>
+            <p class="math-step-desc">The Fourier transform resolves a time signal into its angular-frequency components:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$\tilde{s}(\omega) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} s(t)\, e^{-i\omega t}\,dt$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">Step 2 · Duration and Bandwidth</div>
+            <p class="math-step-desc">With \(\omega=2\pi f\), the standard deviations obey the bound below. An unchirped complex Gaussian packet attains equality:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$\Delta t\,\Delta\omega\ge\frac12,\qquad\Delta t\,\Delta f\ge\frac{1}{4\pi}$$</div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="lab-panel">
+        <div class="lab-header">
+          <h3 class="lab-title">Fourier Synthesizer: From a Sustained Tone to a Brief Pulse</h3>
+          <span class="badge badge-brass" id="ch1-regime-badge">Balanced Wavepacket</span>
+        </div>
+
+        <div class="lab-grid">
+          <div class="observation-well">
+            <div class="canvas-wrap" style="min-height: 380px;">
+              <canvas id="canvas-ch1" aria-label="Synchronized time-domain waveform and frequency spectrum plots"></canvas>
+            </div>
+            <div class="canvas-caption">
+              <div class="legend-row">
+                <span class="legend-item"><span class="legend-swatch swatch-sky"></span> Real Part of s(t) &amp; Envelope Width &Delta;t</span>
+                <span class="legend-item"><span class="legend-swatch swatch-brass"></span> Complex-Signal Spectrum |s&#771;(f)|&sup2; &amp; Spread &Delta;f</span>
+              </div>
+              <span>Carrier center: 440.0 Hz</span>
+            </div>
+          </div>
+
+          <div class="rail">
+            <div class="control-group">
+              <label class="control-label" for="slider-ch1">
+                <span>Wavepacket Duration (&Delta;t)</span>
+                <span class="control-val" id="val-ch1-dt">8.0 ms</span>
+              </label>
+              <input type="range" id="slider-ch1" min="0" max="100" value="50" oninput="onCh1Slider(this.value)">
+              <div class="range-endpoints">
+                <span>Long 440 Hz Packet</span>
+                <span>Brief Pulse</span>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh1Preset(4)">440 Hz Fork</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh1Preset(50)">Ping Burst</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh1Preset(97)">Sharp Click</button>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" id="btn-play-audio" onclick="toggleCh1Audio()">Hear Real Part</button>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="metric-tile">
+                <div class="metric-label">Duration Spread &Delta;t</div>
+                <div class="metric-value accent-sky" id="stat-ch1-dt">8.00 ms</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Bandwidth &Delta;f</div>
+                <div class="metric-value accent-brass" id="stat-ch1-df">9.95 Hz</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Angular Spread &Delta;&omega;</div>
+                <div class="metric-value" id="stat-ch1-dw">62.5 rad/s</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Product &Delta;&omega;&middot;&Delta;t</div>
+                <div class="metric-value accent-mint">0.500 (min)</div>
+              </div>
+            </div>
+
+            <div class="note-box">
+              <strong>One exact Gaussian example:</strong> Halving the envelope's duration doubles its spectral spread. The displayed product is \(1/2\) for the complex Gaussian signal. Audio plays its real part; this has positive- and negative-frequency components and is not the single spectral peak plotted here.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER II: HEISENBERG MATTER WAVES -->
+    <section id="ch-2" class="chapter" aria-labelledby="ch-2-title">
+      <div class="chapter-meta">
+        <span class="chapter-tag">Chapter II · Quantum Matter Waves</span>
+        <span class="badge">Fourier Conjugate Pair (x, k)</span>
+      </div>
+      <h2 id="ch-2-title" class="chapter-title">Squeezing a particle in space <em>broadens</em> its momentum</h2>
+
+      <div class="narrative-split">
+        <div class="prose">
+<p>Louis de Broglie's relation connects a particle's momentum to the spatial rhythm of its wavefunction. A plane-wave component with wave-number \(k=2\pi/\lambda\) carries momentum <span class="hl-brass">\(p=\hbar k\)</span>. A wavepacket combines many such components.</p>
+          <p>In the usual position–momentum representation, the two descriptions are related by a Fourier transform. The same mathematical trade-off now links the spread of possible positions to the spread of possible momenta.</p>
+          <p>Prepare a narrower position distribution, and a wider range of momentum components is required. This is a statement about <strong>the quantum state</strong>. It is not merely a claim that an imperfect instrument disturbs an otherwise perfectly sharp position and momentum.</p>
+        </div>
+
+        <aside class="panel math-derivation" aria-label="Heisenberg Uncertainty Derivation">
+          <div class="math-step">
+            <div class="math-step-label">Step 1 · De Broglie Relation</div>
+            <p class="math-step-desc">Momentum measures how tightly the quantum phase ripples per unit distance:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$p = \hbar k = \frac{h}{\lambda}$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">Step 2 · Spatial Fourier Theorem</div>
+            <p class="math-step-desc">Because position \(x\) and wave-number \(k\) are Fourier duals, their widths obey:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$\Delta x \cdot \Delta k \ge \frac{1}{2}$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">Step 3 · Heisenberg Relation</div>
+            <p class="math-step-desc">Multiplying both sides by \(\hbar\) yields quantum mechanics’ signature bound:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$\Delta x \cdot \Delta p \ge \frac{\hbar}{2}$$</div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="lab-panel">
+        <div class="lab-header">
+          <h3 class="lab-title">Matter Wavepacket &amp; Phase-Space Squeeze</h3>
+          <span class="badge" id="ch2-regime-badge">Minimum Uncertainty Wavepacket</span>
+        </div>
+
+        <div class="lab-grid">
+          <div class="observation-well">
+            <div class="canvas-wrap" style="min-height: 380px;">
+              <canvas id="canvas-ch2" aria-label="Spatial wavefunction and momentum distribution plots"></canvas>
+            </div>
+            <div class="canvas-caption">
+              <div class="legend-row">
+                <span class="legend-item"><span class="legend-swatch swatch-sky"></span> Position Probability |&psi;(x)|²</span>
+                <span class="legend-item"><span class="legend-swatch swatch-brass"></span> Momentum Space |&psi;&#771;(p)|²</span>
+              </div>
+              <span>Length unit a₀; momentum unit &hbar;/a₀</span>
+            </div>
+          </div>
+
+          <div class="rail">
+            <div class="control-group">
+              <label class="control-label" for="slider-ch2-dx">
+                <span>Spatial Width (&Delta;x)</span>
+                <span class="control-val" id="val-ch2-dx">0.80 a₀</span>
+              </label>
+              <input type="range" id="slider-ch2-dx" min="15" max="250" value="80" oninput="onCh2Slider()">
+              <div class="range-endpoints">
+                <span>Narrow Packet (0.15)</span>
+                <span>Wide Wave (2.50)</span>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="slider-ch2-k0">
+                <span>Mean Momentum (p₀ = &hbar;k₀)</span>
+                <span class="control-val" id="val-ch2-k0">6.0 &hbar;/a₀</span>
+              </label>
+              <input type="range" id="slider-ch2-k0" min="2" max="14" step="0.5" value="6" oninput="onCh2Slider()">
+              <div class="range-endpoints">
+                <span>Long Wavelength</span>
+                <span>Short Wavelength</span>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh2Preset(20, 6)">Pinpoint Position</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh2Preset(80, 6)">Balanced Packet</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh2Preset(230, 10)">Narrow Momentum</button>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="metric-tile">
+                <div class="metric-label">Position Spread &Delta;x</div>
+                <div class="metric-value accent-sky" id="stat-ch2-dx">0.80</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Momentum Spread &Delta;p</div>
+                <div class="metric-value accent-brass" id="stat-ch2-dp">0.63</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Carrier Wavelength &lambda;₀</div>
+                <div class="metric-value" id="stat-ch2-lam">1.05</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Phase Area &Delta;x&middot;&Delta;p</div>
+                <div class="metric-value accent-mint">0.500 &hbar;</div>
+              </div>
+            </div>
+
+            <div class="note-box sky-accent">
+              <strong>Mean and spread are different:</strong> Increasing \(p_0\) shifts the momentum peak without changing either spread. Narrowing \(\Delta x\), however, broadens \(\Delta p=\hbar/(2\Delta x)\). Here \(a_0\) is the chosen unit of length.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER III: SPACETIME AS A WAVE (CERM FORMULATION) -->
+    <section id="ch-3" class="chapter" aria-labelledby="ch-3-title">
+      <div class="chapter-meta">
+        <span class="chapter-tag">Chapter III · CERM’s Internal Geometric Clock</span>
+        <span class="badge badge-brass">Clock–Curvature Uncertainty</span>
+      </div>
+      <h2 id="ch-3-title" class="chapter-title">Can geometry supply both a <em>ruler</em> and a <em>clock</em>?</h2>
+
+      <div class="narrative-split">
+        <div class="prose">
+<p>Ordinary quantum mechanics describes evolution using a time parameter supplied from outside the system. For a quantum universe, the clock must instead be part of the system. CERM addresses this problem through the geometry that generates physical scale: <span class="hl-brass">\(g_{\mu\nu}=\Omega^2\gamma_{\mu\nu}\)</span>, with \(\Omega=\phi\chi\).</p>
+          <p>The manuscript constructs a canonical clock from the geometry's own phase-space variables in a homogeneous seed model. Its conjugate momentum is proportional to <strong>representative curvature</strong>. Volume normalization gives the scalar clock \(\tau_Q\); an ultralocal extension, in which neighboring regions do not yet interact through gradients, produces the QGUP algebra below.</p>
+          <p>Here \(\mathcal R\) denotes the seed's canonical curvature, equal to the representative spacetime Ricci scalar \(R_\gamma\) on compatible solutions. It is not a spatial wave-number or a measure of every kind of tidal curvature. The constructed clock \(\tau_Q\) also needs dynamical matching to the prescribed proto-time \(\tau\), whose ordering law is \(d\tau/d\lambda=\sqrt{R_\gamma/R_0}\). Here \(\lambda\) labels the selected history and \(R_0>0\) is a reference curvature. Expressing the ordering in physical seconds requires the matched clock conversion.</p>
+          <p>At fixed measurement resolution, the clock acts as a derivative with respect to curvature. That is where the <strong>Fourier connection</strong> enters. A narrower curvature distribution requires a broader clock distribution. A small curvature <em>spread</em> means a more definite value; that value can remain positive and large. It does not mean flat space or a frozen universe.</p>
+        </div>
+
+        <aside class="panel math-derivation" aria-label="CERM clock–curvature representation">
+<div class="math-step">
+            <div class="math-step-label">Step 1 · The Ultralocal Seed Algebra</div>
+            <p class="math-step-desc">With Planck length \(L_P\) and the delta distribution normalized using the representative spatial measure \(dV_\gamma\), the restricted construction gives:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$[\widehat\tau_Q(x),\widehat{\mathcal R}(y)]=iL_P\,\delta_\Sigma^{(\gamma)}(x,y)$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">Step 2 · A Resolved Quantum Pair</div>
+            <p class="math-step-desc">Average both observables with the same fixed profile, as defined in the next chapter. Let \(Q_f=L_P^2\mathcal R_f\) and \(\kappa_f=L_P^3/V_{\rm eff}\). All three quantities below are dimensionless:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$[\widehat T_f,\widehat Q_f]=i\kappa_f,\qquad \Delta T_f\,\Delta Q_f\ge\frac{\kappa_f}{2}$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">Step 3 · The Fourier Representation</div>
+            <p class="math-step-desc">In a fixed-resolution curvature representation, \(\widehat T=i\kappa_f\partial_Q\). An admissible positive-curvature packet can be zero-extended for the Fourier transform:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$\widetilde\psi(T)=\frac{1}{\sqrt{2\pi\kappa_f}}\int_0^\infty\psi(Q)e^{iTQ/\kappa_f}\,dQ$$</div>
+          </div>
+          <p class="math-step-desc">The state must lie in a common operator domain with finite moments. The positive-curvature boundary requires its own treatment; this Fourier representation does not supply a globally self-adjoint clock on the half-line.</p>
+        </aside>
+      </div>
+
+      <div class="lab-panel">
+        <div class="lab-header">
+          <h3 class="lab-title">Clock and Curvature: A Local Gaussian Illustration</h3>
+          <span class="badge badge-mint" id="ch3-regime-badge">Balanced Widths</span>
+        </div>
+
+        <div class="lab-grid">
+          <div class="observation-well">
+            <div class="canvas-wrap canvas-tall">
+              <canvas id="canvas-ch3" aria-label="Clock Fourier intensity and curvature probability distribution for a local Gaussian approximation"></canvas>
+            </div>
+            <div class="canvas-caption">
+              <div class="legend-row">
+                <span class="legend-item"><span class="legend-swatch swatch-sky"></span> Clock Fourier Intensity |&psi;&#771;(T)|²</span>
+                <span class="legend-item"><span class="legend-swatch swatch-brass"></span> Curvature Probability |&psi;(Q)|²</span>
+              </div>
+              <span>Illustration: &kappa;f = 1; mean Q₀ = 100</span>
+            </div>
+          </div>
+
+          <div class="rail">
+            <div class="control-group">
+              <label class="control-label" for="slider-ch3">
+                <span>Fourier Balance (&Delta;T_f &harr; &Delta;Q_f)</span>
+                <span class="control-val" id="val-ch3-mode">Balanced</span>
+              </label>
+              <input type="range" id="slider-ch3" min="0" max="100" value="50" oninput="onCh3Slider(this.value)">
+              <div class="range-endpoints">
+                <span>Narrow Curvature Spread</span>
+                <span>Narrow Clock Spread</span>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh3Preset(5)">Sharper Curvature</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh3Preset(50)">Balanced Widths</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh3Preset(95)">Sharper Clock</button>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="metric-tile">
+                <div class="metric-label">Clock Spread &Delta;T_f</div>
+                <div class="metric-value accent-sky" id="stat-ch3-dt">0.71</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Curvature Spread &Delta;Q_f</div>
+                <div class="metric-value accent-brass" id="stat-ch3-dq">0.71</div>
+              </div>
+            </div>
+
+            <div class="note-box" id="ch3-diagnosis">
+              <strong>A local illustration:</strong> The mean curvature stays fixed at \(Q_0=100\); only the spreads change. The ideal full-line Gaussian has \(\Delta T_f\Delta Q_f=1/2\). It illustrates the pairing far from the positive-curvature boundary, without modeling that boundary or the full correspondence dynamics.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER IV: THE VOLUME APERTURE -->
+    <section id="ch-4" class="chapter" aria-labelledby="ch-4-title">
+      <div class="chapter-meta">
+        <span class="chapter-tag">Chapter IV · Finite-Resolution Averaging</span>
+        <span class="badge">Scale Suppression L_P / (2 V_eff)</span>
+      </div>
+      <h2 id="ch-4-title" class="chapter-title">A larger sampled volume lowers the <em>uncertainty floor</em></h2>
+
+      <div class="narrative-split">
+        <div class="prose">
+<p>A physical reading samples a region. To describe that reading, CERM uses a normalized averaging profile \(f\) and an effective representative volume \(V_{\rm eff}\). The effective volume measures where the reading is sensitive; it need not equal the outer size of the apparatus.</p>
+          <p>Averaging the clock and curvature with the same fixed profile gives a particularly simple result: <span class="hl-brass">the commutator's lower bound decreases as \(1/V_{\rm eff}\)</span>. Increasing the effective volume by ten lowers that bound by ten. It becomes possible for both averaged observables to have much smaller spreads.</p>
+          <p>For scale, a representative volume of one cubic centimeter is about \(2.37\times10^{98}L_P^3\), giving \(\kappa_f/2\approx2.11\times10^{-99}\). This is a lower bound on a product, not a prediction of actual clock noise. Recovering smooth Einstein gravity and ordinary quantum evolution also requires the classical-metric and clock-matching conditions developed in the manuscript.</p>
+        </div>
+
+        <aside class="panel math-derivation" aria-label="Finite-resolution QGUP">
+<div class="math-step">
+            <div class="math-step-label">Step 1 · Define the Sampled Observables</div>
+            <p class="math-step-desc">Take a smooth, nonnegative profile with \(\int f\,dV_\gamma=1\), using fixed representative geometry. The same profile averages clock and curvature:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$T_f=\int f\tau_Q\,dV_\gamma,\qquad \mathcal R_f=\int f\mathcal R\,dV_\gamma$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">Step 2 · Effective Volume</div>
+            <p class="math-step-desc">Uniform sampling over a volume \(V\) gives \(V_{\rm eff}=V\). Concentrating the weight in a smaller region decreases the effective volume:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$V_{\rm eff}^{-1}=\int f^2\,dV_\gamma,\qquad [\widehat T_f,\widehat{\mathcal R}_f]=\frac{iL_P}{V_{\rm eff}}$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">Step 3 · Include Correlation</div>
+            <p class="math-step-desc">The stronger bound includes the symmetrized covariance \(C_f=\tfrac12\langle\delta T_f\delta\mathcal R_f+\delta\mathcal R_f\delta T_f\rangle\), with \(\delta A=A-\langle A\rangle\):</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$\Delta T_f\,\Delta\mathcal R_f\ge\sqrt{C_f^2+\frac{L_P^2}{4V_{\rm eff}^2}}$$</div>
+          </div>
+          <p class="math-step-desc">These expressions use fixed sampling geometry and a common operator domain. A fluctuating volume introduces additional brackets. A smaller lower bound allows smaller spreads; it does not force a state to attain them.</p>
+        </aside>
+      </div>
+
+      <div class="lab-panel">
+        <div class="lab-header">
+          <h3 class="lab-title">Explore the Bound: From a Planck Volume to a Cubic Meter</h3>
+          <span class="badge badge-brass" id="ch4-scale-badge">Planck Scale</span>
+        </div>
+
+        <div class="lab-grid">
+          <div class="observation-well">
+            <div class="canvas-wrap canvas-tall">
+              <canvas id="canvas-ch4" aria-label="Log-log lower bound on the product of resolved clock and curvature spreads"></canvas>
+            </div>
+            <div class="canvas-caption">
+              <div class="legend-row">
+                <span class="legend-item"><span class="legend-swatch swatch-brass"></span> QGUP Exclusion Floor &Delta;T_f&middot;&Delta;Q_f = &kappa;_f/2</span>
+                <span class="legend-item"><span class="legend-swatch swatch-mint"></span> Region Allowed by This Bound</span>
+              </div>
+              <span>L_P &approx; 1.616 &times; 10⁻³⁵ m</span>
+            </div>
+          </div>
+
+          <div class="rail">
+            <div class="control-group">
+              <label class="control-label" for="slider-ch4">
+                <span>Averaging Volume log₁₀(V_eff / L_P³)</span>
+                <span class="control-val" id="val-ch4-logv">10⁰ (1 L_P³)</span>
+              </label>
+              <input type="range" id="slider-ch4" min="0" max="105" step="0.001" value="0" oninput="onCh4Slider(this.value)">
+              <div class="range-endpoints">
+                <span>1 Planck Volume</span>
+                <span>About 4.22 m³</span>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh4Preset(0)">Planck Volume</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh4Preset(getPlanckVolumeLog(1e-45))">1 fm³</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh4Preset(getPlanckVolumeLog(1e-6))">1 cm³</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="setCh4Preset(getPlanckVolumeLog(1))">1 m³</button>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="metric-tile">
+                <div class="metric-label">Volume Ratio V_eff/L_P³</div>
+                <div class="metric-value accent-sky" id="stat-ch4-vol">10⁰</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Suppressor &kappa;_f = L_P³/V_eff</div>
+                <div class="metric-value accent-brass" id="stat-ch4-kappa">1.00</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Minimum Floor &kappa;_f / 2</div>
+                <div class="metric-value accent-mint" id="stat-ch4-floor">0.50</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Representative Volume</div>
+                <div class="metric-value" id="stat-ch4-regime">4.22 × 10⁻¹⁰⁵ m³</div>
+              </div>
+            </div>
+
+            <div class="note-box" id="ch4-note">
+              <strong>One Planck volume:</strong> The dimensionless bound is \(\Delta T_f\Delta Q_f\ge0.5\). This volume is a scale choice for the illustration, not a derivation of a fundamental cell size.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER V: JITTER VS. CUMULATIVE CHRONOS -->
+    <section id="ch-5" class="chapter" aria-labelledby="ch-5-title">
+      <div class="chapter-meta">
+        <span class="chapter-tag">Chapter V · State Updates and Accumulated History</span>
+        <span class="badge badge-mint">Distinguishing Fluctuation from History</span>
+      </div>
+      <h2 id="ch-5-title" class="chapter-title">A clock-state update and <em>Chronos</em> describe different changes</h2>
+
+      <div class="narrative-split">
+        <div class="prose">
+<p>A selection can change the quantum state of the clock. Chronos records curvature-weighted progression along a realized history. Both belong in CERM's temporal picture, but they answer different questions.</p>
+          <p><strong>A quantum state update:</strong> For the illustrative filters \(K_A=\cos\theta(Q_f)\) and \(K_B=\sin\theta(Q_f)\), averaging over outcomes leaves the mean clock reading unchanged and adds \(\kappa_f^2\langle[\theta'(Q_f)]^2\rangle\) to its variance. The inverse-volume-squared factor applies when the dimensionless filter response and incoming state are held fixed. A particular selected outcome can have a different conditional variance.</p>
+          <p><strong>An accumulated history:</strong> Chronos satisfies \(\chi'=q_cR_\gamma>0\) on a selected positive-curvature branch, with \(q_c=\gamma_{\rm de}/R_0>0\). It keeps the earlier contributions as new ones arrive. The physical volume element is \(dV_g=(\phi\chi)^3dV_\gamma\); its Chronos factor grows as \(\chi^3\) when the other factors are held fixed. On the stated inverse-Chronos matter branch, masses scale as \(m\propto1/\chi\).</p>
+          <p>The two plots compare an isolated update with a schematic accumulated history. Independent preparations do not test how repeated updates of the <em>same</em> state accumulate. That question needs the sequence of state updates and the intervening dynamics.</p>
+        </div>
+
+        <aside class="panel math-derivation" aria-label="Quantum updates and Chronos history">
+<div class="math-step">
+            <div class="math-step-label">Outcome-Averaged Clock Backaction</div>
+            <p class="math-step-desc">For the complete pair of real filters above, the updated mixed state has:</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$\operatorname{Var}_{\rm out}(T_f)=\operatorname{Var}_{\rm in}(T_f)+\kappa_f^2\left\langle[\theta^{\prime}(Q_f)]^2\right\rangle_{\rm in}$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">Chronos Along a Selected History</div>
+            <p class="math-step-desc">The history integral adds positive representative curvature along the ordering parameter \(\lambda\):</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$\chi(\lambda)=\chi_i+q_c\int_{\lambda_i}^{\lambda}R_\gamma(s)\,ds,\qquad \frac{d\chi}{d\lambda}=q_cR_\gamma>0$$</div>
+          </div>
+          <div class="math-step">
+            <div class="math-step-label">The Local Transition Prescription</div>
+            <p class="math-step-desc">CERM prescribes transfer out of the Physical Sector when resolved positive curvature reaches a threshold belonging to the incoming state \(\varrho\) and resolving profile \(f\):</p>
+            <div class="math-block" tabindex="0" role="region" aria-label="Equation; scroll horizontally if needed">$$0&lt;R_{\gamma,\mathrm{loc}}\le R_{\mathrm{QGUP}}[f,\varrho]$$</div>
+          </div>
+          <p class="math-step-desc">The threshold is not a universal constant fixed by the uncertainty inequality. In the prescribed Virtual-Sector continuation, \(\tau=i\tau_E\) and \(d\tau_E/d\lambda=\sqrt{|R_\gamma|/R_0}\) on a negative-curvature branch. This describes the transition construction, not an imaginary reading on a laboratory clock.</p>
+        </aside>
+      </div>
+
+      <div class="lab-panel">
+        <div class="lab-header">
+          <h3 class="lab-title">Compare a Prepared-State Update with Chronos Accumulation</h3>
+          <span class="badge badge-sky" id="ch5-mode-badge">Mode A: Independent Preparations</span>
+        </div>
+
+        <div class="lab-grid">
+          <div class="observation-well">
+            <div class="canvas-wrap canvas-tall">
+              <canvas id="canvas-ch5" aria-label="Comparison of outcome-averaged clock variance in independent preparations and a schematic Chronos history"></canvas>
+            </div>
+            <div class="canvas-caption">
+              <div class="legend-row" id="ch5-legend">
+                <span class="legend-item"><span class="legend-swatch swatch-brass"></span> Outcome-Averaged Variance Var(T_f)</span>
+                <span class="legend-item"><span class="legend-swatch swatch-sky"></span> Prepared Input Variance</span>
+              </div>
+              <span id="ch5-axis-note">Independent prepared inputs; illustrative filter response</span>
+            </div>
+          </div>
+
+          <div class="rail">
+            <div class="control-group">
+              <span class="control-label">Comparison View</span>
+              <div class="segmented" role="group" aria-label="Toggle between Jitter and Chronos">
+                <button type="button" class="btn btn-secondary" id="btn-ch5-jitter" aria-pressed="true" onclick="setCh5Mode('jitter')">A. State Update</button>
+                <button type="button" class="btn btn-secondary" id="btn-ch5-chronos" aria-pressed="false" onclick="setCh5Mode('chronos')">B. Chronos History</button>
+              </div>
+            </div>
+
+            <!-- Controls for Mode A: Jitter -->
+            <div id="ch5-controls-jitter" class="rail">
+              <div class="control-group">
+                <label class="control-label" for="slider-ch5-vol">
+                  <span>Region Scale (V_eff / L_P³)</span>
+                  <span class="control-val" id="val-ch5-vol">1.5 L_P³</span>
+                </label>
+                <input type="range" id="slider-ch5-vol" min="1" max="10" step="0.5" value="1.5" oninput="onCh5JitterControl()">
+                <div class="range-endpoints">
+                  <span>1 L_P³ (Planck)</span>
+                  <span>10 L_P³</span>
+                </div>
+              </div>
+
+              <div class="btn-row">
+                <button type="button" class="btn btn-primary" onclick="triggerSelectionEvent()">Prepare &amp; Measure Again</button>
+                <button type="button" class="btn btn-secondary" onclick="resetSelectionEvents()">Reset Comparison</button>
+              </div>
+
+              <div class="telemetry-grid">
+                <div class="metric-tile">
+                  <div class="metric-label">Independent Preparation</div>
+                  <div class="metric-value accent-sky" id="stat-ch5-step">Preview</div>
+                </div>
+                <div class="metric-tile">
+                  <div class="metric-label">Variance Increment &kappa;_f²</div>
+                  <div class="metric-value accent-brass" id="stat-ch5-kick">+0.444</div>
+                </div>
+              </div>
+
+              <div class="note-box">
+                <strong>Fresh input for every comparison:</strong> Each preparation starts with the same clock variance and uses \(\theta'(Q_f)=1\). The bars show the outcome-averaged increment. Repeated operations on one evolving state can accumulate backaction; that is a different experiment.
+              </div>
+            </div>
+
+            <!-- Controls for Mode B: Chronos -->
+            <div id="ch5-controls-chronos" class="rail" hidden>
+              <div class="control-group">
+                <label class="control-label" for="slider-ch5-epoch">
+                  <span>Illustrative History (&lambda; / &lambda;_end)</span>
+                  <span class="control-val" id="val-ch5-epoch">0.45</span>
+                </label>
+                <input type="range" id="slider-ch5-epoch" min="0" max="100" step="1" value="45" oninput="onCh5ChronosControl()">
+                <div class="range-endpoints">
+                  <span>Early Seed (&chi; &approx; 1)</span>
+                  <span>Chosen Transition Threshold</span>
+                </div>
+              </div>
+
+              <div class="telemetry-grid">
+                <div class="metric-tile">
+                  <div class="metric-label">Chronos &chi;(&lambda;)</div>
+                  <div class="metric-value accent-mint" id="stat-ch5-chi">2.84</div>
+                </div>
+                <div class="metric-tile">
+                  <div class="metric-label">Curvature R_&gamma; / R_*</div>
+                  <div class="metric-value accent-coral" id="stat-ch5-r">4.12&times;</div>
+                </div>
+                <div class="metric-tile">
+                  <div class="metric-label">Chronos Volume Factor &chi;³</div>
+                  <div class="metric-value accent-sky" id="stat-ch5-v3">22.9&times;</div>
+                </div>
+                <div class="metric-tile">
+                  <div class="metric-label">Mass Scale 1/&chi;</div>
+                  <div class="metric-value accent-brass" id="stat-ch5-m">0.352</div>
+                </div>
+              </div>
+
+              <div class="note-box sky-accent" id="ch5-chronos-note">
+                <strong>An illustrative trajectory:</strong> The chosen positive curvature history is integrated exactly to obtain Chronos. The displayed threshold is held fixed for this example; CERM's physical threshold depends on state and resolution. The curves are not a fitted cosmological solution.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Synthesis Comparison Table -->
+      <div class="panel synthesis-panel">
+        <p class="coord-label synthesis-eyebrow">The Mathematical Connection</p>
+        <h3 class="lab-title">From Familiar Wavepackets to a Geometric Clock</h3>
+        <div class="table-wrap">
+          <table class="atlas-table">
+            <thead>
+              <tr>
+                <th>Domain</th>
+                <th>Localized Variable</th>
+                <th>Paired Observable</th>
+                <th>Uncertainty Bound</th>
+                <th>What the Bound Establishes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Acoustics &amp; Signals</td>
+                <td>Duration <span class="hl-sky">&Delta;t</span></td>
+                <td>Angular Frequency <span class="hl-brass">&Delta;&omega;</span></td>
+                <td class="mono-cell">&Delta;&omega; &middot; &Delta;t &ge; 1/2</td>
+                <td>For the Gaussian example, &Delta;t = 1 s gives the minimum &Delta;f &asymp; 0.080 Hz. Other signals can have larger spreads.</td>
+              </tr>
+              <tr>
+                <td>Heisenberg Matter Waves</td>
+                <td>Position <span class="hl-sky">&Delta;x</span></td>
+                <td>Momentum spread <span class="hl-brass">&Delta;p = &hbar;&Delta;k</span></td>
+                <td class="mono-cell">&Delta;x &middot; &Delta;p &ge; &hbar;/2</td>
+                <td>Narrower position distributions require broader momentum distributions; the bound concerns the prepared quantum state.</td>
+              </tr>
+              <tr>
+                <td>CERM Resolved Geometric Clock</td>
+                <td>Geometric clock <span class="hl-sky">&Delta;T_f</span></td>
+                <td>Curvature <span class="hl-brass">&Delta;R_f</span></td>
+                <td class="mono-cell">&Delta;T_f &middot; &Delta;R_f &ge; L_P / (2 V_eff)</td>
+                <td>A larger fixed effective volume lowers the product bound. Actual spreads and correspondence to physical clocks require the state and dynamics.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="atlas-footer">
+      <h3>Follow the mathematical foundation</h3>
+      <p>This explainer connects standard Fourier uncertainty with CERM’s geometric-clock construction. The CERM discussion follows the manuscript’s curvature-clock, finite-resolution, selection, and aeon-boundary analysis. The interactive states and history curves illustrate the stated equations; they are not observational fits.</p>
+      <ul class="source-list">
+        <li><strong><a href="unfreezing-time.html">Unfreezing Time</a></strong><br>Geometric clock construction and QGUP; Appendices C, I, and N cover the clock, event model, and aeon boundary. <a href="https://doi.org/10.5281/zenodo.22947669">Latest public release on Zenodo</a>.</li>
+        <li><strong><a href="unfreezing-time-and-mass.html">Unfreezing Time and Mass</a></strong><br>The overall conformal framework and correspondence limits. <a href="https://doi.org/10.5281/zenodo.23741406">Latest public release on Zenodo</a>.</li>
+        <li><strong><a href="fading-mass.html">Fading Mass</a></strong><br>Matter-sector assumptions behind inverse-Chronos mass transport. <a href="https://doi.org/10.5281/zenodo.23740321">Latest public release on Zenodo</a>.</li>
+        <li><strong><a href="https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S3.html">Quantum Mechanics — David Tong</a></strong><br>Background on standard quantum operators, Fourier transforms, and uncertainty.</li>
+      </ul>
+      <p><a href="index.html">CERM research hub</a> · <a href="mailto:kalahari00@gmail.com">Contact Salman Akhtar</a> · <a href="sitemap.xml">Sitemap</a></p>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/contrib/auto-render.min.js" defer></script>
+
+  <script>
+'use strict';
+/* Interactive illustrations. No plots are observational data or numerical CERM solutions. */
+const LP_METRES = 1.616255e-35;
+const SQRT_TWO_PI = Math.sqrt(2 * Math.PI);
+const el = id => document.getElementById(id);
+const put = (id, value) => { if (el(id)) el(id).textContent = value; };
+const announceRange = (id, value) => el(id)?.setAttribute('aria-valuetext', value);
+const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+let ch1SliderVal = 50, ch3SliderVal = 50, ch4LogV = 0, ch5Mode = 'jitter';
+let audioCtx = null, activeAudioSource = null, auditionPending = false;
+let independentTrials = 0;
+
+function getThemeColors() {
+  const s = getComputedStyle(document.documentElement);
+  const v = key => s.getPropertyValue(key).trim();
+  return { bg:v('--background'), text:v('--on-surface'), muted:v('--on-surface-variant'),
+    hairline:v('--outline-variant'), outline:v('--outline'), brass:v('--data-1'),
+    sky:v('--data-2'), mint:v('--data-3'), coral:v('--data-4') };
+}
+function rgba(hex, alpha) {
+  const v = hex.replace('#', '');
+  return v.length === 6 ? `rgba(${parseInt(v.slice(0,2),16)},${parseInt(v.slice(2,4),16)},${parseInt(v.slice(4,6),16)},${alpha})` : hex;
+}
+function scrollToSection(id) {
+  el(id)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',block:'start'});
+}
+function prepareCanvas(id) {
+  const canvas = el(id);
+  if (!canvas?.parentElement) return null;
+  const rect = canvas.parentElement.getBoundingClientRect();
+  const w = Math.floor(rect.width), h = Math.max(300, Math.floor(rect.height));
+  if (w <= 0) return null;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  if (canvas.width !== Math.round(w*dpr) || canvas.height !== Math.round(h*dpr)) {
+    canvas.width = Math.round(w*dpr); canvas.height = Math.round(h*dpr);
+  }
+  canvas.style.width = '100%'; canvas.style.height = `${h}px`;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+  ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,w,h);
+  return {canvas,ctx,w,h,c:getThemeColors()};
+}
+function label(ctx, text, x, y, color, align='left', size=13) {
+  ctx.fillStyle=color; ctx.font=`${size}px system-ui, sans-serif`; ctx.textAlign=align; ctx.fillText(text,x,y);
+}
+function fmt(x) {
+  if (Math.abs(x) >= 100) return x.toFixed(0);
+  if (Math.abs(x) >= 1) return x.toFixed(1);
+  if (x === 0) return '0';
+  return Math.abs(x) < .01 ? x.toExponential(1) : x.toFixed(2);
+}
+function drawCurve(ctx, box, xMin, xMax, yMin, yMax, fn, color, fill=false, samples=600) {
+  const {x,y,w,h}=box;
+  ctx.save(); ctx.beginPath(); ctx.rect(x,y,w,h); ctx.clip(); ctx.beginPath();
+  if (fill) ctx.moveTo(x,y+h);
+  for (let i=0;i<=samples;i++) {
+    const u=i/samples, xx=xMin+u*(xMax-xMin), yy=fn(xx);
+    const px=x+u*w, py=y+h-(yy-yMin)/(yMax-yMin)*h;
+    if(i===0&&!fill)ctx.moveTo(px,py);else ctx.lineTo(px,py);
+  }
+  if(fill){ctx.lineTo(x+w,y+h);ctx.closePath();ctx.fillStyle=rgba(color,.16);ctx.fill();}
+  else{ctx.strokeStyle=color;ctx.lineWidth=2;ctx.stroke();}
+  ctx.restore();
+}
+function axes(ctx, box, c) {
+  ctx.strokeStyle=c.hairline;ctx.lineWidth=1;ctx.beginPath();
+  ctx.moveTo(box.x,box.y);ctx.lineTo(box.x,box.y+box.h);ctx.lineTo(box.x+box.w,box.y+box.h);ctx.stroke();
+}
+function densityPanel(p, y, h, title, mean, sigma, halfRange, color, unit, center=mean) {
+  const {ctx,w,c}=p, box={x:44,y:y+36,w:w-62,h:h-68};
+  const peak=1/(SQRT_TWO_PI*sigma), xMin=center-halfRange, xMax=center+halfRange;
+  const fn=x=>peak*Math.exp(-.5*((x-mean)/sigma)**2);
+  label(ctx,title,12,y+16,c.text,'left',14);
+  label(ctx,`σ = ${fmt(sigma)} ${unit}; peak = ${fmt(peak)}`,12,y+32,color,'left',12);
+  axes(ctx,box,c);
+  const left=box.x+(mean-sigma-xMin)/(xMax-xMin)*box.w;
+  const right=box.x+(mean+sigma-xMin)/(xMax-xMin)*box.w;
+  ctx.fillStyle=rgba(color,.08);ctx.fillRect(Math.max(box.x,left),box.y,Math.min(box.x+box.w,right)-Math.max(box.x,left),box.h);
+  drawCurve(ctx,box,xMin,xMax,0,peak*1.1,fn,color,true);
+  drawCurve(ctx,box,xMin,xMax,0,peak*1.1,fn,color);
+  label(ctx,fmt(peak),box.x-5,box.y+12,c.muted,'right',11);
+  label(ctx,'0',box.x-5,box.y+box.h,c.muted,'right',11);
+  for(const [xx,text] of [[xMin,fmt(xMin)],[center,fmt(center)],[xMax,fmt(xMax)]]){
+    label(ctx,text,box.x+(xx-xMin)/(xMax-xMin)*box.w,box.y+box.h+17,c.muted,'center',12);
+  }
+  return box;
+}
+
+/* I. Complex Gaussian packet s(t)=exp[-t²/(4σt²)] exp(i2πf0t).
+   Δt and Δf are standard deviations of its normalized squared moduli.
+   Sound is a finite real-part audition, with both positive/negative carriers. */
+function getCh1Params(u) {
+  const dt=.120*Math.pow(.00045/.120,clamp(Number(u),0,100)/100);
+  return {dt,dw:1/(2*dt),df:1/(4*Math.PI*dt)};
+}
+function onCh1Slider(value){ch1SliderVal=Number(value);renderCh1();}
+function setCh1Preset(value){ch1SliderVal=value;if(el('slider-ch1'))el('slider-ch1').value=value;renderCh1();}
+async function toggleCh1Audio() {
+  const button=el('btn-play-audio');
+  if(auditionPending)return;
+  if(activeAudioSource){activeAudioSource.stop();activeAudioSource=null;put('btn-play-audio','Audition signal');return;}
+  try {
+    const AudioCtor=window.AudioContext||window.webkitAudioContext;
+    if(!AudioCtor){put('btn-play-audio','Audio unavailable');return;}
+    auditionPending=true;if(button)button.disabled=true;
+    if(!audioCtx||audioCtx.state==='closed')audioCtx=new AudioCtor();
+    await audioCtx.resume();
+    if(audioCtx.state!=='running')throw new Error('Audio could not start');
+    const {dt}=getCh1Params(ch1SliderVal), duration=Math.max(.08,12*dt), sampleRate=audioCtx.sampleRate;
+    const buffer=audioCtx.createBuffer(1,Math.ceil(duration*sampleRate),sampleRate), data=buffer.getChannelData(0);
+    for(let i=0;i<data.length;i++){
+      const t=i/sampleRate-duration/2;
+      data[i]=.22*Math.exp(-t*t/(4*dt*dt))*Math.cos(2*Math.PI*440*t);
+    }
+    const source=audioCtx.createBufferSource();source.buffer=buffer;source.connect(audioCtx.destination);
+    source.onended=()=>{source.disconnect();if(activeAudioSource===source){activeAudioSource=null;put('btn-play-audio','Audition signal');}};
+    activeAudioSource=source;source.start();put('btn-play-audio','Stop sound');
+  } catch(error){put('btn-play-audio','Audio unavailable; try again');}
+  finally{auditionPending=false;if(button)button.disabled=false;}
+}
+function renderCh1(){
+  const {dt,dw,df}=getCh1Params(ch1SliderVal);
+  put('val-ch1-dt',`${fmt(dt*1000)} ms`);put('stat-ch1-dt',`${fmt(dt*1000)} ms`);
+  put('stat-ch1-df',`${fmt(df)} Hz`);put('stat-ch1-dw',`${fmt(dw)} rad/s`);
+  announceRange('slider-ch1',`Duration ${fmt(dt*1000)} milliseconds; frequency spread ${fmt(df)} hertz`);
+  put('ch1-regime-badge',ch1SliderVal<22?'Long narrow-band packet':ch1SliderVal>78?'Short broad-band packet':'Gaussian packet');
+  const p=prepareCanvas('canvas-ch1');if(!p)return;
+  const {ctx,w,h,c}=p, topH=h/2, range=4*dt;
+  const box={x:44,y:40,w:w-62,h:topH-72};
+  label(ctx,'Time: real part and envelope',12,16,c.text,'left',14);
+  label(ctx,`Window ±${fmt(range*1000)} ms; envelope Δt = ${fmt(dt*1000)} ms`,12,32,c.sky,'left',12);
+  axes(ctx,box,c);
+  const env=t=>Math.exp(-t*t/(4*dt*dt));
+  drawCurve(ctx,box,-range,range,-1.1,1.1,env,c.sky);
+  drawCurve(ctx,box,-range,range,-1.1,1.1,t=>-env(t),c.sky);
+  drawCurve(ctx,box,-range,range,-1.1,1.1,t=>env(t)*Math.cos(2*Math.PI*440*t),c.brass,false,Math.ceil(Math.max(600,range*2*440*16)));
+  for(const [t,txt] of [[-range,`−${fmt(range*1000)}`],[0,'0'],[range,fmt(range*1000)]])label(ctx,txt,box.x+(t+range)/(2*range)*box.w,box.y+box.h+17,c.muted,'center',12);
+  densityPanel(p,topH,topH,'Frequency: complex-signal density',440,df,4*df,c.brass,'Hz');
+  p.canvas.setAttribute('aria-label',`Complex Gaussian packet: duration ${dt*1000} milliseconds, frequency width ${df} hertz; angular bandwidth times duration equals one half. Axes rescale to show the entire packet.`);
+}
+
+/* II. Unchirped minimum-uncertainty Gaussian in arbitrary length unit a0. */
+function onCh2Slider(){renderCh2();}
+function setCh2Preset(dx,k0){if(el('slider-ch2-dx'))el('slider-ch2-dx').value=dx;if(el('slider-ch2-k0'))el('slider-ch2-k0').value=k0;renderCh2();}
+function renderCh2(){
+  const dx=Number(el('slider-ch2-dx')?.value||80)/100,k0=Number(el('slider-ch2-k0')?.value||6),dp=1/(2*dx),lam=2*Math.PI/k0;
+  put('val-ch2-dx',`${dx.toFixed(2)} a₀`);put('val-ch2-k0',`${k0.toFixed(1)} ħ/a₀`);
+  put('stat-ch2-dx',`${dx.toFixed(2)} a₀`);put('stat-ch2-dp',`${dp.toFixed(2)} ħ/a₀`);put('stat-ch2-lam',`${lam.toFixed(2)} a₀`);
+  announceRange('slider-ch2-dx',`Position standard deviation ${dx.toFixed(2)} a zero`);
+  announceRange('slider-ch2-k0',`Mean momentum ${k0.toFixed(1)} hbar per a zero`);
+  put('ch2-regime-badge','Gaussian: Δx Δp = ħ/2');
+  const p=prepareCanvas('canvas-ch2');if(!p)return;
+  const topH=p.h/2;
+  densityPanel(p,0,topH,'Position probability density |ψ(x)|²',0,dx,Math.max(4*dx,2),p.c.sky,'a₀');
+  densityPanel(p,topH,topH,'Momentum probability density |ψ̃(p)|²',k0,dp,Math.max(4*dp,2),p.c.brass,'ħ/a₀');
+  p.canvas.setAttribute('aria-label',`Position width ${dx} a zero; momentum width ${dp} hbar per a zero. Mean momentum ${k0}. Both distributions show four standard deviations or more, including negative momentum when applicable.`);
+}
+
+/* III. Local full-line Gaussian approximation, far from the positive Q boundary.
+   Q0=100 and maximum ΔQ≈3.54; no physical negative-curvature branch is drawn. */
+function getCh3Params(value){const ratio=10**(.7*(Number(value)-50)/50);return {dT:Math.SQRT1_2/ratio,dQ:Math.SQRT1_2*ratio,Q0:100};}
+function onCh3Slider(value){ch3SliderVal=Number(value);renderCh3();}
+function setCh3Preset(value){ch3SliderVal=value;if(el('slider-ch3'))el('slider-ch3').value=value;renderCh3();}
+function renderCh3(){
+  const {dT,dQ,Q0}=getCh3Params(ch3SliderVal),mode=ch3SliderVal<25?'Narrow curvature':ch3SliderVal>75?'Narrow clock':'Balanced widths';
+  put('stat-ch3-dt',dT.toFixed(3));put('stat-ch3-dq',dQ.toFixed(3));put('val-ch3-mode',mode);put('ch3-regime-badge',mode);
+  announceRange('slider-ch3',`${mode}; clock spread ${dT.toFixed(3)}, curvature spread ${dQ.toFixed(3)}`);
+  put('ch3-diagnosis','Local Gaussian illustration: ΔT ΔQ = 0.5 in the full-line approximation (κ = 1). Q₀ = 100 stays fixed; the slider changes spreads, not mean curvature. Positive-domain boundary effects and the additional GR/QM correspondence conditions are not modeled here.');
+  const p=prepareCanvas('canvas-ch3');if(!p)return;
+  const halfRange=Math.max(4*dT,4*dQ,3),topH=p.h/2;
+  densityPanel(p,0,topH,'Clock density: T − T₀',0,dT,halfRange,p.c.sky,'');
+  densityPanel(p,topH,topH,'Curvature density: Q − Q₀ (Q₀ = 100)',0,dQ,halfRange,p.c.brass,'');
+  p.canvas.setAttribute('aria-label',`${mode}. Clock width ${dT}, curvature width ${dQ}. Horizontal coordinates are deviations from fixed means; negative deviations are not negative curvature. Vertical scales differ and show normalized probability densities.`);
+}
+
+/* IV. State-independent commutator floor, not a prediction of actual spreads. */
+function getPlanckVolumeLog(volumeM3){return Math.log10(volumeM3)-3*Math.log10(LP_METRES);}
+function onCh4Slider(value){ch4LogV=clamp(Number(value),0,105);renderCh4();}
+function setCh4Preset(value){ch4LogV=Number(value);if(el('slider-ch4'))el('slider-ch4').value=value;renderCh4();}
+function renderCh4(){
+  const logV=ch4LogV, kappa=10**(-logV),floor=kappa/2,logFloor=-logV-Math.log10(2);
+  const pow=logV.toFixed(2).replace(/\.00$/,'');
+  put('val-ch4-logv',`${pow}`);put('stat-ch4-vol',logV===0?'1':`10^${pow}`);
+  put('stat-ch4-kappa',kappa.toExponential(2));put('stat-ch4-floor',floor.toExponential(2));
+  announceRange('slider-ch4',`Volume ratio ten to the power ${logV.toFixed(3)}; uncertainty floor ${floor.toExponential(2)}`);
+  put('stat-ch4-regime',`${(10**(logV+3*Math.log10(LP_METRES))).toExponential(2)} m³`);
+  put('ch4-scale-badge','Commutator lower bound');
+  put('ch4-note',`At this averaging volume, ΔT ΔQ ≥ ${floor.toExponential(3)}. A smaller lower bound permits smaller simultaneous spreads; it does not determine the state’s actual noise or establish classical dynamics. Volumes use Lₚ = 1.616255 × 10⁻³⁵ m.`);
+  const p=prepareCanvas('canvas-ch4');if(!p)return;
+  const {ctx,w,h,c}=p,box={x:54,y:63,w:w-76,h:h-112},min=-110,max=2,span=max-min;
+  const X=v=>box.x+(v-min)/span*box.w,Y=v=>box.y+box.h-(v-min)/span*box.h;
+  label(ctx,'Finite-resolution uncertainty bound',12,19,c.text,'left',14);
+  label(ctx,'log₁₀ ΔQ',12,41,c.brass,'left',13);
+  label(ctx,'log₁₀ ΔT',box.x+box.w/2,h-9,c.sky,'center',13);
+  ctx.fillStyle=rgba(c.mint,.08);ctx.fillRect(box.x,box.y,box.w,box.h);
+  ctx.save();ctx.beginPath();ctx.rect(box.x,box.y,box.w,box.h);ctx.clip();
+  ctx.beginPath();ctx.moveTo(X(min),Y(min));ctx.lineTo(X(min),Y(logFloor-min));ctx.lineTo(X(max),Y(logFloor-max));ctx.lineTo(X(max),Y(min));ctx.closePath();ctx.fillStyle=rgba(c.coral,.20);ctx.fill();
+  for(const tick of [-100,-80,-60,-40,-20,0]){
+    ctx.strokeStyle=c.hairline;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(X(tick),box.y);ctx.lineTo(X(tick),box.y+box.h);ctx.moveTo(box.x,Y(tick));ctx.lineTo(box.x+box.w,Y(tick));ctx.stroke();
+  }
+  ctx.strokeStyle=c.brass;ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(X(min),Y(logFloor-min));ctx.lineTo(X(max),Y(logFloor-max));ctx.stroke();ctx.restore();
+  axes(ctx,box,c);
+  for(const tick of [-100,-60,-20,0]){label(ctx,String(tick),X(tick),box.y+box.h+18,c.muted,'center',12);label(ctx,String(tick),box.x-8,Y(tick)+4,c.muted,'right',12);}
+  label(ctx,'Below the bound',box.x+10,box.y+box.h-12,c.coral,'left',12);
+  p.canvas.setAttribute('aria-label',`Logarithmic uncertainty boundary: log10 delta T plus log10 delta Q must be at least ${logFloor}. Region below is excluded; region above is not excluded by this bound alone.`);
+}
+
+/* V-A. Every trial starts from a newly prepared state with Var(T)=1.
+   Outcome-averaged map has theta'(Q)=1, hence variance increment κ².
+   This does not model consecutive updates of the same state. */
+function setCh5Mode(mode){
+  ch5Mode=mode==='chronos'?'chronos':'jitter';
+  el('btn-ch5-jitter')?.setAttribute('aria-pressed',String(ch5Mode==='jitter'));
+  el('btn-ch5-chronos')?.setAttribute('aria-pressed',String(ch5Mode==='chronos'));
+  if(el('ch5-controls-jitter'))el('ch5-controls-jitter').hidden=ch5Mode!=='jitter';
+  if(el('ch5-controls-chronos'))el('ch5-controls-chronos').hidden=ch5Mode!=='chronos';
+  put('ch5-mode-badge',ch5Mode==='jitter'?'A. Independent preparation trials':'B. Illustrative Chronos history');
+  if(el('ch5-legend'))el('ch5-legend').innerHTML=ch5Mode==='jitter'?'<span class="legend-item"><span class="legend-swatch swatch-sky"></span>Before: Var(T) = 1</span><span class="legend-item"><span class="legend-swatch swatch-brass"></span>Outcome-averaged after: 1 + κ²</span>':'<span class="legend-item"><span class="legend-swatch swatch-mint"></span>χ</span><span class="legend-item"><span class="legend-swatch swatch-coral"></span>Rγ/R*</span><span class="legend-item"><span class="legend-swatch swatch-brass"></span>m/mᵢ = 1/χ</span>';
+  put('ch5-axis-note',ch5Mode==='jitter'?'Each trial uses a fresh preparation; θ′ = 1.':'Toy trajectory; R* is a selected reference threshold.');renderCh5();
+}
+function getJitterKick(){const vol=Number(el('slider-ch5-vol')?.value||1.5);return {vol,kick:1/(vol*vol)};}
+function onCh5JitterControl(){independentTrials=0;renderCh5();}
+function triggerSelectionEvent(){independentTrials++;renderCh5();}
+function resetSelectionEvents(){independentTrials=0;renderCh5();}
+function onCh5ChronosControl(){renderCh5();}
+function getAeonState(frac){
+  const s=clamp(frac,0,1),R_qgup=1,R_gamma=1+9*(1-s)**1.8;
+  const chi=1+1.4*(s+(9/2.8)*(1-(1-s)**2.8));
+  return {R_qgup,R_gamma,chi,volScale:chi**3,massScale:1/chi};
+}
+function renderCh5(){
+  const {vol,kick}=getJitterKick();put('val-ch5-vol',`${vol.toFixed(1)} Lₚ³`);put('stat-ch5-kick',`+${kick.toFixed(4)}`);
+  announceRange('slider-ch5-vol',`Averaging volume ${vol.toFixed(1)} Planck volumes; added variance ${kick.toFixed(4)}`);
+  put('stat-ch5-step',independentTrials?`Trial ${independentTrials}`:'Preview');
+  const p=prepareCanvas('canvas-ch5');if(!p)return;
+  const {ctx,w,h,c}=p,box={x:48,y:65,w:w-68,h:h-112};
+  if(ch5Mode==='jitter'){
+    label(ctx,'One outcome-averaged state update',12,20,c.text,'left',14);
+    label(ctx,'Each trial begins with a fresh state',12,40,c.muted,'left',12);
+    axes(ctx,box,c);const maxY=2.2;
+    for(const tick of [0,.5,1,1.5,2]){
+      const yy=box.y+box.h-tick/maxY*box.h;ctx.strokeStyle=c.hairline;ctx.beginPath();ctx.moveTo(box.x,yy);ctx.lineTo(box.x+box.w,yy);ctx.stroke();label(ctx,fmt(tick),box.x-7,yy+4,c.muted,'right',12);
+    }
+    [[1,c.sky,'Before'],[1+kick,c.brass,'After']].forEach(([value,color,name],i)=>{
+      const xx=box.x+box.w*(i?.72:.28),bw=Math.min(68,box.w*.22),height=value/maxY*box.h;
+      ctx.fillStyle=rgba(color,.3);ctx.fillRect(xx-bw/2,box.y+box.h-height,bw,height);ctx.strokeStyle=color;ctx.strokeRect(xx-bw/2,box.y+box.h-height,bw,height);
+      label(ctx,value.toFixed(4),xx,box.y+box.h-height-9,color,'center',13);label(ctx,name,xx,box.y+box.h+22,c.muted,'center',13);
+    });
+    p.canvas.setAttribute('aria-label',`Independent fresh preparation: before variance 1, outcome-averaged after variance ${1+kick}. Added variance ${kick} with theta prime equal to one. ${independentTrials} trials requested. Consecutive measurements on one state are not modeled.`);
+  } else {
+    const frac=Number(el('slider-ch5-epoch')?.value||45)/100,st=getAeonState(frac);
+    announceRange('slider-ch5-epoch',`Normalized history parameter ${frac.toFixed(2)}`);
+    put('val-ch5-epoch',frac.toFixed(2));put('stat-ch5-chi',st.chi.toFixed(3));put('stat-ch5-r',`${st.R_gamma.toFixed(3)}×`);put('stat-ch5-v3',`${st.volScale.toFixed(2)}×`);put('stat-ch5-m',st.massScale.toFixed(3));
+    put('ch5-chronos-note','Illustration in normalized units: Rγ/R* = 1 + 9(1−s)^1.8 and dχ/ds = 1.4(Rγ/R*). χ is its exact integral with χ(0)=1. The chosen R* is fixed only for this example; the physical transition threshold depends on state and resolution. χ³ describes the conformal volume contribution with the other factors held fixed.');
+    label(ctx,'Chronos: illustrative history',12,20,c.text,'left',14);
+    label(ctx,'Normalized curves; shared vertical scale',12,40,c.muted,'left',12);
+    axes(ctx,box,c);const maxY=10.5,Y=v=>box.y+box.h-v/maxY*box.h;
+    for(const tick of [0,2,4,6,8,10]){
+      ctx.strokeStyle=c.hairline;ctx.beginPath();ctx.moveTo(box.x,Y(tick));ctx.lineTo(box.x+box.w,Y(tick));ctx.stroke();label(ctx,String(tick),box.x-7,Y(tick)+4,c.muted,'right',12);
+    }
+    ctx.strokeStyle=c.sky;ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(box.x,Y(1));ctx.lineTo(box.x+box.w,Y(1));ctx.stroke();ctx.setLineDash([]);
+    label(ctx,'Selected R*',box.x+box.w-4,Y(1)-6,c.sky,'right',12);
+    for(const [key,color]of [['R_gamma',c.coral],['chi',c.mint],['massScale',c.brass]]){
+      drawCurve(ctx,box,0,1,0,maxY,s=>getAeonState(s)[key],color);
+      ctx.fillStyle=color;ctx.beginPath();ctx.arc(box.x+frac*box.w,Y(st[key]),4,0,2*Math.PI);ctx.fill();
+    }
+    ctx.strokeStyle=c.outline;ctx.beginPath();ctx.moveTo(box.x+frac*box.w,box.y);ctx.lineTo(box.x+frac*box.w,box.y+box.h);ctx.stroke();
+    for(const tick of [0,.5,1])label(ctx,String(tick),box.x+tick*box.w,box.y+box.h+18,c.muted,'center',12);
+    label(ctx,'Normalized history parameter s',box.x+box.w/2,h-8,c.muted,'center',13);
+    p.canvas.setAttribute('aria-label',`Illustrative history at s=${frac}: Chronos ${st.chi}, curvature relative to selected threshold ${st.R_gamma}, mass ratio ${st.massScale}. It is a prescribed trajectory satisfying the Chronos integral, not a fitted cosmological solution.`);
+  }
+}
+function renderAllPlots(){renderCh1();renderCh2();renderCh3();renderCh4();renderCh5();}
+let redrawPending=false;
+function scheduleRedraw(){if(redrawPending)return;redrawPending=true;requestAnimationFrame(()=>{redrawPending=false;renderAllPlots();});}
+function initializeWavepacket(){
+  if(typeof renderMathInElement==='function')renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});
+  if(el('slider-ch4'))el('slider-ch4').step='0.001';
+  ch1SliderVal=Number(el('slider-ch1')?.value||50);ch3SliderVal=Number(el('slider-ch3')?.value||50);ch4LogV=Number(el('slider-ch4')?.value||0);
+  setCh5Mode('jitter');renderAllPlots();
+  if(typeof ResizeObserver!=='undefined'){
+    const resizeObserver=new ResizeObserver(scheduleRedraw);document.querySelectorAll('.canvas-wrap').forEach(node=>resizeObserver.observe(node));
+  }
+  document.fonts?.ready.then(scheduleRedraw);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initializeWavepacket,{once:true});else initializeWavepacket();
+window.addEventListener('resize',scheduleRedraw,{passive:true});
+window.addEventListener('pagehide',()=>{try{activeAudioSource?.stop();audioCtx?.close();}catch(error){/* already stopped */}});
+
+  </script>
+</body>
+</html>

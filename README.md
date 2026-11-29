@@ -58,6 +58,12 @@ Topics: Pulsar timing · Vector dark matter · Scalar–tensor gravity.
 
 [Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/vector-dark-matter.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Paired_Tidal_Test_of_Ultralight_Vector_Dark_Matter___CERM_Vector_Extension_Release_v1_0.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.24218677)
 
+## Explore the mathematics
+
+**[The Cosmic Wavepacket](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/cosmic-wavepacket.html)** — Why proto-time and curvature form a quantum pair.
+
+Five interactive demonstrations connect Fourier bandwidth, position–momentum uncertainty, CERM’s finite-resolution clock–curvature relation, volume averaging, and the distinction between a measurement update and Chronos history. The examples identify their mathematical assumptions and distinguish illustrative states from cosmological predictions.
+
 ## Watch & explore
 
 The videos provide another route into the ideas. Read the papers for the equations, assumptions and current results.
