@@ -60,11 +60,11 @@ Topics: Pulsar timing · Vector dark matter · Scalar–tensor gravity.
 
 ### 6. Geometric Inflation from Seed to a Natural Exit
 
-**Can geometry sustain inflation—and bring it to an end?** This supplement to *Unfreezing Time* develops CERM’s **optional geometric inflation branch**. For a prepared homogeneous vacuum family, it proves at least 60.8 physical e-folds of acceleration and a finite exit at positive curvature while expansion continues.
+**Can geometry sustain inflation—and bring it to an end?** This supplement to *Unfreezing Time*, updated to **v1.1 (1 December 2026)**, develops CERM’s **optional geometric inflation branch** from high Ricci curvature and little Weyl tidal distortion. For a prepared homogeneous vacuum family, it proves at least 60.8 physical e-folds of acceleration and a finite exit at positive curvature while expansion continues.
 
-Topics: Optional geometric inflation · QGUP · Chronos · Homogeneous shear.
+Topics: Optional geometric inflation · Ricci curvature · Weyl curvature · QGUP · Chronos · Homogeneous shear.
 
-[Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/geometric-inflation.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_0.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.24704442)
+[Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/geometric-inflation.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_1.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.24704442)
 
 ## Explore the mathematics
 
