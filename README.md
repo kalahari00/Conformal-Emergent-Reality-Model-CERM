@@ -58,6 +58,14 @@ Topics: Pulsar timing · Vector dark matter · Scalar–tensor gravity.
 
 [Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/vector-dark-matter.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Paired_Tidal_Test_of_Ultralight_Vector_Dark_Matter___CERM_Vector_Extension_Release_v1_0.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.24218677)
 
+### 6. Geometric Inflation from Seed to a Natural Exit
+
+**Can geometry sustain inflation—and bring it to an end?** This supplement to *Unfreezing Time* develops CERM’s **optional geometric inflation branch**. For a prepared homogeneous vacuum family, it proves at least 60.8 physical e-folds of acceleration and a finite exit at positive curvature while expansion continues.
+
+Topics: Optional geometric inflation · QGUP · Chronos · Homogeneous shear.
+
+[Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/geometric-inflation.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_0.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.24704442)
+
 ## Explore the mathematics
 
 **[The Cosmic Wavepacket](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/cosmic-wavepacket.html)** — Why proto-time and curvature form a quantum pair.
