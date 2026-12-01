@@ -94,6 +94,7 @@ The videos provide another route into the ideas. Read the papers for the equatio
 
 ### Matter, cosmology and aeons
 
+- [Geometric Cosmic Inflation: From Quantum Seed to a Natural Exit](https://www.youtube.com/watch?v=pZiOu3wDbMc)
 - [Resolving Dark Energy and the Hubble Tension via Conformal Geometry](https://www.youtube.com/watch?v=2FXVJCGTOok)
 - [Story of an Aeon: Geometric Inflation, Geometric Dark Matter and the end of an Aeon](https://www.youtube.com/watch?v=5mUyqjoXNzw)
 - [Fading Mass: Conformal Standard Model Extension](https://www.youtube.com/watch?v=W7kdD_uU2nw)
