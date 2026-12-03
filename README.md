@@ -20,11 +20,13 @@ Start with **Unfreezing Time and Mass**, then follow the topic that interests yo
 
 ### 1. Unfreezing Time and Mass
 
+Public release **v1.2 · 3 December 2026**.
+
 **Who builds the universe’s clock?** Follow one central question from the origin of physical scale to concrete matter and dark-sector models.
 
 Topics: Conformal geometry · Quantum gravity · Cosmology.
 
-[Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/unfreezing-time-and-mass.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_1.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.23741406)
+[Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/unfreezing-time-and-mass.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.23741406)
 
 ### 2. Unfreezing Time
 
