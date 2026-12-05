@@ -10,6 +10,8 @@ The Conformal Emergent Reality Model explores whether physical scale and time ca
 
 ## Start with the question
 
+New to the model? **[Understand CERM in seven illustrated steps](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/model-basics.html)**, with optional mathematics and links to the papers.
+
 A clock normally sits outside the experiment it measures. But when the experiment is the whole universe, there is nowhere outside it to put that clock. CERM asks how geometry might supply both the ordering of events and the physical scale needed to measure them.
 
 The field **Ω = φχ** combines a local geometric response with **Chronos**, accumulated curvature-weighted history. The manuscripts follow this construction into gravity, quantum evolution, particle masses, dark matter and the proposed transition between cosmic aeons.
