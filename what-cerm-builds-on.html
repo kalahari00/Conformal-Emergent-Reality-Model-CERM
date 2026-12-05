@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>What CERM Builds On — Salman Akhtar</title>
+  <meta name="description" content="Salman Akhtar recounts the search for an internal clock, what six approaches to quantum gravity taught him, and how Weyl and Penrose helped shape CERM." />
+  <meta name="author" content="Salman Akhtar" />
+  <meta name="theme-color" content="#091627" />
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/what-cerm-builds-on.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="What CERM Builds On — Salman Akhtar" />
+  <meta property="og:description" content="Salman Akhtar recounts the search for an internal clock, what six approaches to quantum gravity taught him, and how Weyl and Penrose helped shape CERM." />
+  <meta property="og:url" content="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/what-cerm-builds-on.html" />
+  <meta property="og:site_name" content="CERM Research Hub" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="What CERM Builds On — Salman Akhtar" />
+  <meta name="twitter:description" content="Salman Akhtar recounts the search for an internal clock, what six approaches to quantum gravity taught him, and how Weyl and Penrose helped shape CERM." />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "What CERM Builds On", "description": "Salman Akhtar recounts the search for an internal clock, what six approaches to quantum gravity taught him, and how Weyl and Penrose helped shape CERM.", "url": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/what-cerm-builds-on.html", "author": {"@type": "Person", "name": "Salman Akhtar", "url": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/#author"}, "isPartOf": {"@type": "WebSite", "name": "CERM Research Hub", "url": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/"}, "dateModified": "2026-12-05", "inLanguage": "en"}</script>
+  <style>
+:root {
+  --ink: #142237;
+  --muted: #53647a;
+  --navy: #091627;
+  --mint: #9ce8d1;
+  --blue: #144e7e;
+  --line: #dbe3ec;
+  --paper: #f4f7fb;
+  --accent: #14675b;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1.5rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 18px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+a { color: var(--blue); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #ad6508; outline-offset: 4px; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -.03em;
+}
+h1 { font-size: clamp(2.65rem, 6vw, 4.15rem); line-height: 1.1; margin-bottom: 1.25rem; }
+h2 { font-size: clamp(1.85rem, 4vw, 2.45rem); line-height: 1.16; margin-bottom: 1.2rem; }
+h3 { font-size: 1rem; margin-bottom: .55rem; }
+p { margin-bottom: 1rem; }
+p:last-child { margin-bottom: 0; }
+.wrap { width: min(1160px, calc(100% - 3rem)); margin-inline: auto; }
+.reading-width { width: min(44rem, calc(100% - 3rem)); margin-inline: auto; }
+.skip { position: absolute; left: 1rem; top: -100px; padding: .7rem 1rem; background: white; z-index: 1; }
+.skip:focus { top: 1rem; }
+.site-header, .site-footer, .guide-hero { background: var(--navy); color: #f5f8fc; }
+.site-header { border-bottom: 1px solid #2a394b; }
+.nav, .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.nav { min-height: 76px; }
+.nav a { text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 750;
+  letter-spacing: .18em;
+}
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  border: 1px solid var(--mint);
+  border-radius: 50%;
+  color: var(--mint);
+  font-family: Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.nav-links, .footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; }
+.nav-links a { color: #d9e3ee; font-size: .94rem; }
+.nav-links [aria-current="page"], .site-footer a { color: var(--mint); }
+.guide-hero { padding-block: 3.5rem 3.2rem; }
+.guide-hero p { font-size: 1.14rem; color: #dae5ef; }
+.guide-hero strong { color: white; }
+.guide-contents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1.3rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--line);
+  font-size: .9rem;
+}
+.idea { padding-block: 2.6rem; border-bottom: 1px solid var(--line); }
+.site-footer { padding: 1.8rem 0; font-size: .86rem; }
+.footer-row { flex-wrap: wrap; }
+.site-footer p { margin: 0; }
+@media (max-width: 660px) {
+  .wrap, .reading-width { width: calc(100% - 2rem); }
+  .nav { flex-wrap: wrap; justify-content: flex-start; gap: .65rem; padding-block: .85rem; }
+  .nav-links { width: 100%; }
+  .nav-links a { font-size: .86rem; }
+  .guide-hero { padding-block: 2.2rem; }
+  .guide-hero p { font-size: 1.04rem; }
+  .idea { padding-block: 1.9rem; }
+}
+@media print {
+  .site-header, .guide-contents, .skip, .site-footer { display: none; }
+  body, .guide-hero { color: black; background: white; }
+  .guide-hero p, .guide-hero strong { color: inherit; }
+  .reading-width { width: 100%; }
+}
+
+.lineage-byline {
+  margin-bottom: 0;
+  color: var(--mint);
+  font-size: .94rem;
+  font-weight: 650;
+}
+.comparison {
+  width: 100%;
+  margin-block: 1.3rem 1rem;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: .94rem;
+  line-height: 1.58;
+}
+.comparison th, .comparison td {
+  padding: .85rem .65rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.comparison thead th { color: var(--accent); }
+.comparison tbody th { width: 23%; }
+.comparison tbody td { width: 38.5%; }
+.comparison tbody tr:nth-child(odd) { background: #ebf2f4; }
+.comparison-label { display: none; }
+.sources {
+  color: var(--muted);
+  font-size: .9rem;
+}
+.follow-on { padding-bottom: 3rem; }
+@media (max-width: 580px) {
+  .comparison, .comparison tbody { display: block; }
+  .comparison thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .comparison tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    padding: .7rem .8rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .comparison tbody th, .comparison tbody td {
+    width: auto;
+    padding: .35rem .35rem .35rem 0;
+    border: 0;
+  }
+  .comparison tbody th { grid-column: 1 / -1; }
+  .comparison-label {
+    display: block;
+    margin-bottom: .25rem;
+    color: var(--accent);
+    font-size: .79rem;
+    font-weight: 650;
+  }
+}
+@media (max-width: 360px) {
+  .comparison tbody tr { grid-template-columns: minmax(0, 1fr); }
+}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a><div class="nav-links"><a href="model-basics.html">Understand CERM</a><a href="what-cerm-builds-on.html" aria-current="page">What CERM Builds On</a><a href="index.html#papers">The papers</a><a href="index.html#videos">Watch &amp; explore</a><a href="index.html#author">The author</a></div></nav></header>
+  <main id="main">
+    <div class="guide-hero">
+      <div class="reading-width">
+        <h1>What CERM Builds On</h1>
+        <p>I spent the first twenty years of my search working through existing models of time and spacetime. I wanted to see what each one explained and why it fell short of the explanation I was looking for. One question kept bringing me back. If the universe is everything there is, who supplies the clock?</p>
+        <div class="lineage-byline">Salman Akhtar</div>
+      </div>
+    </div>
+    <div class="reading-width">
+      <nav class="guide-contents" aria-label="On this page">
+        <a href="#time">The clock problem</a>
+        <a href="#weyl">Weyl’s two clocks</a>
+        <a href="#penrose">Reading Penrose</a>
+        <a href="#cerm">Building CERM</a>
+      </nav>
+
+      <section class="idea" id="time" aria-labelledby="time-title">
+        <h2 id="time-title">Where would you put the clock?</h2>
+        <p>Put a clock beside a laboratory experiment. At each reading, ordinary quantum mechanics tells you how the state has evolved. Now replace the experiment with the entire universe. The clock you were relying on is part of the system. General relativity ties its reading to the geometry along its path, and that geometry is one of the things your theory has to describe.</p>
+        <p>This is what made the Wheeler–DeWitt equation so revealing to me. The usual external time variable disappears from the equation for the universe as a whole. To talk about change, one possibility is to ask what one part of the universe does when another part, acting as a clock, gives a particular reading.</p>
+        <p><em>Unfreezing Time</em> follows six approaches to this problem. They start from different ideas, and each brings a different part of the clock problem into view.</p>
+        <table class="comparison" role="table" aria-label="Six approaches to time in quantum gravity">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Approach</th>
+              <th scope="col" role="columnheader">What it achieved</th>
+              <th scope="col" role="columnheader">Question carried forward</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+          <tr role="row">
+            <th scope="row" role="rowheader">Wheeler–DeWitt geometrodynamics</th>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">What it achieved</span>Puts geometry itself in a quantum description and makes the problem of time explicit. In some models, one variable can serve as a clock for the rest.</td>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">Question carried forward</span>Which variable supplies a physical clock, and how far can that choice be used?</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Loop quantum gravity</th>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">What it achieved</span>Studies quantum geometry. In loop quantum cosmology, a matter field can serve as an internal clock for a model universe.</td>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">Question carried forward</span>How do clocks and observable evolution arise when the geometry has all its spatial degrees of freedom?</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">String theory and holography</th>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">What it achieved</span>Relates gravity in certain spacetimes to a quantum theory on their boundary, with a time supplied by the boundary theory.</td>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">Question carried forward</span>What plays that role for a universe without such a boundary?</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Causal dynamical triangulations</th>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">What it achieved</span>Builds model spacetimes from elementary pieces with a causal time ordering and computes their evolution.</td>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">Question carried forward</span>How does that ordering become time measured by a physical clock when the discrete description gives way to a smooth one?</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Causal set theory</th>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">What it achieved</span>Starts with discrete events and a relation that says which can precede and influence which.</td>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">Question carried forward</span>How do the durations observers measure arise from that order?</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Asymptotic safety</th>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">What it achieved</span>Investigates whether gravity can remain predictive at very short distances by following how its couplings change with scale.</td>
+            <td role="cell"><span class="comparison-label" aria-hidden="true">Question carried forward</span>How does a theory defined across scales give an observer a clock and a description of change?</td>
+          </tr>
+          </tbody>
+        </table>
+        <p class="sources"><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=594">Read Appendix U on the problem of time</a></p>
+      </section>
+
+      <section class="idea" id="weyl" aria-labelledby="weyl-title">
+        <h2 id="weyl-title">Two clocks return to the same room</h2>
+        <p>Hermann Weyl’s 1918 proposal gave geometry a way to compare lengths from place to place. Einstein saw what that could imply for clocks. Send two identical atomic clocks on different journeys and bring them back to the same room. They can show different elapsed times. Now watch their next ticks. Could the journeys have changed the rates at which the clocks tick, even after they are back under identical conditions?</p>
+        <p>Look up at a star and the question becomes visible. Astronomers recognize elements by their characteristic spectral lines. If otherwise identical atoms kept different frequency standards because of their past routes, those lines could spread. A theory that lets scale evolve has to explain what gives reunited atoms and clocks a common local standard.</p>
+        <p>CERM assigns one scale, Omega, at each event. Its geometric scale comparison depends on the values at the two endpoints. When the clocks meet again, both encounter the same local Omega. Chronos describes the history that helped form that field.</p>
+        <p class="sources"><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=741">Read Appendix Z on Weyl geometry</a></p>
+      </section>
+
+      <section class="idea" id="penrose" aria-labelledby="penrose-title">
+        <h2 id="penrose-title">The end of one universe opens a question</h2>
+        <p>Reading Roger Penrose’s <em>Cycles of Time</em> changed the direction of my search. Imagine the remote future in his proposal, when ordinary mass-based clocks and rulers have lost their role. You can still ask which events a light signal can connect. That conformal structure is what Penrose uses to relate the far future of one cosmic era to the beginning of another.</p>
+        <p>That left me with a question I had approached from the other end. If the conformal geometry could survive the passage between eras, could it also be the foundation of the physical geometry throughout an era? The question led to the next sixteen years of work on how time and physical scale could come from that foundation.</p>
+        <p class="sources"><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=719">Read Appendix Y on conformal boundaries and successive aeons</a></p>
+      </section>
+
+      <section class="idea" id="cerm" aria-labelledby="cerm-title">
+        <h2 id="cerm-title">A clock and a ruler from the same geometry</h2>
+        <p>The two questions came together. Conformal geometry gives us the possible paths of light. Omega turns that structure into measurable distances and durations. One part responds to local curvature. The other, Chronos, carries the accumulated effect of earlier curvature into the present.</p>
+        <p>Curvature also supplies the pace of proto-time, the ordering used to follow that history. The Time paper constructs a geometric clock paired with curvature and shows how matter evolution takes the Schrödinger form when expressed in physical clock time. The ruler question and the clock question now belong to the same construction.</p>
+        <p><a href="model-basics.html#conformal-foundation">Follow the construction in Understand CERM</a></p>
+      </section>
+
+      <section class="idea follow-on" id="observations" aria-labelledby="observations-title">
+        <h2 id="observations-title">What would we see?</h2>
+        <p>A universe that builds its own clocks and rulers still has to account for what they record. The next three appendices follow that question into the sky and back to the laboratory.</p>
+        <ul>
+          <li><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=642">Inflation and the hot universe</a> asks how an early burst of acceleration ends and how it connects to the later universe.</li>
+          <li><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=671">Dark matter and the Omegon</a> compares what different explanations of missing mass would do to galaxies, clusters, and the light passing through them.</li>
+          <li><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=700">Clocks, rulers and observations</a> asks what astronomers measure if the standards used to measure the universe evolve along with it.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><p>Conformal Emergent Reality Model · Salman Akhtar<br /><a href="mailto:kalahari00@gmail.com">kalahari00@gmail.com</a></p><div class="footer-links"><a href="index.html">Research hub</a><a href="https://www.youtube.com/playlist?list=PLachbSm40vp8" target="_blank" rel="noopener noreferrer">YouTube playlist</a><a href="https://independent.academia.edu/SalmanAkhtar61" target="_blank" rel="noopener noreferrer">Academia.edu</a><a href="sitemap.xml">Sitemap</a></div></div></footer>
+</body>
+</html>
