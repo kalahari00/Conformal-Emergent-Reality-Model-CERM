@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Causal dynamical triangulations | The Problem of Time — CERM</title>
+  <meta name="description" content="When spacetime emerges from a sum over discrete histories, what makes the time in those histories measurable?" />
+  <meta name="theme-color" content="#091627" />
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/causal-dynamical-triangulations.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Causal dynamical triangulations | The Problem of Time — CERM" />
+  <meta property="og:description" content="When spacetime emerges from a sum over discrete histories, what makes the time in those histories measurable?" />
+  <meta property="og:url" content="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/causal-dynamical-triangulations.html" />
+  <link rel="stylesheet" href="assets/time-approaches.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Causal dynamical triangulations | The Problem of Time", "description": "When spacetime emerges from a sum over discrete histories, what makes the time in those histories measurable?", "url": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/causal-dynamical-triangulations.html", "isPartOf": {"@type": "WebSite", "name": "CERM Research Hub", "url": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/"}, "dateModified": "2026-12-05", "inLanguage": "en"}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a><div class="nav-links"><a href="model-basics.html">Understand CERM</a><a href="what-cerm-builds-on.html">What CERM Builds On</a><a href="index.html#papers">The papers</a><a href="index.html#videos">Watch &amp; explore</a><a href="index.html#author">The author</a></div></nav></header>
+  <main id="main">
+    <div class="guide-hero">
+      <div class="reading-width">
+        <a class="series-link" href="what-cerm-builds-on.html#time">Back to the six approaches</a>
+        <h1>Causal dynamical triangulations</h1>
+        <p>When spacetime emerges from a sum over discrete histories, what makes the time in those histories measurable?</p>
+      </div>
+    </div>
+    <div class="reading-width">
+      <nav class="guide-contents" aria-label="On this page">
+          <a href="#clock-source">Who supplies the clock?</a>
+          <a href="#cdt-building">Building spacetime from small pieces</a>
+          <a href="#cdt-computation">Why the simulation changes the time signature</a>
+          <a href="#cdt-transfer">What the transfer matrix supplies</a>
+          <a href="#cdt-volume">A universe-shaped result, with a specific meaning</a>
+          <a href="#cdt-clock-test">From lattice ordering to an observer’s clock</a>
+          <a href="#cdt-alternative">What a different time construction must deliver</a>
+          <a href="#cdt-references">Sources and further reading</a>
+      </nav>
+      <article class="entry">
+<p class="lead">Causal Dynamical Triangulations (CDT) asks whether a smooth universe can emerge from a quantum sum of many small, causally connected geometries. Its calculations start with an ordering of slices. How does that regulated ordering become the duration measured by an observer inside the universe?</p>
+
+<section class="clock-source" aria-labelledby="clock-source">
+  <h2 id="clock-source">Who supplies the clock?</h2>
+  <p>Standard CDT builds causal order into its Lorentzian rules for joining the simplices. In the regulated sum, the slice index orders the transition amplitudes. A classical-looking universe can emerge from that sum even though its allowed histories were given a temporal structure at the outset.</p>
+  <p>A material clock would have to travel through the emerging geometry and register events there. The volume profile below tells us how spatial volume changes with the slice parameter. Relating that parameter to an observer’s elapsed duration and records requires a calculation with the clock and its surroundings.</p>
+</section>
+
+<section aria-labelledby="cdt-building">
+<h2 id="cdt-building">Building spacetime from small pieces</h2>
+<p>A curved surface can be approximated by joining flat triangles. CDT applies a higher-dimensional version of this idea to spacetime. In four dimensions its building blocks are four-simplices, the counterparts of triangles and tetrahedra. Their arrangement carries curvature even though each individual block is flat. <a href="#cdt-ref-2" aria-label="Reference 2">[2]</a></p>
+<p>The blocks have Lorentzian geometry: timelike and spacelike directions remain distinct. Standard CDT glues them between successive spatial slices, preserving a causal organization and a chosen spatial topology. A slice is itself a collection of tetrahedra. The next slice can have a different shape and volume. This is a <em>foliation</em>, a division into successive spatial layers. <a href="#cdt-ref-1" aria-label="Reference 1">[1]</a></p>
+<p>The calculation sums over allowed gluings, weighted by a discretized gravitational action. The metric varies from one geometry in the sum to another. The block edge length fixes the calculation’s resolution. A continuum construction must remove that regulator while retaining physical predictions. Early simulations found an extended phase with four-dimensional large-scale scaling. <a href="#cdt-ref-2" aria-label="Reference 2">[2]</a></p>
+</section>
+
+<section aria-labelledby="cdt-computation">
+<h2 id="cdt-computation">Why the simulation changes the time signature</h2>
+<p>Lorentzian quantum amplitudes oscillate, making direct numerical sampling difficult. CDT admits a specified <em>Wick rotation</em> of its building blocks. An analytic continuation changes timelike squared lengths so that the allowed geometries acquire Euclidean signature. The corresponding action supplies statistical weights suitable for Monte Carlo sampling. The rotated sum keeps the causal restrictions imposed before the continuation. <a href="#cdt-ref-1" aria-label="Reference 1">[1]</a></p>
+<p>Monte Carlo updates generate samples of that ensemble. Their update counter tracks the computer’s progress through the sample ensemble. Recovering Lorentzian physical predictions requires the appropriate reconstruction from the rotated description.</p>
+</section>
+
+<section aria-labelledby="cdt-transfer">
+<h2 id="cdt-transfer">What the transfer matrix supplies</h2>
+<p>A transfer matrix assigns an amplitude between neighboring spatial geometries. Composing these matrices sums over the possible intermediate geometries and connects more distant slices. CDT can therefore calculate propagation without first making the stationary Wheeler–DeWitt equation its computational starting point. <a href="#cdt-ref-3" aria-label="Reference 3">[3]</a></p>
+<p>This is substantial dynamical structure. Reflection positivity supports a Hamiltonian for the regulated theory; the original higher-dimensional proof uses the squared transfer matrix. It does not identify the slice parameter with every observer’s clock. <a href="#cdt-ref-1" aria-label="Reference 1">[1]</a></p>
+<p>Researchers have also measured an effective transfer matrix that retains only spatial volume. Its agreement with an effective cosmological action shows how collective dynamics can emerge after more detailed geometric information is summed over. This reduction gives the dynamics of a single collective quantity after averaging over the finer geometry. <a href="#cdt-ref-3" aria-label="Reference 3">[3]</a></p>
+</section>
+
+<section aria-labelledby="cdt-volume">
+<h2 id="cdt-volume">A universe-shaped result, with a specific meaning</h2>
+<p>In a studied four-dimensional phase, the averaged spatial-volume profile fits a Euclidean de Sitter geometry, a four-sphere. The shape emerges from the ensemble rather than being assigned to every triangulation. Measured fluctuations also admit a semiclassical description in the investigated regime. <a href="#cdt-ref-4" aria-label="Reference 4">[4]</a></p>
+<details class="math-note">
+<summary>Worked example of the volume profile</summary>
+<p>For a four-sphere of radius <var>R</var>, a spatial three-sphere at Euclidean proper-time coordinate <var>t</var><sub>E</sub> has radius <var>R</var> cos(<var>t</var><sub>E</sub>/<var>R</var>). Its volume follows from the radius of that three-sphere.</p>
+<p class="equation">V<sub>3</sub>(t<sub>E</sub>) = 2π<sup>2</sup>R<sup>3</sup> cos<sup>3</sup>(t<sub>E</sub>/R).</p>
+<p>At the middle, <var>t</var><sub>E</sub> = 0, the volume is largest. At <var>t</var><sub>E</sub> = π<var>R</var>/3, the cosine is 1/2, so the volume is one eighth of its maximum. That ratio follows directly from the four-sphere geometry.</p>
+</details>
+<p>The cosine profile describes the rotated geometry. Agreement with the continuum form supports an averaged proper-time interpretation after calibration. The readings of local clocks need a calculation with local geometry and matter. <a href="#cdt-ref-4" aria-label="Reference 4">[4]</a></p>
+<p>A different CDT diagnostic uses <em>diffusion time</em>, the number of steps in a fictitious random walk probing one geometry. Return probabilities reveal its spectral dimension. Short diffusion time probes short distances on that geometry, independently of how its slices are ordered. <a href="#cdt-ref-5" aria-label="Reference 5">[5]</a></p>
+</section>
+
+<section aria-labelledby="cdt-clock-test">
+<h2 id="cdt-clock-test">From lattice ordering to an observer’s clock</h2>
+<p>Whether nature has a preferred physical slicing is a separate question from how the computation divides its geometries. Jordan and Loll studied a generalized CDT ensemble without a distinguished foliation in two spatial dimensions plus time. An extended de Sitter-like geometry still emerged. The result shows that the standard slicing can be dispensable in that setting. The corresponding symmetry tests in four dimensions remain open. <a href="#cdt-ref-6" aria-label="Reference 6">[6]</a></p>
+<p>Refoliation means describing the same spacetime through different families of spatial slices. The physical demand is that equivalent descriptions give the same observable predictions. A macroscopic volume fit does not establish this for arbitrary local geometry and matter. The continuum limit, observable construction and operational clock interpretation remain distinct tasks in the comparison developed in <em>Unfreezing Time</em>. <a href="#cdt-ref-7" aria-label="Reference 7">[7]</a></p>
+<p>A direct test would couple a clock system and a matter probe, then calculate the probe’s transition probabilities between specified clock readings. Repeat while refining the lattice and changing admissible regulator choices, with physical scales matched. Convergence of those clock-conditioned predictions would connect the regulator to operational time. The comparison would need to use matched physical readings across the different descriptions.</p>
+</section>
+
+<section aria-labelledby="cdt-alternative">
+<h2 id="cdt-alternative">What a different time construction must deliver</h2>
+<p>An alternative should specify its clock variable, derive its evolution, connect readings to physical duration, and show how matter evolves against it. It must also control clock fluctuations and backreaction, and recover agreement between equivalent descriptions. A new temporal symbol is insufficient.</p>
+<p>CERM targets this clock-to-duration bridge through a geometric canonical clock in a homogeneous reduction, within its conformal scale-and-history construction. On a regular branch, the constraint can be solved locally for the clock momentum. In the stated semiclassical, weak-backreaction correspondence limit, clock-rate factors cancel when matter evolution is converted to physical proper time, recovering the usual matter Hamiltonian. <a href="#cdt-ref-7" aria-label="Reference 7">[7]</a></p>
+<p>That conditional result addresses a different target from CDT’s emergent-volume calculation. CERM must still extend the clock construction to spatially coupled history dynamics and controlled local observables. The useful comparison is which links each construction establishes between causal organization, a calculable evolution law and an actual measured duration.</p>
+</section>
+
+<section aria-labelledby="cdt-references">
+<h2 id="cdt-references">Sources and further reading</h2>
+<ol class="references">
+<li id="cdt-ref-1">Ambjørn, Jurkiewicz and Loll (2001), <em>Dynamically Triangulating Lorentzian Quantum Gravity</em>. <a href="https://doi.org/10.1016/S0550-3213(01)00297-8">DOI</a> · <a href="https://arxiv.org/abs/hep-th/0105267">arXiv</a>.</li>
+<li id="cdt-ref-2">Ambjørn, Jurkiewicz and Loll (2004), <em>Emergence of a 4D World from Causal Quantum Gravity</em>. <a href="https://doi.org/10.1103/PhysRevLett.93.131301">DOI</a> · <a href="https://arxiv.org/abs/hep-th/0404156">arXiv</a>.</li>
+<li id="cdt-ref-3">Ambjørn, Gizbert-Studnicki, Görlich and Jurkiewicz (2012), <em>The Transfer Matrix in Four-Dimensional CDT</em>. <a href="https://doi.org/10.1007/JHEP09(2012)017">DOI</a> · <a href="https://arxiv.org/abs/1205.3791">arXiv</a>.</li>
+<li id="cdt-ref-4">Ambjørn, Görlich, Jurkiewicz and Loll (2008), <em>Planckian Birth of the Quantum de Sitter Universe</em>. <a href="https://doi.org/10.1103/PhysRevLett.100.091304">DOI</a> · <a href="https://arxiv.org/abs/0712.2485">arXiv</a>.</li>
+<li id="cdt-ref-5">Ambjørn, Jurkiewicz and Loll (2005), <em>Spectral Dimension of the Universe</em>. <a href="https://doi.org/10.1103/PhysRevLett.95.171301">DOI</a> · <a href="https://arxiv.org/abs/hep-th/0505113">arXiv</a>.</li>
+<li id="cdt-ref-6">Jordan and Loll (2013), <em>Causal Dynamical Triangulations without Preferred Foliation</em>. <a href="https://doi.org/10.1016/j.physletb.2013.06.007">DOI</a> · <a href="https://arxiv.org/abs/1305.4582">arXiv</a>.</li>
+<li id="cdt-ref-7">Akhtar, <em>Unfreezing Time</em>, Appendix U: comparison of time constructions and CERM’s conditional clock correspondence. <a href="https://doi.org/10.5281/zenodo.22947669">Public paper and versions</a>.</li>
+</ol>
+</section>
+      </article>
+      <p class="sources"><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=609">Read section U.8 in Unfreezing Time</a></p>
+      <nav class="series-next" aria-label="Continue through the approaches">
+        <a href="string-theory-and-holography.html">Previous · String theory and holography</a>
+        <a href="causal-set-theory.html">Next · Causal set theory</a>
+      </nav>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><p>Conformal Emergent Reality Model · Salman Akhtar<br /><a href="mailto:kalahari00@gmail.com">kalahari00@gmail.com</a></p><div class="footer-links"><a href="index.html">Research hub</a><a href="https://www.youtube.com/playlist?list=PLachbSm40vp8" target="_blank" rel="noopener noreferrer">YouTube playlist</a><a href="https://independent.academia.edu/SalmanAkhtar61" target="_blank" rel="noopener noreferrer">Academia.edu</a><a href="sitemap.xml">Sitemap</a></div></div></footer>
+</body>
+</html>
