@@ -16,71 +16,99 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a><div class="nav-links"><a href="model-basics.html">Understand CERM</a><a href="what-cerm-builds-on.html">What CERM Builds On</a><a href="index.html#papers">The papers</a><a href="index.html#videos">Watch &amp; explore</a><a href="index.html#author">The author</a></div></nav></header>
+  <header class="site-header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a><div class="nav-links"><a href="model-basics.html">Understand CERM</a><a href="index.html#papers">The papers</a><a href="index.html#videos">Watch &amp; explore</a><a href="index.html#author">The author</a></div></nav></header>
   <main id="main">
     <div class="guide-hero">
       <div class="reading-width">
-        <a class="series-link" href="what-cerm-builds-on.html#time">Back to the six approaches</a>
+        <a class="series-link" href="what-cerm-builds-on.html#time">Background reading · Six approaches to time</a>
         <h1>Asymptotic safety</h1>
         <p>A theory can change with the scale at which we examine it. What would it take for that theory to describe change in time?</p>
       </div>
     </div>
     <div class="reading-width">
-      <nav class="guide-contents" aria-label="On this page">
+      <details class="chapter-contents">
+        <summary>On this page</summary>
+        <nav class="guide-contents" aria-label="On this page">
           <a href="#clock-source">Who supplies the clock?</a>
           <a href="#as-fundamentals">Can quantum gravity remain predictive at short distances?</a>
           <a href="#as-fixed-point">What the fixed-point calculations show</a>
           <a href="#as-scale-clock">Changing resolution leaves the experiment’s time unchanged</a>
           <a href="#as-relational-time">How the program can describe real-time observations</a>
+          <a href="#appendix-analysis">Would a different reference geometry change the clock reading?</a>
           <a href="#as-cerm">What would establish that geometry supplies the clock?</a>
           <a href="#as-references">Sources</a>
       </nav>
+      </details>
       <article class="entry">
-<p>Suppose we could describe gravity with a quantum field theory that remains predictive at arbitrarily short distances. Would we then know what serves as a clock in a quantum universe? Asymptotic safety gives a precise way to investigate the first question. To see what it contributes to the second, follow the scale parameter in its equations and ask what an observer would actually measure.</p>
+<p class="lead">Suppose we could describe gravity with a quantum field theory that remains predictive at arbitrarily short distances. Would we then know what serves as a clock in a quantum universe? Asymptotic safety gives a precise way to investigate the first question. To see what it contributes to the second, follow the scale parameter in its equations and ask what an observer would actually measure.</p>
 
 <section class="clock-source" aria-labelledby="clock-source">
   <h2 id="clock-source">Who supplies the clock?</h2>
-  <p>An RG calculation specifies the scale at which it resolves fluctuations. Its parameter k tracks resolution. Lorentzian calculations can start with a spacetime whose time direction is already specified. Relational variants add reference fields and use their values as spacetime readings.</p>
-  <p>In the reference-field construction, those fields supply the clock. The flow tests whether the equations remain predictive as the resolution changes. To explain a measured duration, the calculation must also say what a clock inside the system reads and how a record of the measurement forms.</p>
+  <p>In a renormalization group calculation, the parameter <i>k</i> sets the resolution at which fluctuations are described. Lorentzian calculations can start with a spacetime whose time direction is already specified. Relational variants use the values of physical reference fields as spacetime readings.</p>
+  <p>In the reference-field construction, one of those fields serves as a clock. Its readings label events while the flow follows the theory across resolutions. To calculate a measured duration, the theory must connect those readings to the geometry along the clock’s path.</p>
 </section>
 
 <section aria-labelledby="as-fundamentals">
   <h2 id="as-fundamentals">Can quantum gravity remain predictive at short distances?</h2>
-  <p>Einstein’s theory works as a quantum effective theory at low energies. At higher energies its usual perturbation series calls for additional curvature terms, whose coefficients enter as new inputs. Weinberg proposed that the ultraviolet limit could be an interacting <strong>fixed point</strong> of the renormalization group. As the probe resolves shorter distances, the dimensionless couplings could approach fixed values. If only finitely many independent parameters are needed to specify a trajectory that reaches the fixed point, measurements of those parameters could determine the other couplings. This is the sense in which the theory would be <em>asymptotically safe</em>. <a href="#as-ref-weinberg">[1]</a></p>
-  <p>Reuter put this idea into a calculable form for gravity. His <strong>effective average action</strong>, Γ<sub>k</sub>, includes the influence of quantum fluctuations while a regulator ℛ<sub>k</sub> suppresses low momentum modes below a scale <i>k</i>. On curved Euclidean backgrounds the regulator can classify fluctuations using the eigenvalues of a geometric differential operator. As <i>k</i> decreases, more modes contribute. Along a defined trajectory, removing the regulator at <i>k</i> = 0 yields the full quantum effective action. The equation for this change is <a href="#as-ref-reuter">[2]</a></p>
-  <p class="equation"><i>k</i>∂<sub>k</sub>Γ<sub>k</sub> = ½ STr[(Γ<sub>k</sub><sup>(2)</sup> + ℛ<sub>k</sub>)<sup>−1</sup> <i>k</i>∂<sub>k</sub>ℛ<sub>k</sub>].</p>
-  <p>Γ<sub>k</sub><sup>(2)</sup> is the second variation of the action with respect to the fields. Its inverse after the regulator is added describes how the regulated fluctuations propagate. The supertrace, STr, sums over their modes and includes the signs associated with gauge-fixing ghost fields. On the right-hand side, the change in the regulator selects the modes affected by a change in resolution. The action inside the trace includes its own running couplings, so this is a functional equation for the whole action.</p>
+  <p>Einstein’s theory works as a quantum effective theory at low energies, where the effects of additional curvature terms can be organized by their size. Quantizing the Einstein–Hilbert action in ordinary perturbation theory requires new terms to absorb divergences. That problem appears at two loops even in pure gravity in four dimensions. As energies increase, the low energy expansion gives progressively less control over the short distance theory. <a href="#as-ref-goroff">[1]</a> Weinberg proposed that the ultraviolet limit could be an interacting <strong>fixed point</strong> of the renormalization group. As the probe resolves shorter distances, the dimensionless couplings could approach fixed values. If only finitely many independent parameters are needed to specify a trajectory that reaches the fixed point, measurements of those parameters could determine the other couplings. This is the sense in which the theory would be <em>asymptotically safe</em>. <a href="#as-ref-weinberg">[2]</a></p>
+  <p>Reuter put this idea into a calculable form for gravity. His <strong>effective average action</strong>, Γ<sub>k</sub>, includes the influence of quantum fluctuations while a regulator ℛ<sub>k</sub> suppresses low momentum modes below a scale <i>k</i>. On curved Euclidean backgrounds the regulator can classify fluctuations using the eigenvalues of a geometric differential operator. As <i>k</i> decreases, more modes contribute. Along a defined trajectory, removing the regulator at <i>k</i> = 0 yields the full quantum effective action. The flow equation tracks that change by weighting modes according to their sensitivity to the regulator. <a href="#as-ref-reuter">[3]</a></p>
+  <details class="math-note">
+    <summary>The flow equation and its symbols</summary>
+    <p class="equation" role="math" aria-label="The scale derivative of the effective action equals half the supertrace of the regulated propagator times the scale derivative of the regulator."><i>k</i>∂<sub>k</sub>Γ<sub>k</sub> = ½ STr[(Γ<sub>k</sub><sup>(2)</sup> + ℛ<sub>k</sub>)<sup>−1</sup> <i>k</i>∂<sub>k</sub>ℛ<sub>k</sub>].</p>
+    <p>Γ<sub>k</sub><sup>(2)</sup> is the second variation of the action with respect to the fields. Its inverse after the regulator is added describes how the regulated fluctuations propagate. The supertrace, STr, sums over their modes and includes the signs associated with gauge-fixing ghost fields. The scale derivative of the regulator weights modes according to their sensitivity to the change in resolution. The action inside the trace includes its own running couplings, so this is a functional equation for the whole action.</p>
+  </details>
 </section>
 
 <section aria-labelledby="as-fixed-point">
   <h2 id="as-fixed-point">What the fixed-point calculations show</h2>
-  <p>In the Einstein–Hilbert approximation, the curvature term and the volume term give two running couplings, Newton’s constant <i>G</i>(<i>k</i>) and the cosmological constant Λ(<i>k</i>). In four spacetime dimensions and units with <i>c</i> = ℏ = 1, their dimensionless forms are <i>g</i>(<i>k</i>) = <i>k</i><sup>2</sup><i>G</i>(<i>k</i>) and λ(<i>k</i>) = Λ(<i>k</i>)/<i>k</i><sup>2</sup>. At a fixed point both scale derivatives vanish. For an interacting fixed point with <i>g</i><sub>*</sub> ≠ 0, the dimensionful Newton coupling consequently behaves as <i>G</i>(<i>k</i>) ≈ <i>g</i><sub>*</sub>/<i>k</i><sup>2</sup> near the point.</p>
-  <p>Predictivity depends on the directions in which a small deviation grows or shrinks. If <i>b</i> is the coefficient of an eigenvector of the linearized flow, the critical exponent θ is defined by <i>b</i>(<i>k</i>) = <i>b</i>(<i>k</i><sub>0</sub>)(<i>k</i>/<i>k</i><sub>0</sub>)<sup>−θ</sup>. A direction with Re(θ) &gt; 0 decays toward the fixed point as <i>k</i> increases, so its coefficient can be chosen at a finite scale. A direction that grows toward the ultraviolet must be fixed to stay on an admissible trajectory. The set of trajectories that approach the fixed point forms its <strong>ultraviolet critical surface</strong>.</p>
-  <p>Lauscher and Reuter found an interacting fixed point in the Einstein–Hilbert approximation and tested the sensitivity of the results to choices made in defining the flow. Falls, Litim and Schröder extended the action in one direction by studying functions of the Ricci scalar <i>R</i> through order <i>R</i><sup>70</sup>. This tests stability against adding many curvature powers. Other tensor structures and the relation between the background and dynamical metrics provide independent tests. At finite <i>k</i>, the auxiliary background helps define the regulator. To extract physical predictions, one must control the identities relating background and fluctuation dependence and check how predictions respond to changes in gauge and regulator as the approximation improves. <a href="#as-ref-lauscher">[3]</a> <a href="#as-ref-falls">[4]</a> <a href="#as-ref-manrique">[5]</a></p>
+  <p>The Einstein–Hilbert approximation tracks Newton’s constant and the cosmological constant. At a fixed point, their dimensionless forms stay steady as the resolution changes. Each independent way to approach the point sets one parameter to be measured at a finite scale. This is why the number of such directions matters for predictivity.</p>
+  <details class="math-note">
+    <summary>Dimensionless couplings and critical exponents</summary>
+    <p>In the Einstein–Hilbert approximation, the curvature term and the volume term give two running couplings, Newton’s constant <i>G</i>(<i>k</i>) and the cosmological constant Λ(<i>k</i>). In four spacetime dimensions and units with <i>c</i> = ℏ = 1, their dimensionless forms are <i>g</i>(<i>k</i>) = <i>k</i><sup>2</sup><i>G</i>(<i>k</i>) and λ(<i>k</i>) = Λ(<i>k</i>)/<i>k</i><sup>2</sup>. At a fixed point both scale derivatives vanish. For an interacting fixed point with <i>g</i><sub>*</sub> ≠ 0, the dimensionful Newton coupling consequently behaves as <i>G</i>(<i>k</i>) ≈ <i>g</i><sub>*</sub>/<i>k</i><sup>2</sup> near the point.</p>
+    <p>Predictivity depends on the directions in which a small deviation grows or shrinks. If <i>b</i> is the coefficient of an eigenvector of the linearized flow, the critical exponent θ is defined by <i>b</i>(<i>k</i>) = <i>b</i>(<i>k</i><sub>0</sub>)(<i>k</i>/<i>k</i><sub>0</sub>)<sup>−θ</sup>. A direction with Re(θ) &gt; 0 decays toward the fixed point as <i>k</i> increases, so its coefficient can be chosen at a finite scale. A direction that grows toward the ultraviolet constrains the initial values of the couplings on an admissible trajectory. The set of trajectories that approach the fixed point forms its <strong>ultraviolet critical surface</strong>.</p>
+  </details>
+  <p>Lauscher and Reuter found an interacting fixed point in the Einstein–Hilbert approximation and tested the sensitivity of the results to choices made in defining the flow. Falls, Litim and Schröder extended the action in one direction by studying functions of the Ricci scalar <i>R</i> through order <i>R</i><sup>70</sup>. This tests stability against adding many curvature powers. A high polynomial order still leaves out terms that depend independently on other curvature tensors. Including these terms and distinguishing the background metric from metric fluctuations provide complementary tests. <a href="#as-ref-lauscher">[4]</a> <a href="#as-ref-falls">[5]</a> <a href="#as-ref-manrique">[6]</a></p>
 </section>
 
 <section aria-labelledby="as-scale-clock">
   <h2 id="as-scale-clock">Changing resolution leaves the experiment’s time unchanged</h2>
-  <p>Consider computing the same experiment twice, at <i>k</i> and at 2<i>k</i>. The second calculation uses a resolution length of order 1/(2<i>k</i>). Near the fixed point, the change follows these relations.</p>
-  <p class="equation">ℓ(2<i>k</i>) ≈ ℓ(<i>k</i>)/2, &ensp;<i>G</i>(2<i>k</i>) ≈ <i>G</i>(<i>k</i>)/4, &ensp;Δ log(<i>k</i>/<i>k</i><sub>0</sub>) = log 2.</p>
-  <p>The readings marking the beginning and end of the experiment stay the same. The calculation changes which fluctuations it resolves. A physical clock records events along a history. An RG trajectory relates descriptions of the same system at different resolutions. In cosmology, a theorist may try to choose a resolution using the curvature or expansion rate at an event. Such a prescription requires a physical argument identifying which modes the observable probes. Even a well-justified prescription presupposes the history and therefore cannot supply its clock from the flow alone.</p>
+  <p>Consider computing the same experiment twice, with the second calculation set to twice the momentum scale. It resolves lengths half as large. Near the fixed point, the running Newton coupling is then about one quarter of the value used in the first calculation.</p>
+  <details class="math-note">
+    <summary>The doubling calculation</summary>
+    <p class="equation" role="math" aria-label="When the scale doubles, the resolution length is halved, Newton’s running coupling is quartered, and logarithmic scale increases by log two.">ℓ(2<i>k</i>) ≈ ℓ(<i>k</i>)/2, &ensp;<i>G</i>(2<i>k</i>) ≈ <i>G</i>(<i>k</i>)/4, &ensp;Δ log(<i>k</i>/<i>k</i><sub>0</sub>) = log 2.</p>
+  </details>
+  <p>Imagine those two calculations describe the same clock and the same start and stop events. Doubling <i>k</i> changes how the fluctuations are treated while leaving those events and their clock readings fixed. A physical clock records events along a history. An RG trajectory relates descriptions of the same system at different resolutions. In cosmology, a theorist may try to choose a resolution using the curvature or expansion rate at an event. Such a prescription requires a physical argument identifying which modes the observable probes. Even a well-justified prescription presupposes the history and therefore cannot supply its clock from the flow alone.</p>
 </section>
 
 <section aria-labelledby="as-relational-time">
   <h2 id="as-relational-time">How the program can describe real-time observations</h2>
-  <p>Lorentzian calculations retain the signature that distinguishes time from space. Fehre and colleagues computed a transverse-traceless graviton spectral function about flat spacetime, with a massless peak and a continuous contribution from multiple gravitons. D’Angelo found fixed-point evidence in a Lorentzian Einstein–Hilbert calculation. These are concrete real-time or Lorentzian results. Describing an observer inside a fluctuating universe requires identifying which events an actual clock records and calculating what the observer finds there. <a href="#as-ref-fehre">[6]</a> <a href="#as-ref-dangelo">[7]</a></p>
-  <p>Baldazzi, Falls and Ferrero assign spacetime locations using readings of four scalar fields and compute the scaling of quantities defined relative to those readings. Ferrero and Thiemann first use scalar reference fields in a canonical reduction to obtain a physical Hamiltonian, then use Lorentzian RG methods on the resulting quantum theory. In that construction the reference system determines the relational dynamics entering the calculation. The RG analysis then tests its behavior across scales. <a href="#as-ref-baldazzi">[8]</a> <a href="#as-ref-ferrero">[9]</a></p>
+  <p>Lorentzian calculations retain the signature that distinguishes time from space. Fehre and colleagues computed a transverse-traceless graviton spectral function about flat spacetime, with a massless peak and a continuous contribution from multiple gravitons. D’Angelo found an interacting fixed point in an Einstein–Hilbert truncation using the state- and background-independent contributions to a Lorentzian flow. Describing an observer inside a fluctuating universe requires identifying which events an actual clock records and calculating what the observer finds there. <a href="#as-ref-fehre">[7]</a> <a href="#as-ref-dangelo">[8]</a></p>
+  <p>Baldazzi, Falls and Ferrero assign spacetime locations using readings of four scalar fields. They calculate fixed-point scaling dimensions for quantities such as scalar curvature evaluated at specified field readings. Ferrero and Thiemann first use scalar reference fields in a canonical reduction to obtain a physical Hamiltonian, then use Lorentzian RG methods on the resulting quantum theory. In that construction the reference system determines the relational dynamics entering the calculation. The RG analysis then tests its behavior across scales. <a href="#as-ref-baldazzi">[9]</a> <a href="#as-ref-ferrero">[10]</a></p>
+</section>
+
+<section aria-labelledby="appendix-analysis">
+  <h2 id="appendix-analysis">Would a different reference geometry change the clock reading?</h2>
+  <p>To say which fluctuations are short enough to include at a chosen resolution, many calculations need a ruler. They use an auxiliary background geometry to define lengths and describe the physical geometry as that background plus fluctuations. One can change how much is assigned to each part while keeping the same total geometry. A prediction for two pulses received by the same clock should survive that change.</p>
+  <p>The theory has equations, called split Ward identities, that track the effect of this choice. In a simplified gravity calculation, Labus, Morris and Slade showed that some approximations to the flow and these identities cannot both hold. A fixed point in such a calculation would therefore be insufficient evidence for an observer’s prediction. A stronger test fixes the source, receiver and clock preparation, changes the auxiliary choices, and compares the predicted signal between the same events. <a href="https://arxiv.org/abs/1603.04772">The background-independence calculation</a>.</p>
+  <p class="sources"><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=615">Appendix U.10 · Fixed-point evidence and independence from the background</a></p>
 </section>
 
 <section aria-labelledby="as-cerm">
   <h2 id="as-cerm">What would establish that geometry supplies the clock?</h2>
-  <p>The central task for CERM is to obtain the clock from geometry itself. <a href="unfreezing-time.html"><em>Unfreezing Time</em></a> constructs a canonical curvature clock in a homogeneous geometric reduction. For a small quantum matter subsystem on a selected semiclassical history, converting the geometric clock reading to the physical metric’s proper time gives the usual matter evolution at leading order. <a href="#as-ref-cerm">[10]</a></p>
-  <p>A concrete test is a local two-level system. Prepare a superposition of energies separated by Δ<i>E</i> and compare the phase accumulated between two recorded events. In the classical-clock regime the magnitude of the relative phase should be Δ<i>E</i> Δ<i>τ</i>/ℏ, where Δ<i>τ</i> is the physical proper duration. Changing the coordinates used to describe those events should preserve that prediction. A clock construction must show how to get the duration and phase from the theory. A fixed-point analysis can then ask whether the dynamics that produces them stays predictive at short distances.</p>
+  <p>The central task for CERM is to obtain the clock from geometry itself. <a href="unfreezing-time.html"><em>Unfreezing Time</em></a> constructs a canonical curvature clock in a homogeneous geometric reduction. For a small quantum matter subsystem on a selected semiclassical history, converting the geometric clock reading to the physical metric’s proper time gives the usual matter evolution at leading order. <a href="#as-ref-cerm">[11]</a></p>
+  <p>A concrete test uses two energy levels as a clock hand. Prepare a superposition of the levels, let it evolve without transitions, and read out the change in their relative phase at a second event. For a constant gap between the energy levels, the accumulated phase is proportional to the proper time between the events. Changing the coordinates used to describe those events should preserve that prediction. A clock construction must show how to get the duration and phase from the theory. A fixed-point analysis can then ask whether the dynamics that produces them stays predictive at short distances.</p>
+  <details class="math-note">
+    <summary>Phase and proper time</summary>
+    <p class="equation" role="math" aria-label="The accumulated phase magnitude equals the energy gap times the elapsed physical proper time divided by the reduced Planck constant.">|ΔΦ| = Δ<i>E</i> Δ<i>τ</i>/ℏ.</p>
+    <p>Here Δ<i>E</i> is the constant energy gap, Δ<i>τ</i> is physical proper duration, and ℏ is the reduced Planck constant. The relation is the classical-clock prediction for two stable levels with no transitions.</p>
+  </details>
+<p class="cerm-return"><a href="model-basics.html#physical-scale">What sets the scale of a physical interval in CERM?</a></p>
 </section>
 
 <section aria-labelledby="as-references">
   <h2 id="as-references">Sources</h2>
   <ol>
+    <li id="as-ref-goroff">M. H. Goroff and A. Sagnotti, <a href="https://doi.org/10.1016/0550-3213(86)90193-8">“The ultraviolet behavior of Einstein gravity”</a>, <em>Nucl. Phys. B</em> (1986).</li>
     <li id="as-ref-weinberg">S. Weinberg, “Ultraviolet divergences in quantum theories of gravitation,” in <em>General Relativity: An Einstein Centenary Survey</em>, pp. 790–831 (1979). See also Weinberg’s <a href="https://doi.org/10.1103/PhysRevD.81.083535">“Asymptotically Safe Inflation”</a> (2010), section I, for his statement of the proposal.</li>
     <li id="as-ref-reuter">M. Reuter, <a href="https://doi.org/10.1103/PhysRevD.57.971">“Nonperturbative evolution equation for quantum gravity”</a>, <em>Phys. Rev. D</em> (1998).</li>
     <li id="as-ref-lauscher">O. Lauscher and M. Reuter, <a href="https://doi.org/10.1103/PhysRevD.65.025013">“Ultraviolet fixed point and generalized flow equation of quantum gravity”</a>, <em>Phys. Rev. D</em> (2002).</li>
@@ -94,7 +122,7 @@
   </ol>
 </section>
       </article>
-      <p class="sources"><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=614">Read section U.10 in Unfreezing Time</a></p>
+      <p class="sources"><a href="unfreezing-time-and-mass.html">CERM overview paper</a> · <a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=614">Read section U.10 in Unfreezing Time</a></p>
       <nav class="series-next" aria-label="Continue through the approaches">
         <a href="causal-set-theory.html">Previous · Causal set theory</a>
         <a href="what-cerm-builds-on.html#penrose">Next · Penrose’s conformal cyclic cosmology</a>

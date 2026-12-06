@@ -16,32 +16,36 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a><div class="nav-links"><a href="model-basics.html">Understand CERM</a><a href="what-cerm-builds-on.html">What CERM Builds On</a><a href="index.html#papers">The papers</a><a href="index.html#videos">Watch &amp; explore</a><a href="index.html#author">The author</a></div></nav></header>
+  <header class="site-header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a><div class="nav-links"><a href="model-basics.html">Understand CERM</a><a href="index.html#papers">The papers</a><a href="index.html#videos">Watch &amp; explore</a><a href="index.html#author">The author</a></div></nav></header>
   <main id="main">
     <div class="guide-hero">
       <div class="reading-width">
-        <a class="series-link" href="what-cerm-builds-on.html#time">Back to the six approaches</a>
+        <a class="series-link" href="what-cerm-builds-on.html#time">Background reading · Six approaches to time</a>
         <h1>Wheeler–DeWitt geometrodynamics</h1>
         <p>What can change when the quantum equation for the universe has no external time parameter?</p>
       </div>
     </div>
     <div class="reading-width">
-      <nav class="guide-contents" aria-label="On this page">
+      <details class="chapter-contents">
+        <summary>On this page</summary>
+        <nav class="guide-contents" aria-label="On this page">
           <a href="#clock-source">Who supplies the clock?</a>
           <a href="#canonical-constraints">Why the equation has no external time</a>
           <a href="#scalar-clock">A worked universe with a scalar clock</a>
           <a href="#clock-choice-and-observations">Which clock, and which probability?</a>
           <a href="#covariance-and-proper-time">From a homogeneous clock to spacetime</a>
+          <a href="#appendix-analysis">Would two observers agree on what happened?</a>
           <a href="#cerm-geometric-clock">Why try a clock built from curvature?</a>
           <a href="#wdw-references">References</a>
       </nav>
+      </details>
       <article class="entry">
-<p class="lead">The Wheeler–DeWitt equation asks how to describe quantum change when the geometry that defines time is itself dynamical. A flat universe with a free scalar field gives a precise answer within a restricted model. The scalar can serve as an internal clock, and choosing a frequency branch gives unitary evolution and a positive probability inner product. This example makes it possible to ask what else a theory must establish, including agreement between admissible clocks, consistency across spatial slicings, and the recovery of measured proper time. CERM’s curvature clock offers a different construction with a calculable proper-time limit.</p>
+<p class="lead">In a laboratory we can ask how an atom changes in one second. Now let the geometry that defines the second become part of the quantum system. What could we ask instead? Wheeler–DeWitt cosmology offers a way forward. Pick two things inside the universe that change, and predict what one will show when the other gives a particular reading.</p>
 
 <section class="clock-source" aria-labelledby="clock-source">
   <h2 id="clock-source">Who supplies the clock?</h2>
-  <p>Canonical geometrodynamics takes spatial geometry and its constraints as the starting point. The Wheeler–DeWitt equation for a closed universe supplies no external clock. A relational calculation then chooses an internal variable, such as the value of a scalar field, and asks how the other variables are correlated with it.</p>
-  <p>The scalar field supplies the reading in the example below. An observer inside that universe would need a system that couples to the field and retains a record alongside the measurement it times. The conditional calculation tells us how the two readings are related. The physical origin and calibration of the clock are further questions.</p>
+  <p>Start with gravity and matter together. The geometry can change in response to matter, and the equations for a closed universe leave no separate clock ticking outside it. In a simple example we choose a scalar field, a quantity with one numerical value at each point, and use its changing value as our clock hand. The other reading will be the size of the universe.</p>
+  <p>The scalar field supplies the reading in the example below. An observer inside that universe would need a system that couples to the field and retains a record alongside the measurement it times. The calculation predicts the geometry conditioned on the scalar reading. A model of the measuring apparatus would be needed to tell us what its records show.</p>
 </section>
 
 <section aria-labelledby="canonical-constraints">
@@ -52,11 +56,16 @@
 
 <section aria-labelledby="scalar-clock">
   <h2 id="scalar-clock">A worked universe with a scalar clock</h2>
-  <p>Take a spatially flat, homogeneous and isotropic universe with scale factor <i>a</i> &gt; 0 and a homogeneous, free, massless scalar <i>φ</i>. Set the cosmological constant to zero and fix a comoving cell for the integration. Write <i>α</i> = ln(<i>a</i>/<i>a</i><sub>*</sub>), with fixed reference <i>a</i><sub>*</sub>, and let <i>p</i><sub>α</sub> = <i>a p</i><sub>a</sub>. The homogeneous Hamiltonian constraint contains a negative gravitational term proportional to <i>p</i><sub>a</sub><sup>2</sup>/<i>a</i> and a positive scalar term proportional to <i>p</i><sub>φ</sub><sup>2</sup>/<i>a</i><sup>3</sup>. Multiplying by twice the physical cell volume gives</p>
-  <p class="equation" role="math">C = p<sub>φ</sub><sup>2</sup> − (4πG/3) p<sub>α</sub><sup>2</sup> = 0.</p>
-  <p>Scalar momentum is conserved. On either branch with nonzero momentum, <i>φ</i> varies monotonically and labels points along the classical trajectory. For this constraint, take the differential ordering with ordinary second derivatives in <i>α</i> and <i>φ</i>. With ℏ = 1, define <i>Θ</i> = −(4π<i>G</i>/3)∂<sub>α</sub><sup>2</sup>. The constraint becomes ∂<sub>φ</sub><sup>2</sup>Ψ = −<i>Θ</i>Ψ. On square-integrable data over the full <i>α</i> line, the Fourier modes of <i>Θ</i> have nonnegative eigenvalues (4π<i>G</i>/3)<i>k</i><sup>2</sup>. Choosing the branch with modes proportional to exp(−<i>iωφ</i>), where <i>ω</i> = √(4π<i>G</i>/3)|<i>k</i>|, gives</p>
-  <p class="equation" role="math">i ∂<sub>φ</sub>Ψ = √Θ Ψ, &ensp; Ψ(φ) = exp[−i(φ − φ<sub>0</sub>)√Θ] Ψ(φ<sub>0</sub>).</p>
-  <p>The frequency sign chooses the clock orientation, and the square root acts by multiplying each Fourier amplitude by <i>ω</i>. Evolution changes its phase and preserves its magnitude. The branch therefore admits a positive, conserved inner product given by the ordinary square-integrable inner product of data at fixed <i>φ</i>. For a wave packet supported at positive <i>k</i>, the probability profile in <i>α</i> translates by √(4π<i>G</i>/3)(<i>φ</i> − <i>φ</i><sub>0</sub>). There is explicit change relative to the clock even though the state satisfies the constraint. Ashtekar, Pawłowski and Singh use the same matter clock in their comparison of Wheeler–DeWitt and loop quantizations. Their comparison shows that the clock construction and the question of a quantum bounce are separate. <a href="#wdw-ref-2">[2]</a></p>
+  <p>Start with a universe that is flat, homogeneous and isotropic. Its only matter is a free, massless scalar field. The field’s momentum is conserved. Choose it to be positive so that the field keeps increasing and can serve as a clock.</p>
+  <p>Suppose the initial state assigns most of its probability to a narrow range of sizes. In a contracting branch, that distribution moves toward smaller sizes as the scalar reading increases. On the logarithmic size scale used in the calculation, the shape of the distribution stays the same. The total probability stays fixed as the prediction changes from one reading to the next. <a href="#wdw-ref-2">[2]</a></p>
+  <details class="math-note">
+    <summary>How the constraint gives evolution in scalar time</summary>
+    <p>Set the cosmological constant to zero and fix a comoving cell for the integration. Write <i>α</i> = ln(<i>a</i>/<i>a</i><sub>*</sub>), where <i>a</i> &gt; 0 is the scale factor and <i>a</i><sub>*</sub> is fixed. Its conjugate momentum is <i>p</i><sub>α</sub> = <i>a p</i><sub>a</sub>. The homogeneous Hamiltonian constraint contains a negative gravitational term proportional to <i>p</i><sub>a</sub><sup>2</sup>/<i>a</i> and a positive scalar term proportional to <i>p</i><sub>φ</sub><sup>2</sup>/<i>a</i><sup>3</sup>. Multiplying by twice the physical cell volume gives</p>
+    <p class="equation" role="math" aria-label="The constraint C equals scalar momentum squared minus four pi G over three times log scale momentum squared, equal to zero.">C = p<sub>φ</sub><sup>2</sup> − (4πG/3) p<sub>α</sub><sup>2</sup> = 0.</p>
+    <p>Take the differential ordering with ordinary second derivatives in <i>α</i> and <i>φ</i>. With ℏ = 1, define <i>Θ</i> = −(4π<i>G</i>/3)∂<sub>α</sub><sup>2</sup>. Quantization gives ∂<sub>φ</sub><sup>2</sup>Ψ = −<i>Θ</i>Ψ. On square-integrable initial data over the full <i>α</i> line, the Fourier modes of <i>Θ</i> have nonnegative eigenvalues (4π<i>G</i>/3)<i>k</i><sup>2</sup>. Choose the branch with modes proportional to exp(<i>iωφ</i>), where <i>ω</i> = √(4π<i>G</i>/3)|<i>k</i>|. With <i>p̂</i><sub>φ</sub> = −i∂<sub>φ</sub>, this is the positive scalar-momentum branch.</p>
+    <p class="equation" role="math" aria-label="Minus i times the derivative of psi with respect to phi equals the square root of theta acting on psi. The evolved state is generated by the exponential of i times the clock displacement times the square root of theta.">−i ∂<sub>φ</sub>Ψ = √Θ Ψ, &ensp; Ψ(φ) = exp[i(φ − φ<sub>0</sub>)√Θ] Ψ(φ<sub>0</sub>).</p>
+    <p>The square root acts by multiplying each Fourier component by <i>ω</i>. Evolution changes its phase while preserving its magnitude. The ordinary square-integrable inner product of the data at fixed <i>φ</i> therefore gives a positive, conserved norm. For a packet with positive spatial wavenumbers <i>k</i> and spatial dependence exp(<i>ikα</i>), the wave is translated toward smaller <i>α</i> by √(4π<i>G</i>/3)(<i>φ</i> − <i>φ</i><sub>0</sub>).</p>
+  </details>
 </section>
 
 <section aria-labelledby="clock-choice-and-observations">
@@ -67,14 +76,23 @@
 
 <section aria-labelledby="covariance-and-proper-time">
   <h2 id="covariance-and-proper-time">From a homogeneous clock to spacetime</h2>
-  <p>In full canonical gravity, two different normal deformations of a slice have a commutator that generates a spatial shift. Its coefficient depends on the inverse spatial metric. This relation governs how choices of slicing describe one spacetime. A homogeneous model retains one global constraint, so its evolution gives no test of the quantum algebra of spatially varying constraints. A field theory needs a consistent regulated algebra, or an independently justified equivalent account of its physical observables. <a href="#wdw-ref-6">[6]</a></p>
+  <p>In full classical canonical gravity, the Poisson bracket of two generators of normal deformations of a slice equals a generator of spatial shifts. Its shift vector depends on the inverse spatial metric and on the spatial variation of the two lapse functions. This relation governs how choices of slicing describe one spacetime. A homogeneous model retains one global constraint, so its evolution gives no test of the quantum algebra of spatially varying constraints. A field theory needs a consistent regulated algebra, or an independently justified equivalent account of its physical observables. <a href="#wdw-ref-6">[6]</a></p>
   <p>Proper time is a further calculation. Brown and Kuchař construct a reference system in which the dust’s proper time and spatial labels become canonical coordinates. Its material content is part of the resulting theory. Another route derives a time derivative for matter along an approximately classical gravitational trajectory. Kiefer and Wichmann show why the treatment of matter backreaction affects apparent losses of unitarity in that approximation. These are results within specified models and approximations. Evidence for ordinary quantum evolution and relativistic timekeeping tests the physics the constructions seek to recover. <a href="#wdw-ref-7">[7]</a> <a href="#wdw-ref-8">[8]</a></p>
+</section>
+
+<section aria-labelledby="appendix-analysis">
+  <h2 id="appendix-analysis">Would two observers agree on what happened?</h2>
+  <p>Suppose one observer keeps time with a matter field and a second uses the size of the universe. During contraction both can put events in order. If the universe turns around, the same size can occur twice. A reading of size alone now leaves two possible events. Switching clocks requires a rule that identifies which event each observer meant and translates the probabilities for the same measurement.</p>
+  <p>There is another loss of information in a perfectly uniform universe. A single volume describes an entire spatial slice. To compare signals at two detectors, we must say where each detector was as well as what its clock read. Appendix U uses that example to distinguish a working clock for one simplified universe from a theory that predicts local observations. The same test applies when CERM chooses a clock from geometry.</p>
+  <p class="sources"><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=638">Appendix U.20 · What would an observer actually compare?</a></p>
 </section>
 
 <section aria-labelledby="cerm-geometric-clock">
   <h2 id="cerm-geometric-clock">Why try a clock built from curvature?</h2>
-  <p>The scalar example shows what a good internal label can do. A theory intended to explain physical clocks must also relate the label to the metric that gives a clock’s path its duration. CERM specifies a curvature-dependent proto-time ordering along selected histories. Separately, its homogeneous phase-space reduction constructs a canonical coordinate with a curvature momentum. To relate these readings, the model must match their rates. Physical proper time comes from the conformally scaled metric.</p>
-  <p>On a regular homogeneous constraint branch, the leading matter generator per unit canonical clock reading is the representative matter generator divided by the nonzero clock rate. Conversion to physical proper time multiplies by that same rate divided by the conformal scale. In the semiclassical common-clock limit with weak matter backreaction, the rate cancels and the matched matter state obeys ordinary Schrödinger evolution in physical time. CERM’s restricted local clock algebra neglects spatial-gradient couplings. A concrete next test is to restore them and check whether clock matching, constraint closure and the physical inner product survive together. <a href="#wdw-ref-9">[9]</a></p>
+  <p>The scalar orders the records in the worked example. A comoving clock’s proper duration still has to be calculated from the metric. On the classical background, its proper time <i>τ</i> satisfies d<i>τ</i>/d<i>φ</i> = <i>V</i>/<i>p</i><sub>φ</sub>, where <i>V</i> is the cell’s physical volume. As the cell contracts, equal increments in the scalar reading span shorter proper durations.</p>
+  <p>CERM supplies a different clock from the metric and scale variables. It prescribes a curvature-dependent proto-time ordering along selected histories. Its homogeneous phase-space reduction separately constructs a canonical clock and conjugate curvature momentum. Matching that clock’s Hamiltonian rate to the prescribed proto-time is a further condition. The correspondence calculation uses the canonical reading and the conformally scaled metric directly.</p>
+  <p>On a regular homogeneous constraint branch, the leading matter generator per unit canonical clock reading is the representative matter generator divided by the nonzero clock rate. Conversion to physical proper time multiplies by that same rate divided by the conformal scale. In the semiclassical common-clock limit with weak matter backreaction, the rate cancels and the matched matter state obeys ordinary Schrödinger evolution in physical time. The restricted local bracket uses independent, isotropic cells with spatial gradients and shear omitted and the history factor fixed. A concrete next test is to restore spatial couplings and evolving history, then check whether clock matching, constraint closure and the physical inner product survive together. <a href="#wdw-ref-9">[9]</a></p>
+<p class="cerm-return"><a href="model-basics.html#geometric-clock">How CERM builds a geometric clock</a></p>
 </section>
 
 <section aria-labelledby="wdw-references">
@@ -92,7 +110,7 @@
   </ol>
 </section>
       </article>
-      <p class="sources"><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=601">Read section U.5 in Unfreezing Time</a></p>
+      <p class="sources"><a href="unfreezing-time-and-mass.html">CERM overview paper</a> · <a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=601">Read section U.5 in Unfreezing Time</a></p>
       <nav class="series-next" aria-label="Continue through the approaches">
         <a href="what-cerm-builds-on.html#time">Back to the six approaches</a>
         <a href="loop-quantum-gravity.html">Next · Loop quantum gravity</a>

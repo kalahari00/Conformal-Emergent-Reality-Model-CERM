@@ -146,6 +146,7 @@ p:last-child { margin-bottom: 0; }
 .where-next { padding-bottom: 3.3rem; }
 .where-next ul { padding-left: 1.2rem; }
 .where-next li { margin-bottom: .6rem; }
+.background-reading { margin-top: 1.5rem; font-size: .92rem; }
 .site-footer { padding: 1.8rem 0; font-size: .86rem; }
 .footer-row { flex-wrap: wrap; }
 .site-footer p { margin: 0; }
@@ -206,7 +207,7 @@ p:last-child { margin-bottom: 0; }
         </svg>
           <figcaption>The two triangles have the same angles. Their sides have different lengths.</figcaption>
         </figure>
-        <p>In spacetime, a conformal change preserves the directions a light signal can take. Physicists call this a <strong>light cone</strong>. It marks which events can be connected by signals travelling at or below the speed of light. CERM starts with that structure. What will give it distances and durations?</p>
+        <p>At each event in spacetime, the directions a light signal can take form a <strong>light cone</strong>. The cone separates directions a slower signal can follow from directions it cannot reach. A conformal change preserves that cone. CERM starts with that structure. What will give it distances and durations?</p>
       </section>
 
       <section class="idea" id="physical-scale" aria-labelledby="physical-scale-title">
@@ -228,7 +229,7 @@ p:last-child { margin-bottom: 0; }
       <section class="idea" id="chronos" aria-labelledby="chronos-title">
         <p class="guide-step">Step 3</p>
         <h2 id="chronos-title">Omega carries the present and the past</h2>
-        <p>Imagine two histories that arrive at the same local curvature today. Earlier, one passed through a stretch of higher curvature. CERM lets that past make a difference to the scale today.</p>
+        <p>Imagine two histories in a smooth, uniform model universe. At the end of each, the local curvature is the same. Earlier, one passed through a stretch of higher curvature. CERM lets that past make a difference to the scale today.</p>
         <p>Omega combines two contributions. The first, called <strong>phi</strong>, responds to local curvature now. It includes a response to tidal curvature, the kind associated with stretching and squeezing. The second, <strong>Chronos</strong>, is a running total of contributions from curvature along the history.</p>
         <figure class="guide-figure chart">
           <img src="assets/guide-curvature-chronos.png" alt="Both histories begin and end with the same curvature. History B passes through higher curvature in the middle. The lower chart shows Chronos rising in both histories and ending higher for B." width="720" height="630" loading="lazy" />
@@ -282,7 +283,7 @@ p:last-child { margin-bottom: 0; }
         <details class="basics-math" id="qgup-math">
           <summary>Mathematics and scope of QGUP</summary>
           <div class="basics-math-body">
-            <p>The homogeneous construction pairs a canonical geometric clock with curvature. In the restricted local extension, the volume-normalized clock <i>τ</i><sub>Q</sub> and canonical curvature <i>ℛ</i> obey the commutator below.</p>
+            <p>The homogeneous construction pairs a canonical geometric clock with curvature. The local calculation treats small, isotropic regions independently, with the history factor held fixed. For a fixed semiclassical geometry used in averaging, the volume-normalized clock <i>τ</i><sub>Q</sub> and canonical curvature <i>ℛ</i> obey the commutator below.</p>
             <div class="basics-equations"><span>[τ<sub>Q</sub>(x), ℛ(y)] = i L<sub>P</sub> δ<sub>γ</sub>(x, y)</span></div>
             <p>The spatial delta is normalized in the representative measure. Averaging over a fixed region gives a finite uncertainty bound. Identifying the canonical clock reading with the prescribed proto-time and converting it to proper duration require clock matching.</p>
             <p class="basics-sources"><a href="cosmic-wavepacket.html#ch-3">Explore the clock and curvature pair</a><a href="unfreezing-time.html">Read the foundations paper</a></p>
@@ -294,12 +295,13 @@ p:last-child { margin-bottom: 0; }
         <p class="guide-step">Step 7</p>
         <h2 id="measurements-title">Back to the ruler and the clock</h2>
         <p>At the beginning we asked what gives a physical interval its size. Curvature enters both parts of Omega, through its present value and through what Chronos has accumulated. A quantum spread in curvature can therefore affect the scale that gives a length or duration its value.</p>
-        <p>The same construction has to connect with the physics we already use. The papers recover Einstein gravity when the geometry is classical and the extra scale and history responses are small. They also recover ordinary quantum evolution in physical time when the geometric clock behaves classically and matter has only a weak effect on it.</p>
+        <p>Now let an atom travel between two events. Its path through the physical geometry has a duration. An atomic transition supplies a frequency, and a clock tuned to that transition counts cycles. To predict the count, we need both the geometry and the matter that keeps the beat.</p>
+        <p>The papers recover Einstein gravity when the geometry is classical and the extra scale and history responses are small. In the reduced clock calculation, matter follows ordinary quantum evolution in physical time when its clock is matched to the geometry, the clock behaves classically and matter has only a weak effect on it.</p>
       </section>
 
       <section class="idea where-next" id="matter-and-mass" aria-labelledby="matter-title">
         <h2 id="matter-title">What changes for matter?</h2>
-        <p>A clock or a ruler is made of matter, so the next question is what happens to matter as the geometry evolves. In CERM’s matter extension, certain masses fall as Chronos grows. If two masses both halve, their ratio stays the same. The matter paper looks for quantities that scale differently and could reveal a change.</p>
+        <p>As the geometry evolves, could the matter in our clock change too? In CERM’s matter extension, certain masses fall as Chronos grows. If two masses both halve, their ratio stays the same. The matter paper looks for quantities that scale differently and could reveal a change.</p>
         <details class="basics-math" id="matter-math"><summary>Mathematics of mass ratios</summary><div class="basics-math-body">
 <p>On the common tracking branch, a mass <i>m</i><sub>A</sub> scales inversely with Chronos:</p>
 <div class="basics-equations"><span>m<sub>A</sub>(χ) = m<sub>A,*</sub>/χ</span><span>m<sub>A</sub>/m<sub>B</sub> = m<sub>A,*</sub>/m<sub>B,*</sub></span></div>
@@ -310,10 +312,9 @@ p:last-child { margin-bottom: 0; }
 
       <section class="idea where-next" id="cosmic-picture" aria-labelledby="further-title">
         <h2 id="further-title">Where the papers take this</h2>
-        <p>Follow the story through one <strong>aeon</strong>, a cosmic era. In CERM’s geometric inflation example, early high curvature drives a burst of accelerating expansion. As curvature falls and Chronos grows, the conditions that sustained the acceleration change. The burst ends, and space continues to expand.</p>
+        <p>Follow the story through one <strong>aeon</strong>, a cosmic era. In CERM’s geometric inflation example, the early universe starts with high Ricci curvature, the part associated with how a small volume changes, and little tidal distortion. On the branch worked out in the supplement, that geometry and the growth of Chronos drive a burst of accelerated expansion. As curvature falls and Chronos grows, the conditions that sustained the acceleration change. The burst ends, and space continues to expand.</p>
         <p>Later, galaxies and clusters create pockets of stronger curvature as the background curvature falls. CERM’s dark matter proposal follows an excitation of Omega, the Omegon, as it responds to those local conditions. Far later still, the model follows clocks and rulers themselves as accumulated Chronos changes the matter scales they depend on.</p>
         <p>The end of the story returns to the question that inspired the model. If the old era’s clocks and rulers cease to function, what can its geometry carry into a new beginning? CERM proposes that selected geometric correlations, relationships left by the old era’s history, help set the starting conditions of the next.</p>
-        <p><a href="what-cerm-builds-on.html">Read What CERM Builds On</a> for the earlier models and Penrose’s conformal cyclic cosmology.</p>
         <ul>
           <li><a href="unfreezing-time-and-mass.html">Unfreezing Time and Mass</a> connects the model’s clock, geometry and matter.</li>
           <li><a href="geometric-inflation.html">Geometric Inflation</a> follows a high-curvature example from early acceleration to its end.</li>
@@ -351,6 +352,7 @@ p:last-child { margin-bottom: 0; }
 <p>For expansion with <i>H</i><sub>g</sub> &gt; 0, acceleration corresponds to <i>ε</i><sub>g</sub> &lt; 1. At <i>ε</i><sub>g</sub> = 1, acceleration ends and expansion can continue. The supplement constructs a particular high-Ricci-curvature, low-Weyl-curvature inflationary family and follows its exit at positive curvature.</p>
 <p class="basics-sources"><a href="geometric-inflation.html">Read the construction and its assumptions</a></p></div></details>
         </div>
+        <p class="background-reading"><a href="what-cerm-builds-on.html">Background reading on other approaches to time and Penrose’s cosmic aeons</a></p>
       </section>
     </div>
   </main>

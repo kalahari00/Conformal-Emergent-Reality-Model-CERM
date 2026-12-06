@@ -108,7 +108,12 @@ p:last-child { margin-bottom: 0; }
   text-wrap: balance;
 }
 .guide-hero p { max-width: 39rem; }
+.chapter-contents { border-bottom: 1px solid var(--line); }
+.chapter-contents summary { padding-block: .65rem; cursor: pointer; color: var(--blue); font-size: .94rem; }
+.chapter-contents .guide-contents { display: grid; gap: .3rem; padding: 0 0 .8rem 1rem; border: 0; }
 .entry { padding-top: 1.5rem; }
+.entry .cerm-return { margin-top: 1.25rem; }
+@media print { .chapter-contents { display: none; } }
 .entry section { padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
 .entry section:first-child { padding-top: 0; }
 .entry section:last-child { border-bottom: 0; }
