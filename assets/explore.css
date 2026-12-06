@@ -60,11 +60,21 @@ h1 { font-size:clamp(2.6rem,4.2vw,4rem) }
 article { background:var(--paper); border-radius:16px; padding:clamp(22px,2.05vw,34px); color:var(--ink); scroll-margin-top:12px }
 .label { gap:4px; font-size:.73rem; line-height:1.45; letter-spacing:.12em; font-weight:700; text-transform:uppercase; color:#14675b }
 .return,.back-map { display:none }
-article h3 { font:normal 1.47rem/1.22 Georgia,serif; letter-spacing:-.018em; text-wrap:balance; margin:1.45rem 0 .75rem; color:#125958 }
+article h3 { font:normal 1.47rem/1.22 Georgia,serif; letter-spacing:-.018em; text-wrap:balance; margin:2rem 0 .9rem; color:#125958 }
 h2 { font-size:clamp(1.7rem,2.22vw,2.18rem); margin:12px 0 16px; outline:none; line-height:1.15 }
 figure { background:#edf5f3; border:1px solid #d6e7e2; border-radius:10px; margin-bottom:16px }
 figure svg { width:100%; height:auto; display:block; max-height:143px; font-family:Arial,sans-serif; font-size:14px; fill:#233f5b }
-article p { font-size:1.065rem; line-height:1.62; color:#2b3f54; margin:0 0 .85rem; text-wrap:pretty }
+article p { font-size:1.065rem; line-height:1.67; color:#2b3f54; margin:0 0 .85rem; text-wrap:pretty }
+article p strong { color:#162f45; font-weight:650 }
+.example { width:100%; border-collapse:collapse; margin:1.35rem 0; font-size:.94rem; line-height:1.4; font-variant-numeric:tabular-nums; color:#234456 }
+.example caption { font-weight:650; text-align:left; color:#125958; padding:0 0 .55rem }
+.example th,.example td { border-bottom:1px solid #cadfdd; padding:.55rem .48rem; vertical-align:middle; text-align:left }
+.example thead { background:#e3f1ef }
+.example thead th { font-size:.91em; font-weight:650 }
+.example tbody th { font-weight:500; width:36% }
+.example tbody tr:nth-child(even) { background:#f0f6f5 }
+.example:has(th:nth-child(4)) tbody th { width:auto }
+article .table-note { font-size:.91rem; color:#496074; margin-top:-.6rem }
 article a,summary { color:#115d60; font-size:.93rem; font-weight:600 }
 details { border-block:1px solid #d4e1e4; margin:1rem 0 .9rem }
 summary { cursor:pointer; display:flex; justify-content:space-between; align-items:center; min-height:45px; list-style:none }
@@ -114,6 +124,8 @@ html:not(.interactive) article { max-width:690px; margin:1.2rem auto }
   .map-caption { top:14px }
   .intro { padding-block:22px; gap:.6rem }
   .intro p { font-size:.96rem }
+  .interactive .label { background:var(--paper); position:sticky; top:0; z-index:1; margin-top:-.6rem; padding-block:.65rem; border-bottom:1px solid #dce9e7 }
+  .interactive article :is(a,summary) { scroll-margin-top:3.3rem }
   .interactive .back-map { display:inline-block; margin-top:1.4rem; padding-block:.5rem }
   .interactive .return { display:inline; font-size:.85rem; letter-spacing:0; text-transform:none; flex-shrink:0 }
   h2 { font-size:1.85rem }
@@ -141,6 +153,10 @@ html:not(.interactive) article { max-width:690px; margin:1.2rem auto }
   .label { font-size:.66rem; letter-spacing:.07em }
   h2 { font-size:1.65rem }
   article p { font-size:1.03rem }
+  .example { font-size:.86rem }
+  .example th,.example td { padding:.5rem .27rem; overflow-wrap:normal }
+  .example thead th { font-size:.95em }
+  .example tbody th { width:32% }
   article h3 { font-size:1.35rem }
 }
 @media(max-width:370px){
@@ -157,5 +173,7 @@ html:not(.interactive) article { max-width:690px; margin:1.2rem auto }
   article { break-before:page }
   article:first-child { break-before:auto }
   h2,h3 { break-after:avoid }
-  figure,article p { break-inside:avoid }
+  figure,article p,table { break-inside:avoid }
+  .interactive .label { position:static }
+  .interactive .back-map { display:none }
 }
