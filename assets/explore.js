@@ -70,7 +70,7 @@
   document.addEventListener('click', e => {
     const link = e.target.closest('a');
     if (!link || e.button || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
-    if (link.matches('.return')) {
+    if (link.matches('.return, .back-map')) {
       e.preventDefault();
       current.focus({preventScroll:true});
       map.scrollIntoView({block:'nearest'});

@@ -28,7 +28,7 @@ h1 { font-size:clamp(2.6rem,4.2vw,4rem) }
 .intro p { font-size:1.06rem; color:#c6d5e2; margin-top:.6rem }
 .intro a { display:flex; align-items:center; gap:.6rem; padding:.5rem 0; white-space:nowrap; font-weight:600 }
 .intro svg { width:21px }
-.explorer { display:grid; grid-template-columns:minmax(0,1.48fr) minmax(390px,1fr); gap:1.2rem; align-items:start }
+.explorer { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(390px,1fr); gap:1.2rem; align-items:start }
 .map { min-width:0; border:1px solid #2b465d; border-radius:16px; background:radial-gradient(ellipse at 10% 50%,#153247 0,transparent 54%),linear-gradient(115deg,#0c1d30,#0c2035); overflow:hidden; position:relative; isolation:isolate }
 .sky,.wires { pointer-events:none; position:absolute; inset:0; width:100%; height:100%; z-index:-1 }
 .sky { opacity:.74 }
@@ -59,11 +59,12 @@ h1 { font-size:clamp(2.6rem,4.2vw,4rem) }
 .reader { min-width:0; scroll-margin-top:12px; color-scheme:light }
 article { background:var(--paper); border-radius:16px; padding:clamp(22px,2.05vw,34px); color:var(--ink); scroll-margin-top:12px }
 .label { gap:4px; font-size:.73rem; line-height:1.45; letter-spacing:.12em; font-weight:700; text-transform:uppercase; color:#14675b }
-.return { display:none }
+.return,.back-map { display:none }
+article h3 { font:normal 1.47rem/1.22 Georgia,serif; letter-spacing:-.018em; text-wrap:balance; margin:1.45rem 0 .75rem; color:#125958 }
 h2 { font-size:clamp(1.7rem,2.22vw,2.18rem); margin:12px 0 16px; outline:none; line-height:1.15 }
 figure { background:#edf5f3; border:1px solid #d6e7e2; border-radius:10px; margin-bottom:16px }
 figure svg { width:100%; height:auto; display:block; max-height:143px; font-family:Arial,sans-serif; font-size:14px; fill:#233f5b }
-article p { font-size:1.01rem; line-height:1.55; color:#2b3f54; margin:0 0 .85rem; text-wrap:pretty }
+article p { font-size:1.065rem; line-height:1.62; color:#2b3f54; margin:0 0 .85rem; text-wrap:pretty }
 article a,summary { color:#115d60; font-size:.93rem; font-weight:600 }
 details { border-block:1px solid #d4e1e4; margin:1rem 0 .9rem }
 summary { cursor:pointer; display:flex; justify-content:space-between; align-items:center; min-height:45px; list-style:none }
@@ -85,12 +86,22 @@ html:not(.interactive) .map :is(.origin,.map-foot,.map-caption,.branches) { disp
 html:not(.interactive) .leaves { display:flex; flex-wrap:wrap; margin-bottom:1em }
 html:not(.interactive) article { max-width:690px; margin:1.2rem auto }
 [hidden] { display:none!important }
+@media(min-width:961px) and (max-height:670px){
+  .interactive .map { min-height:0; padding-block:54px; top:4px }
+  .branches { gap:16px }
+  .map-foot { bottom:15px }
+  .map-caption { top:16px }
+}
+@media(min-width:961px) and (max-height:470px){
+  .interactive .map { position:relative; top:auto }
+  .interactive .back-map { display:block; margin-top:1rem }
+}
 @media(max-width:1170px){
   .wrap { width:95% }
   .interactive .map { grid-template-columns:16% 31% 32%; padding-inline:2% 3% }
   .branch { gap:7px; padding-inline:8px }
   .branch svg { width:20px }
-  .explorer { grid-template-columns:minmax(0,1fr) 39%; gap:14px }
+  .explorer { grid-template-columns:minmax(0,1fr) 42%; gap:14px }
 }
 @media(max-width:960px){
   .wrap { width:min(94%,740px) }
@@ -103,6 +114,7 @@ html:not(.interactive) article { max-width:690px; margin:1.2rem auto }
   .map-caption { top:14px }
   .intro { padding-block:22px; gap:.6rem }
   .intro p { font-size:.96rem }
+  .interactive .back-map { display:inline-block; margin-top:1.4rem; padding-block:.5rem }
   .interactive .return { display:inline; font-size:.85rem; letter-spacing:0; text-transform:none; flex-shrink:0 }
   h2 { font-size:1.85rem }
   article { padding:22px 5% }
@@ -128,7 +140,8 @@ html:not(.interactive) article { max-width:690px; margin:1.2rem auto }
   .leaves a:before { width:5px; height:5px }
   .label { font-size:.66rem; letter-spacing:.07em }
   h2 { font-size:1.65rem }
-  article p { font-size:1rem }
+  article p { font-size:1.03rem }
+  article h3 { font-size:1.35rem }
 }
 @media(max-width:370px){
   .branch svg,.leaves a:before { display:none }
@@ -141,5 +154,8 @@ html:not(.interactive) article { max-width:690px; margin:1.2rem auto }
   body { background:white; color:black }
   header,.map,.intro a,.also,.return,footer { display:none!important }
   .explorer,article[hidden] { display:block!important }
-  article { break-inside:avoid }
+  article { break-before:page }
+  article:first-child { break-before:auto }
+  h2,h3 { break-after:avoid }
+  figure,article p { break-inside:avoid }
 }
