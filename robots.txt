@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/sitemap-cerm.xml
