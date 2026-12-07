@@ -31,6 +31,12 @@
 .basics-invitation-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:2rem 4rem;align-items:center}
 .basics-invitation h2{font-size:2rem;margin-bottom:.7rem}.basics-invitation .eyebrow{margin-bottom:.5rem}
 .basics-invitation p:not(.eyebrow){max-width:67ch;color:var(--muted)}
+.background-studies{margin-top:.45rem;font-size:.95rem;color:var(--muted)}
+.background-studies summary{width:fit-content;cursor:pointer;padding:.2rem 0}
+.background-studies summary:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.18em}
+.background-studies ul{padding:0 0 0 1.3rem;margin:.45rem 0 0;line-height:1.5}
+.background-studies li{padding-block:.3rem}
+.background-studies a{text-underline-offset:.18em}
 .basics-background{display:block;width:fit-content;margin-top:.85rem;color:var(--muted);font-size:.95rem;text-decoration:underline;text-underline-offset:.18em}
 .basics-invitation-art{background:#edf5f3;border-radius:9px;overflow:hidden}.basics-invitation-art svg{width:100%;height:auto}
 @media(max-width:950px){.nav-links{gap:1rem}.basics-invitation-grid{gap:2rem;grid-template-columns:minmax(0,1fr) 220px}}
@@ -46,6 +52,17 @@
       <a class="button primary" href="model-basics.html">Follow the story <span aria-hidden="true">→</span></a>
       <a class="button" href="explore-cerm.html">Explore CERM <span aria-hidden="true">→</span></a>
       <a class="basics-background" href="what-cerm-builds-on.html">Background reading · What CERM Builds On</a>
+      <details class="background-studies">
+        <summary>Six approaches to the problem of time</summary>
+        <ul>
+          <li><a href="wheeler-dewitt.html">Wheeler–DeWitt geometrodynamics</a></li>
+          <li><a href="loop-quantum-gravity.html">Loop quantum gravity</a></li>
+          <li><a href="string-theory-and-holography.html">String theory and holography</a></li>
+          <li><a href="causal-dynamical-triangulations.html">Causal dynamical triangulations</a></li>
+          <li><a href="causal-set-theory.html">Causal set theory</a></li>
+          <li><a href="asymptotic-safety.html">Asymptotic safety</a></li>
+        </ul>
+      </details>
     </div><div class="basics-invitation-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-labelledby="start-art-title start-art-desc">
 <title id="start-art-title">A clock and a ruler share a geometric background</title>
 <desc id="start-art-desc">A clock face and a ruler sit on the same curved grid, illustrating CERM’s question about the geometric origin of clocks and rulers.</desc>
