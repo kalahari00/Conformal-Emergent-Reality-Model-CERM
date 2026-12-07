@@ -126,4 +126,4 @@ Questions, comments or collaboration enquiries are welcome at **[kalahari00@gmai
 
 This repository hosts the CERM research hub, individual paper pages and manuscript PDFs. The pages preserve direct PDF access and links to the latest Zenodo releases.
 
-[Sitemap](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/sitemap.xml)
+[Sitemap](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/sitemap-cerm.xml)
