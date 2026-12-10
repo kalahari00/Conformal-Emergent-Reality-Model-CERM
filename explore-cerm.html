@@ -84,7 +84,7 @@
         <h3>Where could the universe get a scale bar?</h3>
         <p>The sailors have an advantage. They can go ashore, measure the distance between two landmarks and write it on the chart. The person drawing a map of the entire universe has a harder problem. The landmarks, the measuring tape, the person holding it and the atoms in the clock all belong to the universe being described.</p>
         <p>General relativity gives us a geometry that responds to matter and energy and tells us how much time a clock accumulates on a journey. The Conformal Emergent Reality Model asks how a geometry with those measurable intervals might arise in the first place.</p>
-        <p>CERM takes the relationships preserved by the light cones as its starting point. It then introduces a physical scale at every event. The name of that field is <strong>Omega</strong>. To see why it has to do more than restore one missing number at the edge of a chart, follow the ship all the way into port.</p>
+        <p>CERM starts with the family of geometries that share those light cones. To do a calculation, we choose one member of the family as our reference, much as the captain chooses one chart. We can put numbers on that chart. What would a clock on the bridge actually read? CERM connects the reference geometry to physical lengths and durations through a field called <strong>Omega</strong>. Follow the ship into port to see how that works.</p>
         <details>
           <summary><span>Explore the mathematics <span class="math-question">Test a light ray and a clock</span></span></summary>
           <div id="conformal-math" class="math-lesson">
@@ -189,8 +189,8 @@
         <p>General relativity gives these observations a precise description through spacetime curvature. One part, called <strong>Ricci curvature</strong>, helps determine how a small cloud of freely falling particles changes its volume. Another part, called <strong>Weyl curvature</strong>, describes the kind of tidal distortion that can stretch the cloud one way and squeeze it another. A planet can produce this distortion in the empty space outside its surface.</p>
         <p>The photographs help separate the two ideas. A full measurement of the curvature would take more than a single photograph or a single ring. We would want to know the initial motion of the beads and watch how their separations change in several directions.</p>
         <h3>How does CERM use the local geometry?</h3>
-        <p>The field that gives physical intervals their scale in CERM is called Omega. One part of Omega, <strong>phi</strong>, responds to the geometry at the event under consideration. To calculate it, CERM starts with the chosen reference geometry and asks for two numbers.</p>
-        <p>The first combines the different components of Weyl curvature into one quantity. The second is the Ricci scalar, a summary of the Ricci part of curvature. The model compares them using a fundamental length called the Planck length. The resulting number determines how much phi changes the scale.</p>
+        <p>The falling beads belong to a physical laboratory. CERM asks an earlier question. If we start with the light cones, what sets the scale that the laboratory’s rulers will measure? First choose one geometry from the family that shares those cones. That choice gives us a reference in which to calculate curvature. We can choose a length unit for the calculation before there is a physical ruler to read.</p>
+        <p>From this same reference geometry take two numbers. One describes tidal distortion through the Weyl tensor. The other, the Ricci scalar, summarizes the Ricci part of curvature. CERM combines them with the Planck length to give a multiplier called <strong>phi</strong>, the local geometric part of Omega. Multiplying phi by Chronos gives the full scale that turns a short reference interval into a physical one.</p>
         <p>There is a subtlety worth keeping from the calculation. Several different patterns of tidal distortion can give the same value of that first number. Some contributions can even cancel. The shape of the ring alone therefore cannot tell us the numerical value of phi. It tells us why we might want a local rule sensitive to distortion in the first place.</p>
         <h3>Can a strongly curved universe have a simple local scale?</h3>
         <p>Picture a universe that looks the same at every location and in every direction. There is no special direction along which a tiny sphere should stretch more than along another. In this ideal geometry the Weyl part vanishes. CERM’s local multiplier is then exactly one, even when the Ricci scalar is large and positive.</p>
@@ -199,25 +199,26 @@
         <details>
           <summary><span>Explore the mathematics <span class="math-question">Calculate the local scale from curvature</span></span></summary>
           <div id="local-math" class="math-lesson">
-            <p>Which part of the bending at an event changes the local scale, and by how much?</p>
-            <p class="foundation-link"><a href="math-geometry-and-metrics.html#curvature">What Ricci and Weyl curvature measure</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
-            <div class="math-line">φ = exp(L<sub>P</sub>² 𝒲 / R<sub>γ</sub>)</div>
+            <p>Whose curvature goes into the local scale law? The subscript γ tells us to use the chosen reference metric. The conformal family alone leaves the scale open. Once we choose γ, we can calculate its curvature and express it in a reference length unit.</p>
+            <p class="foundation-link"><a href="math-geometry-and-metrics.html#curvature">What Ricci and Weyl curvature measure</a> · <a href="math-notation.html#exponentials">How to read exp(x)</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">Ω<sub>geom</sub> = φ = exp(L<sub>P</sub>² 𝒲 / R<sub>γ</sub>)</div>
             <dl class="term-meanings">
-              <div><dt>𝒲</dt><dd>The Weyl invariant combines the components of tidal curvature into one scalar by contracting the representative Weyl tensor with itself. Its value can have either sign.</dd></div>
-              <div><dt>R<sub>γ</sub></dt><dd>The positive Ricci scalar of the representative geometry sets the curvature against which the Weyl invariant is compared.</dd></div>
-              <div><dt>L<sub>P</sub>²</dt><dd>The squared Planck length supplies the units needed to make the ratio inside the exponential a pure number.</dd></div>
-              <div><dt>exp(…) and φ</dt><dd>The exponential turns that number into the positive local scale factor φ. A zero exponent gives one, and a positive exponent gives a multiplier larger than one.</dd></div>
+              <div><dt>R<sub>γ</sub></dt><dd>The Ricci scalar calculated from γ has units of one divided by length squared. The model uses the branch where R<sub>γ</sub> is positive. The physical metric g has its own Ricci scalar, written R<sub>g</sub>.</dd></div>
+              <div><dt>𝒲</dt><dd>Combine the Weyl tensor of γ with itself to get one number at the event. This contraction has units of one divided by length to the fourth power. It can have either sign.</dd></div>
+              <div><dt>L<sub>P</sub></dt><dd>The Planck length is the model’s reference length here. Its square supplies the two powers of length needed in the exponent.</dd></div>
+              <div><dt>exp(…) and φ</dt><dd>Raise the number e (about 2.718) to the power in parentheses. The result φ, also written Ω<sub>geom</sub>, is a positive multiplier.</dd></div>
             </dl>
             <p>General relativity uses the Weyl tensor to describe tidal curvature. CERM makes a further choice about how its invariant affects scale. A homogeneous, isotropic universe has vanishing Weyl curvature, so its local multiplier is one even when its Ricci scalar is large.</p>
             <h4 class="worked-heading">Work through the calculation</h4>
-            <h4>What curvature information would the bead experiment need?</h4>
-            <p>The bead pattern illustrates tides. To get a number for the exponential, use the curvature tensor at the event to calculate 𝒲. Then form the ratio in the exponent. Call its value x.</p>
-            <div class="math-line">x = L<sub>P</sub>² 𝒲 / R<sub>γ</sub><br>φ = exp(x)</div>
-            <p>Why include the Planck length L<sub>P</sub>? The units of 𝒲 are inverse length to the fourth power. Dividing by R<sub>γ</sub>, which has units of inverse length squared, leaves inverse length squared. Multiplying by L<sub>P</sub>² makes x a pure number, suitable for an exponential.</p>
-            <h4>Change one input</h4>
-            <p>For an illustrative curvature ratio giving x = 0.10, the multiplier is exp(0.10) ≈ 1.105. At fixed χ, a short ruler interval in the reference geometry then corresponds to a physical length about 10.5% larger than at φ = 1. Double R<sub>γ</sub> while holding 𝒲 fixed. Now x = 0.05 and φ ≈ 1.051. A larger positive Ricci scalar has reduced the local response in this comparison. In exactly homogeneous and isotropic geometry the Weyl tensor vanishes, so x = 0 and φ = 1 for every positive R<sub>γ</sub>.</p>
+            <h4>If the curvature has units, what number goes into exp?</h4>
+            <p>Suppose the Ricci scalar at an event is 2/L<sub>P</sub>². Multiply by L<sub>P</sub>² and the length units cancel, leaving 2. This is what it means to quote that curvature in Planck units. Give the Weyl contraction an illustrative value of 0.20/L<sub>P</sub>⁴. Multiplying by L<sub>P</sub>⁴ leaves 0.20.</p>
+            <div class="math-line">x = L<sub>P</sub>² 𝒲 / R<sub>γ</sub><br>= (L<sub>P</sub>⁴ 𝒲) / (L<sub>P</sub>² R<sub>γ</sub>)<br>= 0.20 / 2 = 0.10</div>
+            <p>The middle line is the same fraction with its top and bottom multiplied by L<sub>P</sub>². Written this way, both entries are pure numbers. The exponential now gives φ = exp(0.10) ≈ 1.105.</p>
+            <h4>When does a physical ruler enter?</h4>
+            <p>Take the same short reference interval and hold Chronos fixed. Compared with φ = 1, the interval is now about 10.5% longer in the physical geometry. That last step uses the full scale Ω = φχ. The curvature supplied one factor, and the accumulated history supplies the other.</p>
+            <p>Try changing the geometry. Double the positive R<sub>γ</sub> while keeping 𝒲 fixed. The exponent drops to 0.20/4 = 0.05 and φ drops to about 1.051. In an exactly homogeneous and isotropic geometry the Weyl tensor vanishes altogether, giving φ = 1 for every positive R<sub>γ</sub>.</p>
             <p>In a local experiment where the scale changes negligibly and the extra history and curvature responses are small, the CERM paper recovers the leading Einstein relation between physical spacetime curvature and matter stress-energy. That correspondence needs the additional dynamics. Setting the Weyl invariant to zero by itself only sets φ to one. <a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=5">Read the local Einstein limit in §3.1.</a></p>
-            <p><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=23">Read how the Weyl invariant enters the scale law in Unfreezing Time, §2.2 (PDF)</a></p>
+            <p><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=223">See the reference units in Unfreezing Time, Appendix A.1, Eq. (A.1)</a> · <a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=224">Read the local scale law in Appendix A.2</a></p>
             <nav class="math-continue" aria-label="Continue the math lessons"><a href="#proto-math">Next calculation · Proto-time →</a></nav>
           </div>
         </details>
@@ -466,7 +467,7 @@
             <p class="foundation-link"><a href="math-notation.html#powers">How to read a square root</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
             <div class="math-line">dτ/dλ = √(R<sub>γ</sub>/R<sub>0</sub>)</div>
             <dl class="term-meanings">
-              <div><dt>λ</dt><dd>Lambda orders points on the chosen history. A step in λ gives a reference with which to compare changes before a material clock has been constructed.</dd></div>
+              <div><dt>λ</dt><dd>Lambda is a dimensionless label that orders points on a history. To compare two histories, use the same forward direction and the same convention for one step of λ on each.</dd></div>
               <div><dt>τ and dτ/dλ</dt><dd>Tau denotes proto-time. Its derivative gives the advance in proto-time per small step of that ordering.</dd></div>
               <div><dt>R<sub>γ</sub>/R<sub>0</sub></dt><dd>Divide the positive representative Ricci curvature at the event by a fixed positive reference curvature. The ratio compares curvatures in the same units.</dd></div>
               <div><dt>√</dt><dd>The positive square root selects the advancing branch used here. Quadrupling the curvature doubles the advance per unit of λ.</dd></div>

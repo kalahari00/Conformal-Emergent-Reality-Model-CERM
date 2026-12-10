@@ -215,7 +215,8 @@ p:last-child { margin-bottom: 0; }
       <section class="idea" id="physical-scale" aria-labelledby="physical-scale-title">
         <p class="guide-step">Step 2</p>
         <h2 id="physical-scale-title">Omega builds physical spacetime</h2>
-        <p>CERM starts its calculations with a <strong>reference geometry</strong> from the conformal family. It then assigns a number to every event, called <strong>Omega</strong>. A field is an assignment like this, the way a temperature field gives a temperature at each place.</p>
+        <p>The light cones still leave us a choice of scale. Pick one geometry from that family as a <strong>reference geometry</strong>. Think of drawing a triangle on a chart. We can say how many grid squares its base spans before we know the distance a traveler would cross. The reference geometry lets us put numbers on intervals and calculate curvature in much the same way.</p>
+        <p>What gives those intervals their physical size? CERM assigns a number called <strong>Omega</strong> to every event. Physicists call an assignment like this a field, just as a temperature field gives the temperature at each place.</p>
         <p>Omega turns a reference interval into a physical length or duration. If Omega doubles at an event, the same small reference interval has twice the physical length or duration it had before. The directions light can travel stay the same. The result is the physical geometry that clocks and rulers measure.</p>
         <p>So what sets the value of Omega?</p>
         <details class="basics-math" id="basics-scale-math">
@@ -248,11 +249,12 @@ p:last-child { margin-bottom: 0; }
           <div class="basics-math-body">
             <p class="basics-sources"><a href="math-rates-and-accumulation.html#accumulation">An integral as an accumulated total</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
             <p>The two curves in the upper chart meet again at the right edge. Why do the curves in the lower chart stay apart? First calculate what the local geometry contributes. CERM calls that factor φ (phi).</p>
-            <div class="basics-equations"><span>Ω = φχ</span><span>φ = exp(L<sub>P</sub><sup>2</sup> W/R<sub>γ</sub>)</span></div>
-            <p>Here W measures a contraction of the tidal (Weyl) curvature, R<sub>γ</sub> is the positive representative Ricci curvature, and L<sub>P</sub> is the Planck length. In each exactly uniform and isotropic background, W = 0, so φ = exp(0) = 1. The entire scale is then χ (Chronos).</p>
+            <div class="basics-equations"><span>Ω = φχ</span><span>Ω<sub>geom</sub> = φ = exp(L<sub>P</sub>² 𝒲 / R<sub>γ</sub>)</span></div>
+            <p>Read γ as a reminder of the geometry we chose in Step 2. Its Ricci scalar R<sub>γ</sub> has units of inverse length squared. Its Weyl contraction 𝒲 combines tidal curvature with itself and has units of inverse length to the fourth power. Dividing 𝒲 by R<sub>γ</sub> leaves inverse length squared. Multiplying by the Planck length squared removes those units. That leaves a number we can use as an exponent.</p>
+            <p>In the smooth universes pictured above, every direction is alike at every point. The Weyl tensor vanishes, so φ = exp(0) = 1 even where the positive Ricci scalar is large. That gives us a particularly clear view of Chronos, because the full scale Ω is then just χ.</p>
             <p>Give the comparison simple numbers. Suppose the histories end with χ<sub>A</sub> = 2 and χ<sub>B</sub> = 2.4 because B accumulated more during the middle stretch. An equal small reference length has physical lengths in the ratio 2.4/2 = 1.2. B’s length is 20% larger. Once their curvature histories rejoin, equal additions to Chronos preserve the gap of 0.4.</p>
             <p class="basics-sources">
-              <a href="explore-cerm.html#chronos-math">Calculate the area under two curvature histories</a>
+              <a href="explore-cerm.html#local-math">Work through the units of the local factor</a><a href="explore-cerm.html#chronos-math">Calculate the area under two curvature histories</a>
             </p>
           </div>
         </details>
