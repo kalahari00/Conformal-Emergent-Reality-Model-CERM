@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Energy balance and cosmic expansion · CERM</title>
+  <meta name="description" content="Count particles in an expanding cube. Follow its volume, pressure and energy to the equation that fixes an allowed expansion rate.">
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/math-energy-and-expansion.html">
+  <link rel="stylesheet" href="assets/math-foundations.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to the lesson</a>
+<header><nav class="wrap" aria-label="Site navigation">
+  <a class="brand" href="index.html" aria-label="CERM home"><span aria-hidden="true">Ω</span> CERM</a>
+  <a href="model-basics.html">Model Basics</a><a href="explore-cerm.html">Explore CERM</a>
+</nav></header>
+<main id="main" class="wrap">
+  <div class="heading"><p class="trail"><a href="math-foundations.html">Math foundations</a></p>
+    <h1>Energy balance and cosmic expansion</h1><p>Count particles in an expanding cube. Follow its volume, pressure and energy to the equation that fixes an allowed expansion rate.</p>
+  </div>
+  <div class="reading">
+    <nav class="contents" aria-label="On this page"><p>On this page</p>
+      <ul>
+          <li><a href="#density">What changes when the marks move apart?</a></li>
+          <li><a href="#expansion">How fast is the distance growing?</a></li>
+          <li><a href="#balance">Which expansion rates fit the density?</a></li>
+          <li><a href="#efolds">How much expansion has accumulated?</a></li>
+        <li><a href="#applications">Use this in CERM</a></li>
+      </ul>
+    </nav>
+    <article class="chapter">
+      <section id="density">
+        <h2>What changes when the marks move apart?</h2>
+        <p>Imagine marking eight points, one at each corner of a cube. Its edges measure one metre. Inside you count 24 particles. Now let every distance between marks double, while the same particles stay inside. How crowded is the cube the second time you count?</p>
+        <p>Each edge is two metres long. The base covers 2 × 2 = 4 square metres, and the cube extends another two metres in height. Its new volume is eight cubic metres. The count is still 24, so the density falls from 24 particles per cubic metre to 24/8 = 3. This is why cosmologists keep track of whether a number measures a quantity or a density.</p>
+        <div class="math-line">V = V<sub>0</sub>a³</div>
+        <p>The scale factor <i>a</i> gives the ratio of an edge length to its starting length. We chose <i>a</i> = 1 at the first count. Each of the three directions contributes one factor of <i>a</i> to the volume. In cosmology, the marks can stand for points carried along by a uniform expansion.</p>
+        <p>Energy density needs one more idea. A gas pushing a piston can lose energy even when all its particles remain inside. At a constant pressure of 2 pascals, a piston that lets the gas expand by 0.1 cubic metre lets it do 0.2 joule of work. With no heat exchange, that much energy leaves the gas. For a uniformly expanding cosmic fluid, the local balance has the same pressure-work term. Write the energy in a moving volume as density times volume, <i>E</i> = ρ<i>V</i>. For a separately conserved fluid, small changes obey</p>
+        <div class="math-line">d(ρV) = −p dV</div>
+        <p>Positive pressure <i>p</i> and growing volume <i>V</i> give a negative change on the right. Even if pressure is negligible so that the energy in the cube stays fixed, spreading it over more volume lowers its density.</p>
+      </section>
+      <section id="expansion">
+        <h2>How fast is the distance growing?</h2>
+        <p>Suppose a marked edge measures 10 metres and is growing at 0.2 metre per second at that instant. Another edge twice as long grows at 0.4 metre per second under the same uniform expansion. Dividing growth rate by current length gives the same answer for both, 0.02 per second.</p>
+        <div class="math-line">H = (1/a) da/dt</div>
+        <p>The derivative <i>da/dt</i> gives the slope of the scale-factor curve at the moment we look. Dividing by <i>a</i> gives the fractional expansion rate <i>H</i>. Since volume grows as <i>a</i>³, its fractional growth rate is 3<i>H</i>, one contribution from each direction. Putting this into the pressure-work balance gives the density change per unit time, dρ/dt = −3<i>H</i>(ρ + <i>p</i>), with pressure and energy density in the same units.</p>
+        <p>To learn whether the expansion accelerates, follow the slope itself. Over successive equal time intervals, lengths of 10, 11 and 12 metres give equal gains. Lengths of 10, 11 and 12.2 metres give a larger average speed in the second interval.</p>
+      </section>
+      <section id="balance">
+        <h2>Which expansion rates fit the density?</h2>
+        <p>A <em>constraint</em> tells you which values can occur together in a single snapshot. Take CERM’s spatially flat, uniform, matter-free example in its Einstein-gravity limit. Its Friedmann constraint relates the representative expansion rate <i>H</i><sub>γ</sub> to two energy densities, the Chronos potential <i>U</i> and the history response ρ<sub>hist</sub>. The constant κ converts their sum into units of inverse time squared.</p>
+        <div class="math-line">H<sub>γ</sub>² = (κ/3)(U + ρ<sub>hist</sub>)</div>
+        <p>Compare two expanding snapshots with the same κ. Suppose the total density in the second is four times the first. First multiply the right-hand side by four. Then take the positive square root to find the expanding rate. The new <i>H</i><sub>γ</sub> is twice the original. To follow one universe from one snapshot to the next, the model also tracks how the history sector exchanges energy as <i>U</i> changes. <a href="explore-cerm.html#exchange-math">Work through that exchange.</a></p>
+        <p>The subscript γ matters. CERM measures the physical distance using <i>a</i><sub>g</sub> = χ<i>a</i><sub>γ</sub> on this background and the physical duration using d<i>t</i><sub>g</sub> = χ d<i>t</i><sub>γ</sub>. A physical expansion rate uses both conversions. <a href="explore-cerm.html#expansion-math">Calculate the rate a physical clock assigns.</a></p>
+      </section>
+      <section id="efolds">
+        <h2>How much expansion has accumulated?</h2>
+        <p>One e-fold multiplies a length by <i>e</i>, about 2.718. A second e-fold multiplies it by <i>e</i> again. The natural logarithm answers the reverse question. If we know the final and initial scale factors, what exponent gives their ratio?</p>
+        <div class="math-line">N = ln(a<sub>final</sub>/a<sub>initial</sub>)</div>
+        <p>In the inflation supplement, the worked example accumulates about 63.88 e-folds of physical expansion before acceleration ends. The calculation identifies the end by tracking when the slope of the physical scale factor stops increasing. <a href="explore-cerm.html#inflation-math">Follow the example to its exit.</a></p>
+        <p>A cube’s edge doubles, then doubles again. How many e-folds have elapsed? How has the particle density changed if the count stayed fixed?</p>
+        <details>
+          <summary>Check your reasoning</summary>
+          <p>The length ratio is 2 × 2 = 4, so <i>N</i> = ln 4 ≈ 1.39. The volume has grown by 4³ = 64 and the particle density is one sixty-fourth of its starting value. To tell whether the edge sped up, you would also need timing information.</p>
+        </details>
+      </section>
+      <section id="applications"><h2>Use this in CERM</h2>
+        <ul>
+          <li><a href="explore-cerm.html#exchange-math">Energy exchange</a></li>
+          <li><a href="explore-cerm.html#inflation-math">The end of geometric inflation</a></li>
+        </ul>
+      </section>
+      <nav class="pager" aria-label="Continue reading"><a href="math-waves-and-uncertainty.html">← Waves, spread and quantum uncertainty</a><a href="explore-cerm.html#conformal-math">Work through the CERM equations →</a></nav>
+    </article>
+  </div>
+</main>
+<footer><nav class="wrap" aria-label="More from CERM"><a href="index.html">Research hub</a><a href="math-foundations.html">Math foundations</a><a href="unfreezing-time-and-mass.html">Unfreezing Time and Mass</a><a href="sitemap-cerm.xml">Sitemap</a></nav></footer>
+</body></html>

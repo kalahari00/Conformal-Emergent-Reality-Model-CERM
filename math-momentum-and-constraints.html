@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Momentum, constraints and internal clocks · CERM</title>
+  <meta name="description" content="A photograph locates a glider. Work out what else you need to predict where it goes, then use one moving part to time another.">
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/math-momentum-and-constraints.html">
+  <link rel="stylesheet" href="assets/math-foundations.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to the lesson</a>
+<header><nav class="wrap" aria-label="Site navigation">
+  <a class="brand" href="index.html" aria-label="CERM home"><span aria-hidden="true">Ω</span> CERM</a>
+  <a href="model-basics.html">Model Basics</a><a href="explore-cerm.html">Explore CERM</a>
+</nav></header>
+<main id="main" class="wrap">
+  <div class="heading"><p class="trail"><a href="math-foundations.html">Math foundations</a></p>
+    <h1>Momentum, constraints and internal clocks</h1><p>A photograph locates a glider. Work out what else you need to predict where it goes, then use one moving part to time another.</p>
+  </div>
+  <div class="reading">
+    <nav class="contents" aria-label="On this page"><p>On this page</p>
+      <ul>
+          <li><a href="#momentum">Where will the glider be a second from now?</a></li>
+          <li><a href="#constraint">Which combinations are allowed?</a></li>
+          <li><a href="#internal-clock">Can one moving part time another?</a></li>
+          <li><a href="#history">What is paired with accumulated history?</a></li>
+        <li><a href="#applications">Use this in CERM</a></li>
+      </ul>
+    </nav>
+    <article class="chapter">
+      <section id="momentum">
+        <h2>Where will the glider be a second from now?</h2>
+        <p>A camera photographs a glider beside the 3-metre mark on a straight air track. A second later, where should we look for it? A glider coasting to the right at 2 metres per second will reach 5 metres. One coasting equally fast to the left will reach 1 metre. Both could have made the photograph. We need a way to record how the glider was moving when the shutter opened.</p>
+        <p>Choose the rightward direction as positive. Call the position <i>x</i>, the mass <i>m</i>, and the signed velocity <i>v</i>. At ordinary speeds, the momentum <i>p</i> of a glider of constant mass is its mass times its velocity. For a 2-kilogram glider moving right, the calculation reads</p>
+        <div class="math-line">p = m × v = 2 kg × 2 m/s = 4 kg m/s.</div>
+        <p>Moving left gives −4. We write the two readings together as (<i>x</i>, <i>p</i>). The first locates the glider. Dividing the second by its mass gives the velocity with which to start the prediction. If a spring pulls on the glider, its force tells us how the momentum changes next. Position and momentum form a <strong>canonical pair</strong>. Given the force law, we can follow both through time.</p>
+      </section>
+
+      <section id="constraint">
+        <h2>Which combinations are allowed?</h2>
+        <p>Suppose the launcher gives our glider exactly 4 joules of kinetic energy, the energy of motion. The kinetic energy equals half the mass times the speed squared. Squaring removes the sign, so the glider can have this energy going either way.</p>
+        <div class="math-line">½ × 2 kg × (2 m/s)² = 4 joules.</div>
+        <p>Try a speed of 3 metres per second and you get 9 joules. That possibility drops out. A condition that selects allowed combinations of quantities is called a <strong>constraint</strong>. We could write this one as “kinetic energy − 4 joules = 0”. The zero means the two sides balance. The glider is moving even while this difference stays zero.</p>
+        <p>CERM uses a gravitational constraint to relate the state of geometry to the matter present. The glider illustrates how to read an equation with zero on one side. The gravitational equation gets its particular balance from the model’s dynamics.</p>
+      </section>
+
+      <section id="internal-clock">
+        <h2>Can one moving part time another?</h2>
+        <p>Put a second glider on a parallel track. It passes successive painted marks just once, at a steady rate. At each mark, record where the first glider is. The mark number labels its motion. If the second glider reverses, it can pass the same mark twice. Its position alone then gives an ambiguous reading. Using part of a system as an <strong>internal clock</strong> requires a stretch of motion over which its reading advances reliably.</p>
+        <p>CERM builds a clock coordinate τ<sub>c</sub> (“tau sub c”) from geometry. The subscript identifies the canonical clock. To use it for the prescribed proto-time τ, their rates must be matched. On a suitable branch where its rate is nonzero, the paper solves the constraint for the momentum paired with this reading. Write that momentum as Π<sub>τ</sub> (“pi sub tau”). Write H<sub>τ</sub> for the quantity that generates change in the remaining system per unit of clock reading. In the reduced description the balance takes the form</p>
+        <div class="math-line">Π<sub>τ</sub> + H<sub>τ</sub> = 0, so Π<sub>τ</sub> = −H<sub>τ</sub>.</div>
+        <p>How can that balance describe quantum evolution? In quantum mechanics the clock momentum acts on a wave by taking its rate of change with τ. Substituting this rule into the balance tells us how the wave evolves between readings. For two matter waves with a fixed energy difference, one familiar change is their relative <strong>phase</strong>, how far one has advanced through its cycle compared with the other. In ordinary quantum mechanics the magnitude of that phase rate in radians per second is the energy difference divided by ℏ, the reduced Planck constant.</p>
+        <p>In units that retain the reduced Planck constant ℏ, write the clock momentum operator as −iℏ ∂/∂τ<sub>c</sub>. The symbol ∂/∂τ<sub>c</sub> means take the rate of change with clock reading τ<sub>c</sub> while holding the other arguments of the wave fixed. Applying the constraint to a wave Ψ gives</p>
+        <div class="math-line">−iℏ ∂Ψ/∂τ<sub>c</sub> + Ĥ<sub>τ</sub>Ψ = 0<br>iℏ ∂Ψ/∂τ<sub>c</sub> = Ĥ<sub>τ</sub>Ψ.</div>
+        <p>The second line moves the derivative to the other side of the equality. A hat marks an operator. Here the operator on the right tells us how the wave changes when this clock advances. To express its prediction in seconds, we still need the physical rate of this clock.</p>
+        <p>Suppose the phase advances by 3 radians per clock unit and our internal clock gains 2 units per physical second. We measure 3 × 2 = 6 radians per second. In CERM the conversion uses the rate of a sufficiently classical geometric clock shared across a small experiment. When matter perturbs the geometry weakly and the clock and matter descriptions are matched, the clock-rate factors cancel. The resulting matter wave evolves by the familiar Schrödinger equation in physical proper time. <a href="explore-cerm.html#quantum-math">Follow the conversion to physical time.</a></p>
+      </section>
+
+      <section id="history">
+        <h2>What is paired with accumulated history?</h2>
+        <p>The clock construction pairs its geometric reading with a momentum proportional to curvature. CERM also tracks how much curvature has accumulated along a history. This record is Chronos, written χ (“chi”). Its partner p<sub>χ</sub> describes the response to changing that record. In the paper’s homogeneous vacuum history calculation, the product of p<sub>χ</sub> and the positive curvature R<sub>γ</sub> stays constant.</p>
+        <p>Try a negative initial response. In fixed units p<sub>χ</sub> = −2 and R<sub>γ</sub> = 6. Later p<sub>χ</sub> reaches −4. What curvature preserves the product? Can Chronos keep growing?</p>
+        <details><summary>Check your reasoning</summary>
+          <p>The initial product is −12. Dividing −12 by −4 gives a later curvature of 3. Each equal step of this history adds an amount to Chronos proportional to the curvature during that step. Positive curvature keeps adding to the record. The rate of addition at the later reading is half the earlier rate. <a href="explore-cerm.html#momentum-math">Work through the history response in CERM.</a></p>
+        </details>
+      </section>
+      <section id="applications"><h2>Use this in CERM</h2>
+        <ul>
+          <li><a href="explore-cerm.html#momentum-math">History momentum</a></li>
+          <li><a href="explore-cerm.html#quantum-math">Quantum evolution in physical time</a></li>
+        </ul>
+      </section>
+      <nav class="pager" aria-label="Continue reading"><a href="math-ratios-and-measurements.html">← Ratios, measurements and changing standards</a><a href="math-waves-and-uncertainty.html">Waves, spread and quantum uncertainty →</a></nav>
+    </article>
+  </div>
+</main>
+<footer><nav class="wrap" aria-label="More from CERM"><a href="index.html">Research hub</a><a href="math-foundations.html">Math foundations</a><a href="unfreezing-time-and-mass.html">Unfreezing Time and Mass</a><a href="sitemap-cerm.xml">Sitemap</a></nav></footer>
+</body></html>

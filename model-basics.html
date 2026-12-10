@@ -221,9 +221,14 @@ p:last-child { margin-bottom: 0; }
         <details class="basics-math" id="basics-scale-math">
           <summary>Mathematics of conformal geometry and Omega</summary>
           <div class="basics-math-body">
-            <p>The representative metric <i>γ</i> describes the reference geometry, and <i>g</i> is the physical metric. The scale factor is positive. The active physical domain of CERM uses positive representative Ricci curvature <i>R</i><sub>γ</sub>.</p>
-            <div class="basics-equations"><span>g<sub>μν</sub> = Ω<sup>2</sup>γ<sub>μν</sub></span><span>dt<sub>g</sub> = Ω dt<sub>γ</sub></span></div>
-            <p>The metric gives squared intervals, so it carries the square of the length or duration multiplier. The duration relation applies along the same timelike path. The two metrics share their light cones.</p>
+            <p class="basics-sources"><a href="math-geometry-and-metrics.html#metric">How to read a metric</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <p>Imagine that a small triangle on the chart has a base of three reference length units. Where Omega is constant at two, the corresponding physical base measures six units. What does the metric do to give that answer?</p>
+            <div class="basics-equations"><span>g<sub>μν</sub> = Ω<sup>2</sup>γ<sub>μν</sub></span><span>dℓ<sub>g</sub> = Ω dℓ<sub>γ</sub></span></div>
+            <p>A metric gives a <em>squared</em> interval. The representative metric γ assigns the base a squared length of 3² = 9. The physical metric g multiplies this by Ω² = 4. Taking the square root of 36 gives the length 6. Each side gains the same factor, so the angles agree.</p>
+            <p>Along a clock’s path, each small reference duration likewise contributes dt<sub>g</sub> = Ω dt<sub>γ</sub> to physical time. For a light ray the squared spacetime interval is zero. Multiplying zero by four leaves it zero, which is how the same light cone survives the change of scale.</p>
+            <p class="basics-sources">
+              <a href="explore-cerm.html#conformal-math">Work through a light signal on the map</a>
+            </p>
           </div>
         </details>
       </section>
@@ -241,9 +246,14 @@ p:last-child { margin-bottom: 0; }
         <details class="basics-math" id="basics-history-math">
           <summary>Mathematics of the two contributions</summary>
           <div class="basics-math-body">
-            <p>Omega is the product of the local geometric factor <i>φ</i> and the history factor <i>χ</i>, called Chronos.</p>
+            <p class="basics-sources"><a href="math-rates-and-accumulation.html#accumulation">An integral as an accumulated total</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <p>The two curves in the upper chart meet again at the right edge. Why do the curves in the lower chart stay apart? First calculate what the local geometry contributes. CERM calls that factor φ (phi).</p>
             <div class="basics-equations"><span>Ω = φχ</span><span>φ = exp(L<sub>P</sub><sup>2</sup> W/R<sub>γ</sub>)</span></div>
-            <p><i>W</i> is the Weyl curvature contraction used by the model, and <i>L</i><sub>P</sub> is the reference Planck length. In a homogeneous, isotropic universe, the Weyl curvature vanishes and Omega equals Chronos. In the chart the higher curvature across one stretch produces a larger integral over the shared history parameter.</p>
+            <p>Here W measures a contraction of the tidal (Weyl) curvature, R<sub>γ</sub> is the positive representative Ricci curvature, and L<sub>P</sub> is the Planck length. In each exactly uniform and isotropic background, W = 0, so φ = exp(0) = 1. The entire scale is then χ (Chronos).</p>
+            <p>Give the comparison simple numbers. Suppose the histories end with χ<sub>A</sub> = 2 and χ<sub>B</sub> = 2.4 because B accumulated more during the middle stretch. An equal small reference length has physical lengths in the ratio 2.4/2 = 1.2. B’s length is 20% larger. Once their curvature histories rejoin, equal additions to Chronos preserve the gap of 0.4.</p>
+            <p class="basics-sources">
+              <a href="explore-cerm.html#chronos-math">Calculate the area under two curvature histories</a>
+            </p>
           </div>
         </details>
       </section>
@@ -257,9 +267,14 @@ p:last-child { margin-bottom: 0; }
         <details class="basics-math" id="geometric-clock-math">
           <summary>Mathematics of proto-time and Chronos</summary>
           <div class="basics-math-body">
-            <p><i>λ</i> is the parameter used to label steps along the selected history. In the positive-curvature domain, <i>R</i><sub>γ</sub> is the representative Ricci scalar, and <i>R</i><sub>0</sub> and <i>γ</i><sub>de</sub> are fixed positive constants.</p>
+            <p class="basics-sources"><a href="math-rates-and-accumulation.html#clocks">Which clock a derivative uses</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <p>Follow two stretches of equal width in λ, the label that orders a history. Throughout one stretch let the curvature equal its reference value R<sub>0</sub>. Throughout the other let it equal 4R<sub>0</sub>. The positive-root ordering law gives the advance of proto-time τ per step. A second law gives the Chronos gain per unit of τ.</p>
             <div class="basics-equations"><span>dτ/dλ = √(R<sub>γ</sub>/R<sub>0</sub>)</span><span>dχ/dτ = γ<sub>de</sub>√(R<sub>γ</sub>/R<sub>0</sub>)</span></div>
-            <p>Multiplying gives dχ/dλ = γ<sub>de</sub>R<sub>γ</sub>/R<sub>0</sub>. The physical duration described in step 2 uses a clock’s path in the physical metric. The geometric clock must be matched to that duration to describe evolution in physical seconds.</p>
+            <p>For one unit of λ at R<sub>0</sub>, proto-time advances by one and Chronos gains γ<sub>de</sub>, the positive accumulation constant. At 4R<sub>0</sub>, proto-time advances by two. Each of those two units now adds 2γ<sub>de</sub> to Chronos, giving a total of 4γ<sub>de</sub>.</p>
+            <p>This multiplication explains the different powers of curvature. Four times the curvature gives twice the proto-time advance and four times the Chronos gain for the same λ step. To assign seconds to the step we also need the physical metric and the clock’s path.</p>
+            <p class="basics-sources">
+              <a href="explore-cerm.html#proto-math">Compare the proto-time accumulated by two histories</a>
+            </p>
           </div>
         </details>
       </section>
@@ -285,10 +300,16 @@ p:last-child { margin-bottom: 0; }
         <details class="basics-math" id="qgup-math">
           <summary>Mathematics and scope of QGUP</summary>
           <div class="basics-math-body">
-            <p>The homogeneous construction pairs a canonical geometric clock with curvature. The local calculation treats small, isotropic regions independently, with the history factor held fixed. For a fixed semiclassical geometry used in averaging, the volume-normalized clock <i>τ</i><sub>Q</sub> and canonical curvature <i>ℛ</i> obey the commutator below.</p>
-            <div class="basics-equations"><span>[τ<sub>Q</sub>(x), ℛ(y)] = i L<sub>P</sub> δ<sub>γ</sub>(x, y)</span></div>
-            <p>The spatial delta is normalized in the representative measure. Averaging over a fixed region gives a finite uncertainty bound. Identifying the canonical clock reading with the prescribed proto-time and converting it to proper duration require clock matching.</p>
-            <p class="basics-sources"><a href="cosmic-wavepacket.html#ch-3">Explore the clock and curvature pair</a><a href="unfreezing-time.html">Read the foundations paper</a></p>
+            <p class="basics-sources"><a href="math-waves-and-uncertainty.html#operators">How to read the square brackets</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <p>What happens if you prepare a state whose geometric clock reading has half its former spread? To put a number on the trade-off, average the clock and curvature uniformly over the same small region of fixed representative volume V. The seed calculation holds Chronos fixed, treats each region as isotropic, and neglects coupling between neighboring regions.</p>
+            <div class="basics-equations"><span>[τ<sub>Q</sub>(x), ℛ(y)] = i L<sub>P</sub> δ<sub>γ</sub>(x, y)</span><span>ΔT ΔR ≥ L<sub>P</sub>/(2V)</span></div>
+            <p>The first line pairs the volume-normalized geometric clock τ<sub>Q</sub> with canonical curvature ℛ. The spatial delta selects coincident points. Averaging over the cell gives the second line, where ΔT and ΔR are the standard deviations of the averaged clock and curvature, and L<sub>P</sub> is the Planck length.</p>
+            <p>In this dimensionless clock calibration, ΔT = 0.2 requires ΔR ≥ 2.5 L<sub>P</sub>/V. Tighten ΔT to 0.1 at the same volume and the lower bound becomes 5 L<sub>P</sub>/V. A state can have a larger spread. Relating T to the proto-time in step 4 requires matching their rates.</p>
+            <p class="basics-sources">
+              <a href="explore-cerm.html#qgup-math">Work out the curvature bound for a finite region</a>
+              <a href="cosmic-wavepacket.html#ch-3">Explore the clock and curvature pair</a>
+              <a href="unfreezing-time.html">Read the foundations paper</a>
+            </p>
           </div>
         </details>
       </section>
@@ -304,12 +325,20 @@ p:last-child { margin-bottom: 0; }
       <section class="idea where-next" id="matter-and-mass" aria-labelledby="matter-title">
         <h2 id="matter-title">What changes for matter?</h2>
         <p>As the geometry evolves, could the matter in our clock change too? In CERM’s matter extension, certain masses fall as Chronos grows. If two masses both halve, their ratio stays the same. The matter paper looks for quantities that scale differently and could reveal a change.</p>
-        <details class="basics-math" id="matter-math"><summary>Mathematics of mass ratios</summary><div class="basics-math-body">
-<p>On the common tracking branch, a mass <i>m</i><sub>A</sub> scales inversely with Chronos:</p>
-<div class="basics-equations"><span>m<sub>A</sub>(χ) = m<sub>A,*</sub>/χ</span><span>m<sub>A</sub>/m<sub>B</sub> = m<sub>A,*</sub>/m<sub>B,*</sub></span></div>
-<p>The starred quantities are fixed reference values. For example, a pair changing from 10 and 2 to 5 and 1 retains the ratio 5 to 1. This cancellation applies when both masses follow the same scaling.</p>
-<p>The Standard Model extension supplies the matter construction and a matching postulate for composite scales. It examines sectors, including neutrinos, whose relative scaling can differ.</p>
-<p class="basics-sources"><a href="fading-mass.html">Read the matter construction and possible tests</a></p></div></details>
+        <details class="basics-math" id="matter-math">
+          <summary>Mathematics of mass ratios</summary>
+          <div class="basics-math-body">
+            <p class="basics-sources"><a href="math-ratios-and-measurements.html#comparison">How mass ratios work</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <p>A laboratory compares a particle A with a reference particle B. How many B masses equal one A mass? Suppose that at χ = 1 their masses are 10 and 2 in a common unit. Call these reference masses M<sub>A</sub> and M<sub>B</sub>. On the common tracking branch both physical masses fall inversely with Chronos.</p>
+            <div class="basics-equations"><span>m<sub>A</sub> = M<sub>A</sub>/χ</span><span>m<sub>B</sub> = M<sub>B</sub>/χ</span></div>
+            <p>At χ = 2 the masses are 10/2 = 5 and 2/2 = 1. The laboratory comparison gave 10/2 = 5 initially and now gives 5/1 = 5. One A still weighs as much as five Bs. The cancellation works for any positive χ because the common factor divides out of the ratio.</p>
+            <p>To apply this example to the proton and electron, the matter paper explicitly assumes that the strong-interaction scale governing composite masses tracks the electron’s mass scale. A ratio becomes sensitive to evolution when the two quantities follow different scaling laws.</p>
+            <p class="basics-sources">
+              <a href="explore-cerm.html#mass-math">Use a mass ratio as a measurement</a>
+              <a href="fading-mass.html">Read the matter construction and possible tests</a>
+            </p>
+          </div>
+        </details>
       </section>
 
       <section class="idea where-next" id="cosmic-picture" aria-labelledby="further-title">
@@ -324,35 +353,50 @@ p:last-child { margin-bottom: 0; }
         </ul>
         <div id="shared-balance">
           <details class="basics-math" id="history-response-math">
-        <summary>Mathematics of history momentum</summary>
-        <div class="basics-math-body">
-          <p>Along a selected history, Chronos obeys the accumulation law below. A prime means a derivative with respect to the history parameter <i>λ</i>; <i>q</i><sub>c</sub> is positive and <i>R</i><sub>γ</sub> is the representative Ricci curvature.</p>
-          <div class="basics-equations"><span>χ′ = q<sub>c</sub>R<sub>γ</sub></span></div>
-          <p>In the specified homogeneous vacuum reduction, the auxiliary momentum <i>p</i><sub>χ</sub> is conjugate to Chronos. With positive volume weight <i>w</i> and potential <i>U</i> = <i>Aχ</i><sup>4</sup>/<i>L</i><sub>P</sub><sup>4</sup>, the equations yield the following relations.</p>
-          <div class="basics-equations"><span>p<sub>χ</sub>′ = −w ∂U/∂χ</span><span>p<sub>χ</sub>R<sub>γ</sub> = C</span></div>
-          <p>For the selected initial response <i>p</i><sub>χ</sub> &lt; 0, with <i>A</i> &gt; 0, <i>χ</i> &gt; 0 and <i>R</i><sub>γ</sub> &gt; 0, the constant <i>C</i> is negative. The magnitude of <i>p</i><sub>χ</sub> grows, so <i>R</i><sub>γ</sub> = |<i>C</i>|/|<i>p</i><sub>χ</sub>| falls while Chronos keeps increasing. The full evolution equations and initial data determine expansion and its acceleration.</p>
-          <p class="basics-sources"><a href="unfreezing-time.html">Read about history response</a><a href="geometric-inflation.html">Explore the inflationary branch</a></p>
-        </div>
-      </details>
+            <summary>Mathematics of history momentum</summary>
+            <div class="basics-math-body">
+            <p class="basics-sources"><a href="math-momentum-and-constraints.html#momentum">What momentum tells you</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
+              <p>Can a falling curvature leave a growing record? In the paper’s spatially flat, homogeneous vacuum calculation, χ is the record and p<sub>χ</sub> is its conjugate momentum. A prime denotes change per unit of the history label λ. The two rules governing the signs are</p>
+              <div class="basics-equations"><span>χ′ = q<sub>c</sub>R<sub>γ</sub></span><span>p<sub>χ</sub>′ = −w ∂U/∂χ</span><span>p<sub>χ</sub>R<sub>γ</sub> = constant</span></div>
+              <p>The accumulation constant q<sub>c</sub> and the volume weight w are positive. For the quartic potential U = Aχ<sup>4</sup>/L<sub>P</sub><sup>4</sup> with A and χ positive, the slope ∂U/∂χ is positive too. An initially negative p<sub>χ</sub> therefore grows in magnitude. Its product with curvature stays fixed.</p>
+              <p>Appendix G.12 follows an example in numerical units. From λ = 0 to 1, R<sub>γ</sub> falls from 0.10000 to 0.079884. Divide the first curvature by the second to find the increase in the momentum’s magnitude, 0.10000/0.079884 ≈ 1.25. Meanwhile χ rises from 1 to about 1.09. Positive curvature keeps adding to the record even while each new addition becomes smaller.</p>
+              <p class="basics-sources">
+                <a href="explore-cerm.html#momentum-math">Follow the conserved product step by step</a>
+                <a href="unfreezing-time.html">Read about history response</a>
+                <a href="geometric-inflation.html">Explore the inflationary branch</a>
+              </p>
+            </div>
+          </details>
           <details class="basics-math" id="basics-balance-math">
-        <summary>Mathematics of energy exchange and expansion</summary>
-        <div class="basics-math-body">
-          <p>A simple example uses the Einstein-gravity form of the constraint on a spatially flat, homogeneous, matter-free background. Here dots denote representative proper-time derivatives, <i>H</i><sub>γ</sub> is its expansion rate, and <i>ρ</i><sub>hist</sub> and <i>p</i><sub>hist</sub> are the history response’s effective density and pressure.</p>
-          <div class="basics-equations"><span>ρ̇<sub>hist</sub> + 3H<sub>γ</sub>(ρ<sub>hist</sub> + p<sub>hist</sub>) = −U̇</span><span>3H<sub>γ</sub><sup>2</sup>/κ = U + ρ<sub>hist</sub></span></div>
-          <p>The first equation balances the growing Chronos potential <i>U</i> with the history response. The second is the Friedmann constraint, with gravitational coupling <i>κ</i>. Matter adds its consistently derived sources. The history response and other evolution equations are needed to determine a trajectory.</p>
-          <p>The physical scale factor and proper time also include Chronos. The conversion on this background follows these relations.</p>
-          <div class="basics-equations"><span>a<sub>g</sub> = χa<sub>γ</sub></span><span>dt<sub>g</sub> = χdt<sub>γ</sub></span><span>H<sub>g</sub> = (H<sub>γ</sub> + χ̇/χ)/χ</span></div>
-          <p>This conversion is why the model evaluates expansion using the physical clocks and distances, with both the representative expansion and Chronos included.</p>
-          <p class="basics-sources"><a href="unfreezing-time.html">Read the cosmological equations</a><a href="fading-mass.html">Explore the matter contribution</a></p>
-        </div>
-      </details>
-          <details class="basics-math" id="cosmic-math"><summary>Mathematics of the end of inflation</summary><div class="basics-math-body">
-<p>On the homogeneous, isotropic background, physical expansion includes both representative expansion and Chronos growth. Dots denote derivatives with respect to representative proper time.</p>
-<div class="basics-equations"><span>H<sub>g</sub> = (H<sub>γ</sub> + χ̇/χ)/χ</span></div>
-<p>The physical acceleration diagnostic uses physical proper time.</p>
-<div class="basics-equations"><span>ε<sub>g</sub> = −(dH<sub>g</sub>/dt<sub>g</sub>)/H<sub>g</sub><sup>2</sup></span></div>
-<p>For expansion with <i>H</i><sub>g</sub> &gt; 0, acceleration corresponds to <i>ε</i><sub>g</sub> &lt; 1. At <i>ε</i><sub>g</sub> = 1, acceleration ends and expansion can continue. The supplement constructs a particular high-Ricci-curvature, low-Weyl-curvature inflationary family and follows its exit at positive curvature.</p>
-<p class="basics-sources"><a href="geometric-inflation.html">Read the construction and its assumptions</a></p></div></details>
+            <summary>Mathematics of energy exchange and expansion</summary>
+            <div class="basics-math-body">
+            <p class="basics-sources"><a href="math-energy-and-expansion.html#density">Energy density and pressure work</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
+              <p>Take an instant in a spatially flat, homogeneous universe without matter. The Chronos potential U is rising. How fast must the history density ρ<sub>hist</sub> change to balance it? In representative proper time t<sub>γ</sub>, a dot denotes a rate of change, H<sub>γ</sub> is the expansion rate, and p<sub>hist</sub> is the history pressure.</p>
+              <div class="basics-equations"><span>ρ̇<sub>hist</sub> + 3H<sub>γ</sub>(ρ<sub>hist</sub> + p<sub>hist</sub>) = −U̇</span></div>
+              <p>Suppose U rises at 3 density units per time unit, and the expansion term on the left is +2 in the same units. The balance reads ρ̇<sub>hist</sub> + 2 = −3, so the history density falls at 5 units per time unit. Add the potential back in and the combined density changes by −5 + 3 = −2, exactly balancing expansion.</p>
+              <p>This combined density also sets the representative expansion rate in the Einstein-gravity limit through the Friedmann constraint, where κ is the gravitational coupling. To get the physical rate, use a<sub>g</sub> = χa<sub>γ</sub> for the scale factor and dt<sub>g</sub> = χdt<sub>γ</sub> for elapsed time. Applying both factors gives</p>
+              <div class="basics-equations"><span>3H<sub>γ</sub><sup>2</sup>/κ = U + ρ<sub>hist</sub></span><span>H<sub>g</sub> = (H<sub>γ</sub> + χ̇/χ)/χ</span></div>
+              <p class="basics-sources">
+                <a href="explore-cerm.html#exchange-math">Track the energy exchanged during expansion</a>
+                <a href="unfreezing-time.html">Read the cosmological equations</a>
+                <a href="fading-mass.html">Explore the matter contribution</a>
+              </p>
+            </div>
+          </details>
+          <details class="basics-math" id="cosmic-math">
+            <summary>Mathematics of the end of inflation</summary>
+            <div class="basics-math-body">
+            <p class="basics-sources"><a href="math-energy-and-expansion.html#efolds">How to count e-folds</a><a href="math-foundations.html#symbols">Look up a symbol</a></p>
+              <p>Two widely separated points travel with the expanding universe. Is the distance between them growing faster than before? Their separation follows the physical scale factor a<sub>g</sub>. Let H<sub>g</sub> = (da<sub>g</sub>/dt<sub>g</sub>)/a<sub>g</sub> be its fractional growth rate per unit of physical proper time.</p>
+              <div class="basics-equations"><span>ε<sub>g</sub> = −(dH<sub>g</sub>/dt<sub>g</sub>)/H<sub>g</sub><sup>2</sup></span><span>(d²a<sub>g</sub>/dt<sub>g</sub>²)/a<sub>g</sub> = H<sub>g</sub>²(1 − ε<sub>g</sub>)</span></div>
+              <p>Imagine an instant with H<sub>g</sub> positive and ε<sub>g</sub> = 0.8. The acceleration per unit separation is then (1 − 0.8)H<sub>g</sub>² = 0.2H<sub>g</sub>². The separation is picking up speed even as its fractional growth rate falls. At ε<sub>g</sub> = 1 the acceleration reaches zero. The points can still be moving apart.</p>
+              <p>In Figure 3 of the inflation supplement, the chosen high-Ricci, low-Weyl seed first crosses ε<sub>g</sub> = 1 after about 63.88 physical e-folds. Each e-fold multiplies the physical scale factor by e (about 2.72). The representative Ricci curvature is still positive at the crossing.</p>
+              <p class="basics-sources">
+                <a href="explore-cerm.html#inflation-math">Calculate the growth and identify the exit</a>
+                <a href="geometric-inflation.html">Read the construction and its assumptions</a>
+              </p>
+            </div>
+          </details>
         </div>
         <p><a href="explore-cerm.html#aeons">Explore the next aeon and its connections on the model map →</a></p>
         <p class="background-reading"><a href="what-cerm-builds-on.html">Background reading on other approaches to time and Penrose’s cosmic aeons</a></p>

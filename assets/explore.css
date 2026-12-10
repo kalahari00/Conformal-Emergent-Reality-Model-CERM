@@ -27,6 +27,7 @@ nav a,.intro a,.map a,.also a,.return { text-decoration:none }
 h1 { font-size:clamp(2.6rem,4.2vw,4rem) }
 .intro p { font-size:1.06rem; color:#c6d5e2; margin-top:.6rem }
 .intro a { display:flex; align-items:center; gap:.6rem; padding:.5rem 0; white-space:nowrap; font-weight:600 }
+.intro p .course-link { display:inline; position:static; padding:0; white-space:normal; font:inherit; text-decoration:underline }
 .intro svg { width:21px }
 .explorer { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(390px,1fr); gap:1.2rem; align-items:start }
 .map { min-width:0; border:1px solid #2b465d; border-radius:16px; background:radial-gradient(ellipse at 10% 50%,#153247 0,transparent 54%),linear-gradient(115deg,#0c1d30,#0c2035); overflow:hidden; position:relative; isolation:isolate }
@@ -76,13 +77,53 @@ article p strong { color:#162f45; font-weight:650 }
 .example:has(th:nth-child(4)) tbody th { width:auto }
 article .table-note { font-size:.91rem; color:#496074; margin-top:-.6rem }
 article a,summary { color:#115d60; font-size:.93rem; font-weight:600 }
-details { border-block:1px solid #d4e1e4; margin:1rem 0 .9rem }
-summary { cursor:pointer; display:flex; justify-content:space-between; align-items:center; min-height:45px; list-style:none }
+details { border-block:1px solid #c5d9d7; margin:1.5rem 0 1rem }
+.math-jump { display:inline-block; margin:-.2rem 0 1rem }
+summary { cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:.9rem; min-height:48px; padding:.65rem 0; list-style:none; scroll-margin-top:1rem }
+summary span { min-width:0 }
+.math-question { display:block; margin-top:.15rem; font:1.16rem/1.35 Georgia,serif; color:#183f4b }
 summary::-webkit-details-marker { display:none }
 summary::after { content:'+'; font:1.3rem Arial,sans-serif }
 details[open] summary::after { content:'−' }
-details p { font-size:.96rem; line-height:1.65; overflow-wrap:anywhere }
-details sub { line-height:0 }
+.math-lesson { border-top:1px solid #d4e1e4; padding:1rem 0 .2rem; scroll-margin-top:6.5rem }
+.math-lesson .foundation-link { font-size:.94rem }
+.term-meanings { margin:1rem 0 1.15rem }
+.term-meanings > div { padding:.5rem 0; border-bottom:1px solid #dbe6e2 }
+.term-meanings dt { font:1.12rem/1.55 Georgia,serif; color:#125958; overflow-wrap:anywhere }
+.term-meanings dd { margin:.1rem 0 0; color:#2b3f54; font-size:1rem; line-height:1.55 }
+.math-continue { display:block; min-height:0; margin:1.3rem 0 .7rem }
+.math-continue a { text-decoration:underline }
+.math-lesson .worked-heading { border-top:1px solid #c5d9d7; padding-top:1rem }
+.math-lesson h4 { font-size:1.03rem; line-height:1.45; color:#125958; margin:1.25rem 0 .45rem }
+.math-lesson > :first-child { margin-top:0 }
+.math-lesson p { font-size:1.035rem; line-height:1.65; overflow-wrap:break-word }
+.math-lesson :is(sub,sup) { line-height:0 }
+.math-line { background:#eaf3f1; border-inline-start:3px solid #499387; border-radius:0 5px 5px 0; padding:.65rem .8rem; margin:.65rem 0 .85rem; font:1.13rem/1.65 Georgia,serif; color:#173d49; overflow-wrap:anywhere }
+.chronos-trial {
+  min-inline-size:0;
+  margin:1.2rem 0;
+  padding:.7rem .85rem .85rem;
+  border:1px solid #bbd5cf;
+  border-radius:.5rem;
+  background:#eff6f3;
+  color:#213f42;
+}
+.chronos-trial legend { padding:0 .32rem; color:#115d60; font-weight:650 }
+.chronos-trial label { display:block; margin-bottom:.25rem }
+.chronos-trial select {
+  width:100%;
+  min-height:44px;
+  padding:.35rem;
+  border:1px solid #718f8b;
+  border-radius:.25rem;
+  color:inherit;
+  background:white;
+  font:inherit;
+}
+.chronos-trial select:focus-visible { outline:3px solid #ad6508; outline-offset:2px }
+.chronos-trial p { margin:.6rem 0 0 }
+.chronos-trial output { display:block; margin-top:.3rem }
+.chronos-trial .chronos-difference { display:block; margin-top:.4rem }
 .also { flex-direction:column; align-items:flex-start; margin-top:1.45rem; gap:.55rem }
 .also span { font-size:.71rem; color:#536980; font-weight:bold; letter-spacing:.12em; text-transform:uppercase }
 .also div { flex-wrap:wrap; gap:.45rem }
@@ -126,6 +167,7 @@ html:not(.interactive) article { max-width:690px; margin:1.2rem auto }
   .intro p { font-size:.96rem }
   .interactive .label { background:var(--paper); position:sticky; top:0; z-index:1; margin-top:-.6rem; padding-block:.65rem; border-bottom:1px solid #dce9e7 }
   .interactive article :is(a,summary) { scroll-margin-top:3.3rem }
+  .math-lesson { scroll-margin-top:9rem }
   .interactive .back-map { display:inline-block; margin-top:1.4rem; padding-block:.5rem }
   .interactive .return { display:inline; font-size:.85rem; letter-spacing:0; text-transform:none; flex-shrink:0 }
   h2 { font-size:1.85rem }

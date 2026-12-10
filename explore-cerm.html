@@ -8,7 +8,7 @@
   <meta name="author" content="Salman Akhtar">
   <meta name="theme-color" content="#091627">
   <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/explore-cerm.html">
-  <link rel="stylesheet" href="assets/explore.css?v=3">
+  <link rel="stylesheet" href="assets/explore.css?v=4">
 </head>
 <body>
 <a href="#map" class="skip">Skip to the map</a>
@@ -18,7 +18,7 @@
 </nav></header>
 <main class="wrap">
   <div class="intro">
-    <div><h1>Explore CERM</h1><p>Choose a branch, then a topic. Each question leads to others.</p></div>
+    <div><h1>Explore CERM</h1><p>Choose a branch and a topic, or <a class="course-link" href="math-foundations.html#model-path">follow the equations in order</a>.</p></div>
     <a href="model-basics.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> Follow the story <span aria-hidden="true">→</span></a>
   </div>
   <div class="explorer">
@@ -48,6 +48,7 @@
       <article id="conformal" aria-labelledby="conformal-title">
         <div class="label">Conformal geometry <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="conformal-title">What can a map tell you without a scale?</h2>
+        <a class="math-jump" href="#conformal-math">Jump to the worked example ↓</a>
         <p>A ship is coming into harbor after dark. The captain wants to know which way to turn at the buoy. Two sailors spread out their charts. One chart covers the table. The other has been folded into a jacket pocket so often that the paper is wearing through at the creases.</p>
         <p>They trace the channel with their fingers. On both charts the lighthouse is off to the right of the turn, the two channels meet at the same angle, and the safe route passes on the same side of a shoal. They agree on the turn.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="The two harbour charts preserve the angle between channels at different sizes."><g transform="translate(39 26) scale(0.72)" stroke-linecap="round" stroke-linejoin="round">
@@ -84,7 +85,31 @@
         <p>The sailors have an advantage. They can go ashore, measure the distance between two landmarks and write it on the chart. The person drawing a map of the entire universe has a harder problem. The landmarks, the measuring tape, the person holding it and the atoms in the clock all belong to the universe being described.</p>
         <p>General relativity gives us a geometry that responds to matter and energy and tells us how much time a clock accumulates on a journey. The Conformal Emergent Reality Model asks how a geometry with those measurable intervals might arise in the first place.</p>
         <p>CERM takes the relationships preserved by the light cones as its starting point. It then introduces a physical scale at every event. The name of that field is <strong>Omega</strong>. To see why it has to do more than restore one missing number at the edge of a chart, follow the ship all the way into port.</p>
-        <details><summary>Explore the mathematics</summary><p>A conformal change multiplies the reference metric γ by a positive factor squared, g = Ω²γ. A light ray has zero spacetime interval in either metric. The scale Ω can vary from event to event.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Test a light ray and a clock</span></span></summary>
+          <div id="conformal-math" class="math-lesson">
+            <p>If a chart doubles every length, what happens to a light ray whose spacetime interval is zero?</p>
+            <p class="foundation-link"><a href="math-geometry-and-metrics.html#light-cone">How a metric measures a light ray</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">g<sub>μν</sub> = Ω²γ<sub>μν</sub></div>
+            <dl class="term-meanings">
+              <div><dt>γ<sub>μν</sub></dt><dd>The representative metric assigns a squared interval to any small displacement. Its zero intervals give the possible directions of a light ray.</dd></div>
+              <div><dt>Ω²</dt><dd>Omega is the positive local multiplier for lengths and proper durations. Squaring it converts a <em>squared</em> interval.</dd></div>
+              <div><dt>g<sub>μν</sub></dt><dd>The physical metric gives the squared interval after that conversion. For a timelike path it determines elapsed proper time.</dd></div>
+              <div><dt>μ, ν</dt><dd>These indices label coordinate directions. The same multiplier applies to every component of the metric at this event.</dd></div>
+            </dl>
+            <p>Relativity uses the metric to distinguish lightlike, timelike and spacelike directions. Conformal geometry asks what survives a local rescaling. Multiplying by Ω² preserves zero and the sign on either side of zero, so both metrics give the same light cone. CERM then supplies a law for Ω.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <h4>Which voyages fit inside the light cone?</h4>
+            <p>Imagine the lighthouse flashes just as a ship passes it. Five microseconds later, where could the light be? Where could the ship be? Use a small, locally flat patch of the reference geometry γ. Measure time in microseconds and distance in light-microseconds, the distance light travels in one microsecond. Along one spatial direction the numerical rule for the squared interval is</p>
+            <div class="math-line">ds<sub>γ</sub>² = −dt² + dx².</div>
+            <p>A light pulse travels five distance units in five time units. Its squared interval is −25 + 25 = 0. Give the ship an exaggerated speed to make the arithmetic visible. If it travels three distance units in the same time, its squared interval is −25 + 9 = −16. The negative sign puts the ship inside the cone. For a ship moving steadily across this patch, the square root of 16 gives four microseconds of reference proper duration aboard.</p>
+            <h4>Apply the scale at the lighthouse</h4>
+            <div class="math-line">g = Ω²γ, so ds<sub>g</sub>² = Ω² ds<sub>γ</sub>².</div>
+            <p>Take Ω = 2 throughout the patch. The light interval stays at 4 × 0 = 0. The ship’s interval becomes 4 × (−16) = −64, giving eight microseconds of physical proper duration. Multiplication by a positive number preserves the sign everywhere. That is how the two geometries agree on which paths light can follow while assigning different durations to the voyage.</p>
+            <p><a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=2">Read the metric construction in Unfreezing Time and Mass, §2 (PDF)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#omega-math">Next calculation · The physical scale Ω →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#conformal-foundation">See how light cones preserve this structure</a>
         <div class="also"><span>Follow a connection</span><div><a href="#omega">The Omega field</a><a href="#clocks">Clocks and seconds</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -92,6 +117,7 @@
       <article id="omega" aria-labelledby="omega-title">
         <div class="label">The Omega field <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="omega-title">What gives spacetime its scale?</h2>
+        <a class="math-jump" href="#omega-math">Jump to the worked example ↓</a>
         <p>On the chart near the mouth of the harbor, a finger’s width covers a mile. Far out at sea the same width covers three miles. A sailor lays a piece of string along the course and marks its length. Which scale should she use to convert that length into miles?</p>
         <p>If she uses the scale at the harbor entrance, she will underestimate the open-water crossing. If she uses the offshore scale, she will overestimate the distance inside the harbor. The measurements she needs are still on the chart, provided she keeps track of where she made each one.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="A route divided into equal reference intervals has physical stretches of different lengths when the scale varies."><g fill="none" stroke="#adc7c6" stroke-dasharray="3 4"><path d="M133 27V81M198 27L172 81M263 27L235 81M328 27V81"/></g>
@@ -117,7 +143,29 @@
         <p>CERM proposes two contributions. The first, <strong>phi</strong>, depends on how the reference geometry is curved at the event. The second, <strong>Chronos</strong>, accumulates the effect of curvature along the history leading there. They multiply. If the first contribution doubles while the second stays fixed, the physical scale doubles. If the second also doubles, the combined scale is four times as large.</p>
         <p>The distinction matters when the ship returns. Tomorrow it might find the same local geometry at the pier. That settles the local contribution. What happened in the meantime can still enter through Chronos.</p>
         <p>There is one last complication aboard the ship. The clock is made of matter, and in CERM the properties of matter can also depend on Chronos. Predicting the duration of the voyage is one step. Predicting the number on the clock’s display takes us into the physics of the atom that keeps the beat.</p>
-        <details><summary>Explore the mathematics</summary><p>Omega combines the local response φ with the accumulated history χ, so Ω = φχ. Along the same timelike path, the physical duration is dt<sub>g</sub> = Ω dt<sub>γ</sub>. In a uniform, isotropic universe φ = 1, giving dt<sub>g</sub> = χ dt<sub>γ</sub>.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Add up a voyage in physical time</span></span></summary>
+          <div id="omega-math" class="math-lesson">
+            <p>Why could a clock come back to the same local conditions and still carry a different history?</p>
+            <p class="foundation-link"><a href="math-rates-and-accumulation.html#accumulation">How to add small intervals</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">Ω = φχ</div>
+            <dl class="term-meanings">
+              <div><dt>φ</dt><dd>Phi is the local response. Read it from the curvature of the representative geometry at this event.</dd></div>
+              <div><dt>χ</dt><dd>Chi is Chronos. Its present value includes the contributions accumulated along the history leading here.</dd></div>
+              <div><dt>Ω</dt><dd>Omega is their product. It converts a short reference length or proper duration into the corresponding physical one.</dd></div>
+            </dl>
+            <p>A conformal transformation allows a positive scale to vary across spacetime. CERM specifies how to calculate that scale. Two histories can reach the same local curvature and agree on φ, yet yield different Ω because their χ values differ.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <h4>How long is a journey if the scale changes en route?</h4>
+            <p>Divide the captain’s voyage into short stretches. For each one, multiply the reference proper duration dt<sub>γ</sub> by the scale at that part of the route.</p>
+            <div class="math-line">dt<sub>g</sub> = Ω dt<sub>γ</sub></div>
+            <p>Try a smooth version of the chart example. Follow three seconds of reference duration in a homogeneous, isotropic patch, where φ = 1. Suppose χ rises steadily from 2 at departure to 5 at arrival. Its average over these three seconds is (2 + 5)/2 = 3.5 because the rise is linear.</p>
+            <div class="math-line">Δt<sub>g</sub> = ∫ Ω dt<sub>γ</sub> = 3.5 × 3 s = 10.5 s.</div>
+            <p>You can see the integral on a graph of scale against reference time. The rectangle under the starting value contributes 2 × 3 = 6 seconds. The triangle above it contributes another ½ × 3 × 3 = 4.5 seconds. Using the arrival value for the entire trip would give 15 seconds. That would assign the final scale even to the stretches when the scale was smaller. For a curved graph the same area rule works, with the actual shape of the curve determining the average.</p>
+            <p><a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=3">Read the proper-time conversion in Unfreezing Time and Mass, §2 (PDF)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#local-math">Next calculation · The local curvature response →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#physical-scale">Follow the construction of physical spacetime</a>
         <div class="also"><span>Follow a connection</span><div><a href="#local">Local curvature</a><a href="#chronos">Chronos</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -125,6 +173,7 @@
       <article id="local" aria-labelledby="local-title">
         <div class="label">Local curvature <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="local-title">What can a ring of falling beads reveal?</h2>
+        <a class="math-jump" href="#local-math">Jump to the worked example ↓</a>
         <p>A laboratory is falling toward a planet. Inside it, small beads float in a vertical ring. The experimenter has arranged the beads so they start out at rest relative to one another. She lets go, closes the shutter over the window and starts taking photographs.</p>
         <p>In the first photograph the ring looks exactly as it did at release. In the second, it takes a good eye to see any difference. Lay the later photographs on top of the first and a pattern begins to appear. The top and bottom beads have moved apart. The ones at the sides have drawn together.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="Tidal stretching changes a circular arrangement of falling beads into an elongated ring."><circle cx="118.00" cy="42.00" r="2.65" fill="#14675b"/><circle cx="116.02" cy="51.95" r="2.65" fill="#14675b"/><circle cx="110.38" cy="60.38" r="2.65" fill="#14675b"/><circle cx="101.95" cy="66.02" r="2.65" fill="#14675b"/><circle cx="92.00" cy="68.00" r="2.65" fill="#14675b"/><circle cx="82.05" cy="66.02" r="2.65" fill="#14675b"/><circle cx="73.62" cy="60.38" r="2.65" fill="#14675b"/><circle cx="67.98" cy="51.95" r="2.65" fill="#14675b"/><circle cx="66.00" cy="42.00" r="2.65" fill="#14675b"/><circle cx="67.98" cy="32.05" r="2.65" fill="#14675b"/><circle cx="73.62" cy="23.62" r="2.65" fill="#14675b"/><circle cx="82.05" cy="17.98" r="2.65" fill="#14675b"/><circle cx="92.00" cy="16.00" r="2.65" fill="#14675b"/><circle cx="101.95" cy="17.98" r="2.65" fill="#14675b"/><circle cx="110.38" cy="23.62" r="2.65" fill="#14675b"/><circle cx="116.02" cy="32.05" r="2.65" fill="#14675b"/><circle cx="284.00" cy="42.00" r="2.65" fill="#14675b"/><circle cx="282.55" cy="55.01" r="2.65" fill="#14675b"/><circle cx="278.44" cy="66.04" r="2.65" fill="#14675b"/><circle cx="272.27" cy="73.41" r="2.65" fill="#14675b"/><circle cx="265.00" cy="76.00" r="2.65" fill="#14675b"/><circle cx="257.73" cy="73.41" r="2.65" fill="#14675b"/><circle cx="251.56" cy="66.04" r="2.65" fill="#14675b"/><circle cx="247.45" cy="55.01" r="2.65" fill="#14675b"/><circle cx="246.00" cy="42.00" r="2.65" fill="#14675b"/><circle cx="247.45" cy="28.99" r="2.65" fill="#14675b"/><circle cx="251.56" cy="17.96" r="2.65" fill="#14675b"/><circle cx="257.73" cy="10.59" r="2.65" fill="#14675b"/><circle cx="265.00" cy="8.00" r="2.65" fill="#14675b"/><circle cx="272.27" cy="10.59" r="2.65" fill="#14675b"/><circle cx="278.44" cy="17.96" r="2.65" fill="#14675b"/><circle cx="282.55" cy="28.99" r="2.65" fill="#14675b"/><path d="M146 42H208m-9-7 9 7-9 7" stroke="#ad6228" stroke-width="2" fill="none"/><g text-anchor="middle"><text x="92" y="97">At release</text><text x="265" y="97">In free fall</text></g></svg></figure>
@@ -147,7 +196,31 @@
         <p>Picture a universe that looks the same at every location and in every direction. There is no special direction along which a tiny sphere should stretch more than along another. In this ideal geometry the Weyl part vanishes. CERM’s local multiplier is then exactly one, even when the Ricci scalar is large and positive.</p>
         <p>This is the starting point for the model’s simplest study of the early universe. The geometry can be strongly curved while the local multiplier makes no change to the scale. The other part of Omega still has work to do.</p>
         <p>To see why, return to the falling laboratory. Imagine comparing two moments at which the local curvature has precisely the same values. Phi must agree at those moments. Nothing in its definition asks what happened between the photographs. Yet the intervening curvature may have contributed to the scale all along. CERM gives that running contribution a name, Chronos.</p>
-        <details><summary>Explore the mathematics</summary><p>In CERM, φ = exp(Lₚ² W / R<sub>γ</sub>). Here Lₚ is the Planck length, W is the model’s measure of Weyl curvature and R<sub>γ</sub> is positive representative Ricci curvature. In a homogeneous, isotropic background W vanishes and φ equals one.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Calculate the local scale from curvature</span></span></summary>
+          <div id="local-math" class="math-lesson">
+            <p>Which part of the bending at an event changes the local scale, and by how much?</p>
+            <p class="foundation-link"><a href="math-geometry-and-metrics.html#curvature">What Ricci and Weyl curvature measure</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">φ = exp(L<sub>P</sub>² 𝒲 / R<sub>γ</sub>)</div>
+            <dl class="term-meanings">
+              <div><dt>𝒲</dt><dd>The Weyl invariant combines the components of tidal curvature into one scalar by contracting the representative Weyl tensor with itself. Its value can have either sign.</dd></div>
+              <div><dt>R<sub>γ</sub></dt><dd>The positive Ricci scalar of the representative geometry sets the curvature against which the Weyl invariant is compared.</dd></div>
+              <div><dt>L<sub>P</sub>²</dt><dd>The squared Planck length supplies the units needed to make the ratio inside the exponential a pure number.</dd></div>
+              <div><dt>exp(…) and φ</dt><dd>The exponential turns that number into the positive local scale factor φ. A zero exponent gives one, and a positive exponent gives a multiplier larger than one.</dd></div>
+            </dl>
+            <p>General relativity uses the Weyl tensor to describe tidal curvature. CERM makes a further choice about how its invariant affects scale. A homogeneous, isotropic universe has vanishing Weyl curvature, so its local multiplier is one even when its Ricci scalar is large.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <h4>What curvature information would the bead experiment need?</h4>
+            <p>The bead pattern illustrates tides. To get a number for the exponential, use the curvature tensor at the event to calculate 𝒲. Then form the ratio in the exponent. Call its value x.</p>
+            <div class="math-line">x = L<sub>P</sub>² 𝒲 / R<sub>γ</sub><br>φ = exp(x)</div>
+            <p>Why include the Planck length L<sub>P</sub>? The units of 𝒲 are inverse length to the fourth power. Dividing by R<sub>γ</sub>, which has units of inverse length squared, leaves inverse length squared. Multiplying by L<sub>P</sub>² makes x a pure number, suitable for an exponential.</p>
+            <h4>Change one input</h4>
+            <p>For an illustrative curvature ratio giving x = 0.10, the multiplier is exp(0.10) ≈ 1.105. At fixed χ, a short ruler interval in the reference geometry then corresponds to a physical length about 10.5% larger than at φ = 1. Double R<sub>γ</sub> while holding 𝒲 fixed. Now x = 0.05 and φ ≈ 1.051. A larger positive Ricci scalar has reduced the local response in this comparison. In exactly homogeneous and isotropic geometry the Weyl tensor vanishes, so x = 0 and φ = 1 for every positive R<sub>γ</sub>.</p>
+            <p>In a local experiment where the scale changes negligibly and the extra history and curvature responses are small, the CERM paper recovers the leading Einstein relation between physical spacetime curvature and matter stress-energy. That correspondence needs the additional dynamics. Setting the Weyl invariant to zero by itself only sets φ to one. <a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=5">Read the local Einstein limit in §3.1.</a></p>
+            <p><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=23">Read how the Weyl invariant enters the scale law in Unfreezing Time, §2.2 (PDF)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#proto-math">Next calculation · Proto-time →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#chronos">Compare the two parts of Omega</a>
         <div class="also"><span>Follow a connection</span><div><a href="#chronos">Chronos</a><a href="#seed">Birth of an aeon</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -155,6 +228,7 @@
       <article id="chronos" aria-labelledby="chronos-title">
         <div class="label">Chronos <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="chronos-title">If curvature returns to the same value, what survives of the past?</h2>
+        <a class="math-jump" href="#chronos-math">Jump to the worked example ↓</a>
         <p>Two travelers leave home together, each setting the trip odometer to zero. Hours later they turn into the same street at the same speed. Their speedometers agree. Their odometers tell different stories. One driver spent the afternoon on the highway. The other stopped for lunch a few miles from home.</p>
         <p>Now suppose you were handed only the last photograph of the two speedometers. Could you work out which car had traveled farther?</p>
         <p>You could take the most accurate speed reading imaginable and still miss the answer. The information you need belongs to the journey. You could recover it in either of two ways. Keep a record of the speed throughout the afternoon and add up the distance covered in each interval, or arrange for the car to keep that running total for you.</p>
@@ -187,7 +261,48 @@
         <p>Move the stretch of high curvature toward the beginning of the trip. Or spread the same extra contribution over twice as many steps at half the intensity. The running total would climb differently along the way, yet it could finish at exactly the same value.</p>
         <p>A single reading of Chronos tells us how much has accumulated. It cannot tell us when each contribution arrived. A sequence of readings, or physical records left by events along the way, can carry information that the final number alone has lost.</p>
         <p>That leaves a question an odometer never has to answer. If accumulated history helps set the scale of spacetime, how does the changing scale influence the geometry that will supply the next contribution? Following that influence back to curvature leads to history momentum.</p>
-        <details><summary>Explore the mathematics</summary><p>dχ/dλ = q<sub>c</sub> R<sub>γ</sub>. Here χ is Chronos, λ labels steps along the history, R<sub>γ</sub> is the representative Ricci curvature and q<sub>c</sub> is a positive constant. The area under each curvature curve determines how much Chronos grows.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Read curvature from the slope of Chronos</span></span></summary>
+          <div id="chronos-math" class="math-lesson">
+            <p>Each step advances proto-time, and each advance adds to the record. How do these two effects multiply?</p>
+            <p class="foundation-link"><a href="math-rates-and-accumulation.html#accumulation">How an integral adds a history</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">dχ/dτ = γ<sub>de</sub> √(R<sub>γ</sub>/R<sub>0</sub>)<br>dχ/dλ = (dχ/dτ)(dτ/dλ) = q<sub>c</sub> R<sub>γ</sub></div>
+            <dl class="term-meanings">
+              <div><dt>χ and dχ/dτ</dt><dd>Chronos is the accumulated scale contribution. Its rate per unit of proto-time says how much a small advance in τ adds to the record.</dd></div>
+              <div><dt>γ<sub>de</sub></dt><dd>A fixed positive coefficient sets the strength of accumulation. Here γ with a subscript names a constant, distinct from the metric γ<sub>μν</sub>.</dd></div>
+              <div><dt>√(R<sub>γ</sub>/R<sub>0</sub>)</dt><dd>This factor weights each advance according to the representative Ricci curvature compared with its reference value. The same factor sets the advance dτ/dλ.</dd></div>
+              <div><dt>q<sub>c</sub> = γ<sub>de</sub>/R<sub>0</sub></dt><dd>Combining the two square roots gives a rate proportional to R<sub>γ</sub>. The positive constant q<sub>c</sub> converts curvature into gain in χ per unit of λ.</dd></div>
+            </dl>
+            <p>The multiplication of rates is the chain rule from calculus. CERM supplies the two physical inputs to that rule. Higher curvature increases both the pace of proto-time and the weight of each advance. Integrating their product explains why histories that match today can retain different totals.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <h4>Where does the four-unit gap in the chart come from?</h4>
+            <p>Suppose we know how much curvature each stretch contributes. The derivative gives the slope of the Chronos graph at each step. The integral adds up those contributions between two readings.</p>
+            <div class="math-line">dχ/dλ = q<sub>c</sub> R<sub>γ</sub><br>χ<sub>end</sub> − χ<sub>start</sub> = ∫ q<sub>c</sub> R<sub>γ</sub> dλ</div>
+            <p>Use the table to recover curvature from the changes in Chronos. During its second step the orange record rises from 11 to 14, a gain of 3. The green record rises from 11 to 12, a gain of 1. Since the steps have the same width in λ and share q<sub>c</sub>, the orange history had three times the average curvature on that interval. The next step adds the same excess of 2. The final step adds equally to both records, leaving their gap at 4.</p>
+            <h4>How much could a single reading tell us?</h4>
+            <p>Suppose the extra contribution of 4 had arrived entirely during the second step. The orange history would still finish at 18, but its intermediate readings would differ. A final value gives the area under the curve. Successive readings give an average curvature for each interval. With a smooth, fully resolved record and a fixed λ normalization, its slope gives the curvature at each point.</p>
+            <fieldset class="chronos-trial" hidden>
+              <legend>Change the two middle steps</legend>
+              <label for="chronos-middle">Curvature in steps 2 and 3 of the orange history</label>
+              <select id="chronos-middle">
+                <option value="0.5">Half the usual curvature</option>
+                <option value="1">Usual curvature</option>
+                <option value="1.5">1½ times the usual curvature</option>
+                <option value="2">Twice the usual curvature</option>
+                <option value="3" selected>Three times the usual curvature</option>
+                <option value="4">Four times the usual curvature</option>
+              </select>
+              <p>Both histories start at 10 and add 1 on the first and last steps. Follow the running totals from left to right.</p>
+              <p><strong>Green</strong> &nbsp; 10 → 11 → 12 → 13 → 14</p>
+              <output for="chronos-middle" aria-live="polite" aria-atomic="true">
+                <strong>Orange</strong> &nbsp; <span class="chronos-totals">10 → 11 → 14 → 17 → 18</span>
+                <span class="chronos-difference">Orange finishes 4 units higher.</span>
+              </output>
+            </fieldset>
+            <p><a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=3">Follow the accumulation integral in Unfreezing Time and Mass, equations (2.2)–(2.4) (PDF)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#momentum-math">Next calculation · History momentum →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#chronos">Compare the two histories</a>
         <div class="also"><span>Follow a connection</span><div><a href="#momentum">History momentum</a><a href="#proto">Proto-time</a><a href="#expansion">Cosmic expansion</a><a href="#mass">Fading mass</a><a href="#entropy">Records and entropy</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -195,6 +310,7 @@
       <article id="momentum" aria-labelledby="momentum-title">
         <div class="label">History momentum <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="momentum-title">How can the past change what geometry does next?</h2>
+        <a class="math-jump" href="#momentum-math">Jump to the worked example ↓</a>
         <p>Suppose the curvature of the early universe were a little higher for one brief interval. By the time we arrive with our instruments, the interval has passed. Could it still influence what happens next?</p>
         <p>To see where a trace might survive, imagine following two possible histories of a smooth universe, step by step. At every step, write down a number that describes the curvature. CERM uses a particular number called the Ricci scalar. Keep a running total, giving equal steps the same weight. These steps mark successive stages of the history. The time on a physical clock between one stage and the next can vary. The history with the brief rise pulls ahead. Once the readings agree again, both totals gain the same amount at every step. The lead survives.</p>
         <p>CERM calls this running record Chronos. It helps set the physical size of each interval in the universe. So far, we could have done everything with a pencil. The harder question is how a number in our notebook gets a say in the future of the universe.</p>
@@ -225,7 +341,31 @@
           </tbody>
         </table>
         <p>That example covers a short stretch of cosmic history. Following it back toward the birth of a universe brings us to a more demanding question. What physical conditions at the beginning would give the history momentum its negative sign and set its size? The inflation paper takes this question up by studying a family of starting responses. The size of the initial response helps determine how long the early universe stays strongly curved.</p>
-        <details><summary>Explore the mathematics</summary><p>In this homogeneous vacuum calculation, p<sub>χ</sub> R<sub>γ</sub> = C. The history momentum p<sub>χ</sub> is paired with Chronos, R<sub>γ</sub> is positive Ricci curvature and C is constant. On the branch with p<sub>χ</sub> &lt; 0, R<sub>γ</sub> = |C| / |p<sub>χ</sub>|.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Infer the history response from falling curvature</span></span></summary>
+          <div id="momentum-math" class="math-lesson">
+            <p>If the response to past curvature grows stronger, how must the curvature change to preserve the same product?</p>
+            <p class="foundation-link"><a href="math-momentum-and-constraints.html#history">How to read a canonical pair</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">p<sub>χ</sub> R<sub>γ</sub> = C</div>
+            <dl class="term-meanings">
+              <div><dt>p<sub>χ</sub></dt><dd>The momentum paired with Chronos carries the response of the action to changes in accumulated history. Its sign is part of the initial data.</dd></div>
+              <div><dt>R<sub>γ</sub></dt><dd>The evolving positive representative Ricci curvature also sets the rate at which Chronos accumulates.</dd></div>
+              <div><dt>C</dt><dd>This constant is the initial product of momentum and curvature. On the branch with negative initial p<sub>χ</sub>, C is negative.</dd></div>
+            </dl>
+            <p>Hamiltonian mechanics describes change using a variable and its conjugate momentum. In CERM’s homogeneous vacuum reduction, the equations for the history momentum and curvature conserve their product. The rising Chronos potential pushes negative p<sub>χ</sub> farther below zero, so maintaining the same C requires the positive curvature to fall.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <h4>Why must the two bars change together?</h4>
+            <p>In the paper’s homogeneous vacuum calculation, the momentum p<sub>χ</sub> carries the response to a change in Chronos. A prime means change per unit of the history parameter λ. Write w for the positive volume weight and U<sub>,χ</sub> for the slope of the Chronos potential. For positive χ the quartic potential rises, so wU<sub>,χ</sub> is positive. The two evolution equations read</p>
+            <div class="math-line">p<sub>χ</sub>′ = −wU<sub>,χ</sub><br>R<sub>γ</sub>′ = wU<sub>,χ</sub> R<sub>γ</sub> / p<sub>χ</sub>.</div>
+            <p>Multiply the first equation by R<sub>γ</sub> and the second by p<sub>χ</sub>. One gives −wU<sub>,χ</sub> R<sub>γ</sub>, the other gives its positive counterpart. Their sum is the derivative of the product p<sub>χ</sub> R<sub>γ</sub>, so that product stays constant. If the momentum starts negative, it becomes more negative and the positive curvature falls.</p>
+            <h4>Recover the momentum change from the table</h4>
+            <p>The published example above gives two curvature readings, 0.100 and 0.0614. Conservation lets us work out how much the momentum grew in magnitude even without its initial numerical value.</p>
+            <div class="math-line">|p<sub>χ,later</sub>| / |p<sub>χ,start</sub>| = 0.100 / 0.0614 ≈ 1.63.</div>
+            <p>The response magnitude grew by about 63%. Over the same interval the rate of adding to Chronos, q<sub>c</sub> R<sub>γ</sub>, fell to about 61% of its initial value. That rate is still positive, consistent with the increase in Chronos from 1.00 to 1.16.</p>
+            <p><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=374">Follow the conserved product in Unfreezing Time, Appendix G.11, equation (G.35) (PDF)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#exchange-math">Next calculation · Energy exchange →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#shared-balance">Follow the conserved product</a>
         <div class="also"><span>Follow a connection</span><div><a href="#chronos">Chronos</a><a href="#exchange">Energy exchange</a><a href="#inflation">Geometric inflation</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -233,6 +373,7 @@
       <article id="exchange" aria-labelledby="exchange-title">
         <div class="label">Energy exchange <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="exchange-title">What balances the rising energy of Chronos?</h2>
+        <a class="math-jump" href="#exchange-math">Jump to the worked example ↓</a>
         <p>Picture a swing just after you give it a push. As the rider rises, the swing slows down. Watch only the height and you see gravitational potential energy appearing with every inch of the climb. Watch the speed as well and you can account for the gain.</p>
         <p>Now take away the rider, the swing and every other piece of matter. Leave a smooth, expanding universe. In CERM there can still be a contribution to the energy that grows steadily. Where would you look for the other side of the exchange?</p>
         <h3>What is gaining energy?</h3>
@@ -255,7 +396,32 @@
         <p>Imagine two calculations that begin with the same density and expansion rate. Give the history response a different pressure in each one. The work associated with expansion will differ. The densities can then change at different rates while each calculation still satisfies the exchange rule.</p>
         <p>Gravity supplies another test. The <strong>Friedmann constraint</strong> is the equation that ties the expansion rate to the geometry and energy present at each moment. If we start with that equation in balance, the exchange rule helps the gravitational equations keep it in balance as the universe evolves.</p>
         <p>To predict which history unfolds, we also need to know how the geometry responds to its past. Once we put matter back in, the question grows more interesting still. In CERM, the masses of particles can change with Chronos. Following a single particle now means tracking how its mass changes as well as how far apart the particles drift. Both changes enter the same accounting.</p>
-        <details><summary>Explore the mathematics</summary><p>In a uniform vacuum, dρ/dt + 3H(ρ + p) = −dU/dt. Here ρ and p describe the history response’s density and pressure, U is the Chronos potential, and H and t are the representative expansion rate and proper time.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Balance the energy in an expanding box</span></span></summary>
+          <div id="exchange-math" class="math-lesson">
+            <p>The energy density assigned to Chronos is rising. Where does that rise appear in the balance for the rest of the geometry?</p>
+            <p class="foundation-link"><a href="math-energy-and-expansion.html#density">Density, pressure and work</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">dρ<sub>hist</sub>/d<i>t</i><sub>γ</sub> + 3<i>H</i><sub>γ</sub>(ρ<sub>hist</sub> + <i>p</i><sub>hist</sub>) = <i>Q</i><sub>χ</sub> dχ/d<i>t</i><sub>γ</sub><br><i>Q</i><sub>χ</sub> = −d<i>U</i>/dχ &nbsp; (vacuum)</div>
+            <dl class="term-meanings">
+              <div><dt>ρ<sub>hist</sub>, <i>p</i><sub>hist</sub></dt><dd>Effective density and pressure of the history response, in units with light speed set to one. The derivative tells how the density changes per unit of representative proper time <i>t</i><sub>γ</sub>.</dd></div>
+              <div><dt>3<i>H</i><sub>γ</sub></dt><dd>The fractional rate of volume expansion. The representative scale factor grows in three spatial directions. The pressure term accounts for work as a comoving volume expands.</dd></div>
+              <div><dt>χ, <i>Q</i><sub>χ</sub></dt><dd>Chronos and the history source per unit change of Chronos. Multiplying by its rate of change gives the exchange per unit time.</dd></div>
+              <div><dt><i>U</i>, −d<i>U</i>/dχ</dt><dd>The Chronos potential energy density and its negative slope. With matter absent, a rise in <i>U</i> contributes an equal and opposite source to the history balance.</dd></div>
+            </dl>
+            <p>The continuity equation in general relativity relates density change to expansion and pressure. In this CERM vacuum calculation the potential and the history response exchange energy. Adding their balances cancels the exchange, giving the total continuity law that keeps the total sources consistent with the Friedmann constraint. In a homogeneous universe that constraint relates the allowed expansion rate to those sources.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Follow the same patch of a smooth, matter-free universe as it expands. Its representative volume <i>V</i> grows as the cube of the scale factor. Write ρ<sub>h</sub> and p<sub>h</sub> for the history density and pressure just defined, using h to shorten the subscript. Its energy in our box is therefore ρ<sub>h</sub>V. A dot means a rate per unit of representative proper time.</p>
+            <div class="math-line">ρ̇<sub>h</sub> + 3H<sub>γ</sub>(ρ<sub>h</sub> + p<sub>h</sub>) = −U̇</div>
+            <p>The factor 3H<sub>γ</sub> is the fractional rate of volume growth, V̇/V. Multiply the equation by V. Two terms combine into the rate of change of the energy in the box, leaving the pressure term alongside it.</p>
+            <div class="math-line">d(ρ<sub>h</sub>V)/dt<sub>γ</sub> = −V U̇ − p<sub>h</sub> V̇</div>
+            <h4>Where does one unit of energy per second go?</h4>
+            <p>At one instant, let V = 2 volume units and let the Chronos potential density U rise by 0.5 energy units per unit volume per second. The history side supplies 2 × 0.5 = 1 energy unit per second to this exchange. If its pressure is 1 energy unit per unit volume and the volume grows by 0.4 units per second, pressure work accounts for another 0.4. The history energy in the box then falls by 1.4 units per second. Measuring only that fall would overestimate the exchange with the potential.</p>
+            <h4>What sets the expansion rate?</h4>
+            <p>In the spatially flat Einstein-gravity limit of this vacuum example, the Friedmann constraint gives 3H<sub>γ</sub>²/κ = U + ρ<sub>h</sub>, where κ is the gravitational coupling. Imagine comparing two allowed expanding states. If the <em>sum</em> on the right is four times larger in one state, its expansion rate is twice as large. Knowing how quickly U alone is rising would not give you that rate.</p>
+            <p><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=109">Read the history exchange equation in Unfreezing Time, §10.2</a>.</p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#fourier-math">Next calculation · Fourier opposites →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#shared-balance">See the energy balance and expansion equations</a>
         <div class="also"><span>Follow a connection</span><div><a href="#expansion">Cosmic expansion</a><a href="#mass">Fading mass</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -263,6 +429,7 @@
       <article id="proto" aria-labelledby="proto-title">
         <div class="label">Proto-time <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="proto-title">How do we put events in order before we have a clock?</h2>
+        <a class="math-jump" href="#proto-math">Jump to the worked example ↓</a>
         <p>A photographer sends you three pictures taken as a solar eclipse progresses toward totality. In the first, the Moon has just touched the edge of the Sun. In the second, it covers half the bright disk. In the third, the last sliver of sunlight has disappeared.</p>
         <p>You put the pictures in order. Then the photographer asks whether the middle picture was taken halfway through the wait for totality.</p>
         <p>The half-covered Sun makes it tempting to say yes. But the Moon is moving across a circle. A small advance near the edge covers a different area from the same advance near the center. And who said the photographer was taking pictures at regular intervals?</p>
@@ -292,7 +459,30 @@
         <p>The two experiments also use different information. The difference between the rates of the two clocks depends on the gravitational setting of both observers. A single local curvature number cannot give that comparison. Even in the vacuum outside an ideal spherical body in Einstein’s theory, clocks at different heights can run at different rates while the Ricci scalar is zero at both locations.</p>
         <p>There is an inverse relation we can read directly from our drawing. Where the pace doubles, a fixed advance in proto-time takes half as much of the ordering step. That still leaves us with a fraction of a step. How do we get to seconds?</p>
         <p>CERM must find a changing quantity within the geometry that can keep the proposed pace, work out how its readings correspond to the duration of a journey, and then follow the matter inside a real clock. The eclipse photographs have given us a sequence. What would it take to put a reliable timestamp on each one?</p>
-        <details><summary>Explore the mathematics</summary><p>dτ/dλ = √(R<sub>γ</sub>/R₀). The label λ orders steps along a history, τ is proto-time, R<sub>γ</sub> is positive representative Ricci curvature and R₀ is a fixed reference curvature.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Compare two curvature histories</span></span></summary>
+          <div id="proto-math" class="math-lesson">
+            <p>Imagine taking two equal steps along a history. How much proto-time passes on each step?</p>
+            <p class="foundation-link"><a href="math-notation.html#powers">How to read a square root</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">dτ/dλ = √(R<sub>γ</sub>/R<sub>0</sub>)</div>
+            <dl class="term-meanings">
+              <div><dt>λ</dt><dd>Lambda orders points on the chosen history. A step in λ gives a reference with which to compare changes before a material clock has been constructed.</dd></div>
+              <div><dt>τ and dτ/dλ</dt><dd>Tau denotes proto-time. Its derivative gives the advance in proto-time per small step of that ordering.</dd></div>
+              <div><dt>R<sub>γ</sub>/R<sub>0</sub></dt><dd>Divide the positive representative Ricci curvature at the event by a fixed positive reference curvature. The ratio compares curvatures in the same units.</dd></div>
+              <div><dt>√</dt><dd>The positive square root selects the advancing branch used here. Quadrupling the curvature doubles the advance per unit of λ.</dd></div>
+            </dl>
+            <p>In relativity a clock accumulates proper time along its path using the physical metric. CERM’s proto-time law answers an earlier question in the construction about the pace of geometric change along an ordered history. Relating that pace to a clock on the ship also requires the scale and the ship’s path.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Let λ label successive points on a history, and let r = R<sub>γ</sub>/R₀ be the positive curvature in units of a fixed reference curvature. On the forward branch, proto-time τ advances at the square root of r. Each increment of τ then adds to Chronos χ with a second curvature weight. The positive constant γ<sub>de</sub> fixes the size of that addition.</p>
+            <div class="math-line">dτ/dλ = √r &emsp; dχ/dτ = γ<sub>de</sub> √r</div>
+            <p>Multiply the two rates to get dχ/dλ = γ<sub>de</sub> r. Now follow two histories from the same initial readings for two equal steps, each one unit of λ. Keep the curvature constant within each step.</p>
+            <h4>Could the same final Chronos hide different clock readings?</h4>
+            <p>In the first history, r is 4 on both steps. Proto-time advances by √4 + √4 = 4. Chronos gains (4 + 4)γ<sub>de</sub> = 8γ<sub>de</sub>.</p>
+            <p>In the second history, r is 1 and then 7. Chronos again gains 8γ<sub>de</sub>, while proto-time advances by 1 + √7 ≈ 3.65. The two final Chronos values agree. The two histories have the same average curvature. Taking the square root at each step before adding gives different totals. Swapping the two steps would preserve each total. Both advances here are in ordering units. Reading either one in seconds also requires a physical clock calibration.</p>
+            <p><a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=3">Read the two accumulation laws in Unfreezing Time and Mass, §2</a>.</p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#chronos-math">Next calculation · Accumulated curvature →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#geometric-clock">See how proto-time feeds Chronos</a>
         <div class="also"><span>Follow a connection</span><div><a href="#clocks">Clocks and seconds</a><a href="#fourier">Fourier opposites</a><a href="#chronos">Chronos</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -300,6 +490,7 @@
       <article id="fourier" aria-labelledby="fourier-title">
         <div class="label">Fourier opposites <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="fourier-title">Why is it hard to hear the pitch of a finger snap?</h2>
+        <a class="math-jump" href="#fourier-math">Jump to the worked example ↓</a>
         <p>Strike a tuning fork, let it ring for a moment, then snap your fingers. Which sound could you match with your voice? Which would you choose to mark the instant a race begins?</p>
         <p>The fork gives you time to settle on a pitch. The snap gives everyone at the starting line a moment they can agree on. Both sounds travel through the same air and reach the same ears. What makes one so good at a job the other does poorly?</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="The long tone above has a narrow range of frequencies while the brief pulse below has a broad range."><g font-family="Arial, sans-serif" font-size="14"><text x="85" y="18" text-anchor="middle" fill="#233f5b" font-size="14">Sound over time</text><text x="275" y="18" text-anchor="middle" fill="#233f5b" font-size="14">Frequency spread</text><path d="M16 43H154M205 53H345" fill="none" stroke="#9fbfbb" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M17 43.0 18 41.4 19 39.9 20 39.1 21 39.0 22 39.8 23 41.4 24 43.4 25 45.6 26 47.3 27 48.2 28 48.1 29 46.8 30 44.6 31 41.9 32 39.2 33 37.2 34 36.3 35 36.9 36 38.7 37 41.7 38 45.1 39 48.2 40 50.4 41 51.2 42 50.2 43 47.6 44 43.8 45 39.7 46 36.1 47 33.8 48 33.4 49 35.0 50 38.4 51 43.0 52 47.8 53 51.7 54 53.9 55 53.9 56 51.5 57 47.2 58 41.9 59 36.6 60 32.5 61 30.5 62 31.1 63 34.3 64 39.4 65 45.4 66 51.1 67 55.1 68 56.7 69 55.4 70 51.4 71 45.6 72 39.1 73 33.3 74 29.5 75 28.5 76 30.6 77 35.3 78 41.6 79 48.4 80 54.0 81 57.4 82 57.7 83 55.0 84 49.7 85 43.0 86 36.3 87 31.0 88 28.3 89 28.6 90 32.0 91 37.6 92 44.4 93 50.7 94 55.4 95 57.5 96 56.5 97 52.7 98 46.9 99 40.4 100 34.6 101 30.6 102 29.3 103 30.9 104 34.9 105 40.6 106 46.6 107 51.7 108 54.9 109 55.5 110 53.5 111 49.4 112 44.1 113 38.8 114 34.5 115 32.1 116 32.1 117 34.3 118 38.2 119 43.0 120 47.6 121 51.0 122 52.6 123 52.2 124 49.9 125 46.3 126 42.2 127 38.4 128 35.8 129 34.8 130 35.6 131 37.8 132 40.9 133 44.3 134 47.3 135 49.1 136 49.7 137 48.8 138 46.8 139 44.1 140 41.4 141 39.2 142 37.9 143 37.8 144 38.7 145 40.4 146 42.6 147 44.6 148 46.2 149 47.0 150 46.9 151 46.1 152 44.6 153 43.0" fill="none" stroke="#14675b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M170 43H190m-5 -5l5 5-5 5" fill="none" stroke="#233f5b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M205 53.0 207 53.0 209 53.0 211 53.0 213 53.0 215 53.0 217 53.0 219 53.0 221 53.0 223 53.0 225 53.0 227 53.0 229 53.0 231 53.0 233 53.0 235 53.0 237 53.0 239 53.0 241 53.0 243 53.0 245 53.0 247 53.0 249 53.0 251 53.0 253 53.0 255 53.0 257 53.0 259 52.8 261 52.5 263 51.5 265 49.3 267 45.5 269 39.9 271 33.4 273 28.1 275 26.0 277 28.1 279 33.4 281 39.9 283 45.5 285 49.3 287 51.5 289 52.5 291 52.8 293 53.0 295 53.0 297 53.0 299 53.0 301 53.0 303 53.0 305 53.0 307 53.0 309 53.0 311 53.0 313 53.0 315 53.0 317 53.0 319 53.0 321 53.0 323 53.0 325 53.0 327 53.0 329 53.0 331 53.0 333 53.0 335 53.0 337 53.0 339 53.0 341 53.0 343 53.0 345 53.0" fill="#f0decc" stroke="#ad6228" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 84H154M205 94H345" fill="none" stroke="#9fbfbb" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M17 84.0 18 84.0 19 84.0 20 84.0 21 84.0 22 84.0 23 84.0 24 84.0 25 84.0 26 84.0 27 84.0 28 84.0 29 84.0 30 84.0 31 84.0 32 84.0 33 84.0 34 84.0 35 84.0 36 84.0 37 84.0 38 84.0 39 84.0 40 84.0 41 84.0 42 84.0 43 84.0 44 84.0 45 84.0 46 84.0 47 84.0 48 84.0 49 84.0 50 84.0 51 84.0 52 84.0 53 84.0 54 84.0 55 84.0 56 84.0 57 84.0 58 84.0 59 84.0 60 84.0 61 84.0 62 83.9 63 83.9 64 84.0 65 84.0 66 84.2 67 84.5 68 84.8 69 85.0 70 84.9 71 84.4 72 83.3 73 81.7 74 79.9 75 78.6 76 78.4 77 79.9 78 83.2 79 87.8 80 92.6 81 96.3 82 97.5 83 95.5 84 90.6 85 84.0 86 77.4 87 72.5 88 70.5 89 71.7 90 75.4 91 80.2 92 84.8 93 88.1 94 89.6 95 89.4 96 88.1 97 86.3 98 84.7 99 83.6 100 83.1 101 83.0 102 83.2 103 83.5 104 83.8 105 84.0 106 84.0 107 84.1 108 84.1 109 84.0 110 84.0 111 84.0 112 84.0 113 84.0 114 84.0 115 84.0 116 84.0 117 84.0 118 84.0 119 84.0 120 84.0 121 84.0 122 84.0 123 84.0 124 84.0 125 84.0 126 84.0 127 84.0 128 84.0 129 84.0 130 84.0 131 84.0 132 84.0 133 84.0 134 84.0 135 84.0 136 84.0 137 84.0 138 84.0 139 84.0 140 84.0 141 84.0 142 84.0 143 84.0 144 84.0 145 84.0 146 84.0 147 84.0 148 84.0 149 84.0 150 84.0 151 84.0 152 84.0 153 84.0" fill="none" stroke="#14675b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M170 84H190m-5 -5l5 5-5 5" fill="none" stroke="#233f5b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M205 93.5 207 93.3 209 93.2 211 93.0 213 92.8 215 92.5 217 92.2 219 91.8 221 91.4 223 90.9 225 90.3 227 89.7 229 89.0 231 88.3 233 87.4 235 86.5 237 85.5 239 84.4 241 83.3 243 82.1 245 80.9 247 79.6 249 78.3 251 77.0 253 75.7 255 74.4 257 73.2 259 72.0 261 70.9 263 69.9 265 69.1 267 68.3 269 67.8 271 67.3 273 67.1 275 67.0 277 67.1 279 67.3 281 67.8 283 68.3 285 69.1 287 69.9 289 70.9 291 72.0 293 73.2 295 74.4 297 75.7 299 77.0 301 78.3 303 79.6 305 80.9 307 82.1 309 83.3 311 84.4 313 85.5 315 86.5 317 87.4 319 88.3 321 89.0 323 89.7 325 90.3 327 90.9 329 91.4 331 91.8 333 92.2 335 92.5 337 92.8 339 93.0 341 93.2 343 93.3 345 93.5" fill="#f0decc" stroke="#ad6228" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g></svg></figure>
@@ -322,7 +513,30 @@
         <p>CERM takes up a different question. If a clock is built from the geometry of the universe itself, what plays the role that momentum plays for position?</p>
         <p>In a simplified model of a uniform region, CERM finds a pair within the equations of geometry. One quantity can serve as a clock reading. Its partner is curvature. When the pair is treated quantum mechanically, a state sharply concentrated around one clock reading needs a sufficiently broad spread of possible curvatures.</p>
         <p>The snap gives us a way to picture the trade. The reason curvature appears in it comes from the gravitational equations. That is the next part of the story.</p>
-        <details><summary>Explore the mathematics</summary><p>Δt Δf ≥ 1/(4π). Here Δt and Δf are the standard deviations of the signal’s normalized intensity in time and frequency, with frequency measured in cycles per second.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Calculate the frequency spread of a pulse</span></span></summary>
+          <div id="fourier-math" class="math-lesson">
+            <p>When a microphone records a short pulse, how can we work out which frequencies were present?</p>
+            <p class="foundation-link"><a href="math-waves-and-uncertainty.html#spread">How to calculate a spread</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">S(f) = ∫ s(t) e<sup>−2πift</sup> dt<br>Δt × Δf ≥ 1/(4π)</div>
+            <dl class="term-meanings">
+              <div><dt>s(t), t</dt><dd>The signal amplitude as a function of time t, measured in seconds.</dd></div>
+              <div><dt>f, S(f)</dt><dd>The frequency f is measured in cycles per second (Hz). The Fourier amplitude S(f) gives the strength and phase of that frequency in the signal.</dd></div>
+              <div><dt>e<sup>−2πift</sup></dt><dd>A phase factor that turns through one cycle for each oscillation at f. Here i² = −1, and 2π converts cycles to radians. Multiplying by this factor lets contributions in step with f add coherently.</dd></div>
+              <div><dt>∫ … dt</dt><dd>Add the contributions from the entire signal, weighting each small time interval dt.</dd></div>
+              <div><dt>Δt, Δf</dt><dd>Standard deviations of the normalized intensities |s(t)|² and |S(f)|². They measure how far the pulse and its spectrum spread around their respective centers.</dd></div>
+              <div><dt>≥ 1/(4π)</dt><dd>The product has a lower limit of about 0.0796 when f is in Hz. An unchirped complex Gaussian pulse attains it.</dd></div>
+            </dl>
+            <p>Fourier analysis explains how a sound can be localized in time by combining frequencies. In ordinary quantum mechanics, the same transform relates a position amplitude to a momentum amplitude and yields the position–momentum uncertainty bound. CERM supplies a separate physical argument for which geometric quantities form a pair.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Take a tone with a smooth Gaussian (bell-shaped) envelope and a steady carrier frequency. Its complex amplitude keeps track of both size and phase. This choice gives a single frequency peak and achieves the minimum width product. To predict the frequency spread, divide both sides of the bound by the positive time width.</p>
+            <div class="math-line">Δf ≥ 1/(4π Δt)</div>
+            <h4>What does shortening the pulse cost?</h4>
+            <p>Start with Δt = 10 milliseconds, or 0.010 seconds. Its minimum frequency spread is 1/(4π × 0.010) ≈ 8 Hz. Now compress the pulse to 2.5 milliseconds. The same calculation gives about 32 Hz. You can keep the pitch centered on the same note, but making the envelope four times shorter requires a minimum spread four times as wide. Other pulse shapes or phases can give a larger product.</p>
+            <p><a href="cosmic-wavepacket.html#ch1-regime-badge">Change the duration in the Fourier synthesizer</a>.</p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#qgup-math">Next calculation · The geometric uncertainty principle →</a></nav>
+          </div>
+        </details>
         <a href="cosmic-wavepacket.html#ch-1">Explore the width of a pulse</a>
         <div class="also"><span>Follow a connection</span><div><a href="#qgup">Uncertainty (QGUP)</a><a href="#proto">Proto-time</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -330,6 +544,7 @@
       <article id="qgup" aria-labelledby="qgup-title">
         <div class="label">Uncertainty (QGUP) <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="qgup-title">How sharply can a geometric clock mark a moment?</h2>
+        <a class="math-jump" href="#qgup-math">Jump to the worked example ↓</a>
         <p>Imagine preparing the same tiny region of a model universe many times. On one set of trials you ask what its internal clock reads. On another you ask how strongly the region is curved. Each time, you start from the same quantum state.</p>
         <p>As the answers come in, place a mark above each value you get. A reading that comes up often builds a tall stack. After many trials the outlines of the stacks begin to look like the two hills in the drawing.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="In the illustrated quantum state, a sharply defined clock reading goes with a wide range of possible curvatures."><g font-family="Arial, sans-serif" font-size="14"><path d="M18 14V75H153" fill="none" stroke="#9fbfbb" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M207 14V75H342" fill="none" stroke="#9fbfbb" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 75.0 21 75.0 23 75.0 25 75.0 27 75.0 29 75.0 31 75.0 33 75.0 35 75.0 37 75.0 39 75.0 41 75.0 43 75.0 45 75.0 47 75.0 49 75.0 51 75.0 53 75.0 55 75.0 57 74.9 59 74.8 61 74.6 63 74.1 65 73.1 67 71.5 69 68.8 71 64.8 73 59.2 75 52.1 77 43.7 79 34.8 81 26.5 83 20.0 85 16.5 87 16.5 89 20.0 91 26.5 93 34.8 95 43.7 97 52.1 99 59.2 101 64.8 103 68.8 105 71.5 107 73.1 109 74.1 111 74.6 113 74.8 115 74.9 117 75.0 119 75.0 121 75.0 123 75.0 125 75.0 127 75.0 129 75.0 131 75.0 133 75.0 135 75.0 137 75.0 139 75.0 141 75.0 143 75.0 145 75.0 147 75.0 149 75.0 151 75.0 153 75.0" fill="#b1ddd2" stroke="#14675b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M208 74.8 210 74.8 212 74.7 214 74.6 216 74.5 218 74.3 220 74.2 222 73.9 224 73.7 226 73.4 228 73.0 230 72.5 232 72.0 234 71.4 236 70.8 238 70.0 240 69.2 242 68.2 244 67.2 246 66.1 248 65.0 250 63.8 252 62.6 254 61.3 256 60.1 258 58.9 260 57.8 262 56.7 264 55.7 266 54.8 268 54.1 270 53.6 272 53.2 274 53.0 276 53.0 278 53.2 280 53.6 282 54.1 284 54.8 286 55.7 288 56.7 290 57.8 292 58.9 294 60.1 296 61.3 298 62.6 300 63.8 302 65.0 304 66.1 306 67.2 308 68.2 310 69.2 312 70.0 314 70.8 316 71.4 318 72.0 320 72.5 322 73.0 324 73.4 326 73.7 328 73.9 330 74.2 332 74.3 334 74.5 336 74.6 338 74.7 340 74.8 342 74.8" fill="#f0decc" stroke="#ad6228" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M169 45H191m-5 -5l5 5-5 5" fill="none" stroke="#233f5b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><text x="86" y="97" text-anchor="middle" fill="#233f5b" font-size="14">Sharp clock reading</text><text x="273" y="97" text-anchor="middle" fill="#233f5b" font-size="14">Wider curvature spread</text></g></svg></figure>
@@ -353,7 +568,32 @@
         <p>To see what is missing, mark a strip from four to six on a ruler. You can double its width by spreading the edges to three and seven. You could also keep the left edge at four and move the right one to eight. The new widths can be identical, yet the two strips cover different values.</p>
         <p>The inflation paper adds a physical proposal about how the new universe begins. It ties the lower edge of a band of positive curvatures to the upper edge, much as the markings on a photograph all move together when we enlarge it. The preparation also fixes how the possibilities within the band are weighted.</p>
         <p>Under those conditions, sharpening the clock reading can move the entire band to higher curvature. The uncertainty principle sets the trade between the widths. The proposal for the birth of an aeon tells us where to look for the band. We can now ask what such a beginning would do to the expansion of space.</p>
-        <details><summary>Explore the mathematics</summary><p>ΔT ΔR ≥ Lₚ/(2V) for a uniform cell of fixed reference volume V in the independent-cell model with Chronos held fixed. ΔT and ΔR are the spreads of the normalized geometric clock and its paired curvature. Lₚ is the Planck length.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Calculate the curvature spread for one clock reading</span></span></summary>
+          <div id="qgup-math" class="math-lesson">
+            <p>Suppose a clock is built from geometry inside a small region. How sharply can the same preparation specify the clock and the curvature?</p>
+            <p class="foundation-link"><a href="math-waves-and-uncertainty.html#bound">From a commutator to a bound</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">[T̂<sub>f</sub>, R̂<sub>f</sub>] = i L<sub>P</sub>/V<sub>eff</sub><br>ΔT<sub>f</sub> × ΔR<sub>f</sub> ≥ L<sub>P</sub>/(2V<sub>eff</sub>)</div>
+            <dl class="term-meanings">
+              <div><dt>T̂<sub>f</sub></dt><dd>The operator for the volume-normalized geometric clock τ<sub>Q</sub>, averaged over the chosen region. Chronos χ is a separate quantity that accumulates curvature along a history.</dd></div>
+              <div><dt>R̂<sub>f</sub></dt><dd>The operator for curvature averaged with the same spatial weighting. The canonical curvature agrees with the representative Ricci scalar on compatible solutions of the seed equations.</dd></div>
+              <div><dt>f, V<sub>eff</sub></dt><dd>The sampling weight f assigns more or less importance to each part of the region. Its weights integrate to one in representative volume dV. The effective volume satisfies 1/V<sub>eff</sub> = ∫ f² dV. Uniform weighting throughout a box gives the box’s volume.</dd></div>
+              <div><dt>[A, B], i</dt><dd>The commutator AB − BA compares applying the two operators in opposite orders. The imaginary unit i satisfies i² = −1.</dd></div>
+              <div><dt>ΔT<sub>f</sub>, ΔR<sub>f</sub></dt><dd>The standard deviations of the two readings in the same prepared state. The hats in the first line mark operators.</dd></div>
+              <div><dt>L<sub>P</sub>/(2V<sub>eff</sub>)</dt><dd>Half the magnitude of the commutator coefficient. L<sub>P</sub> is the Planck length. The ≥ sign allows any product at or above this minimum.</dd></div>
+            </dl>
+            <p>Heisenberg’s position–momentum relation uses the coefficient ℏ in its commutator. CERM obtains a clock–curvature pair in its independent-cell model with Chronos held fixed. For a fixed averaging geometry its coefficient depends on the volume sampled. Sharpening the clock thus raises the minimum curvature spread at that resolution.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Give each point in a box equal weight. Then f = 1/V inside the box and zero outside it. The integral of f² is (1/V²) × V = 1/V. We can now replace the effective volume by the actual representative volume V and leave off the subscript f.</p>
+            <div class="math-line">ΔT ΔR ≥ L<sub>P</sub>/(2V)</div>
+            <p>The right side has units of inverse length squared. The clock in this normalization is dimensionless, so the curvature width carries those units.</p>
+            <h4>What changes when the clock width halves?</h4>
+            <p>Take V = 100 L<sub>P</sub><sup>3</sup>. To work in plain numbers, measure curvature in units of 1/L<sub>P</sub><sup>2</sup>, writing r = L<sub>P</sub><sup>2</sup>R. The bound becomes ΔT Δr ≥ 1/200. With ΔT = 0.02, divide 1/200 by 0.02 to get Δr ≥ 0.25. With ΔT = 0.01, the minimum rises to 0.50.</p>
+            <p>A measured width of 0.60 clears either bound. The inequality tells us how narrow the curvature distribution may be. Finding where its center lies requires information about the prepared state.</p>
+            <p><a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=279">Read the finite-cell uncertainty relation in Unfreezing Time, Eq. (C.51)</a>.</p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#clocks-math">Next calculation · What an atomic clock counts →</a></nav>
+          </div>
+        </details>
         <a href="cosmic-wavepacket.html#ch-3">Explore the clock and curvature together</a>
         <div class="also"><span>Follow a connection</span><div><a href="#seed">Birth of an aeon</a><a href="#fourier">Fourier opposites</a><a href="#quantum">Quantum evolution</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -361,6 +601,7 @@
       <article id="clocks" aria-labelledby="clocks-title">
         <div class="label">Clocks and seconds <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="clocks-title">How does an atom tell time?</h2>
+        <a class="math-jump" href="#clocks-math">Jump to the worked example ↓</a>
         <p>Take two identical atomic clocks. Set them side by side in a laboratory and make their displays agree. Leave one there and fly the other around the world. When you bring them together again, the displays can disagree even if both clocks have worked perfectly.</p>
         <p>Suppose you could open them up and examine the record of the trip. What would you look for? Somewhere inside each instrument, something has happened over and over again. One clock has counted more of those events than the other.</p>
         <h3>What is doing the ticking?</h3>
@@ -390,7 +631,29 @@
         <p>Put two different kinds of atomic clock on the same bench. Let one count out a fixed number of cycles. During that interval, count how many cycles the other completes. This experiment gives a ratio that anyone can compare with a result obtained elsewhere, without first agreeing on a unit of time.</p>
         <p>If both transition frequencies change by exactly the same fraction, the ratio stays fixed. To expose a difference, we need two transitions that depend differently on the quantities that change. That requires looking inside the atom again. How much of each energy gap comes from the electron, how much from the nucleus, and what holds the nucleus together?</p>
         <p>We began with two identical clocks taking different journeys. We have ended with two different clocks taking the same journey. The first comparison probes the spacetime along their paths. The second can probe the physical standards we use to measure it.</p>
-        <details><summary>Explore the mathematics</summary><p>dt<sub>g</sub> = Ω dt<sub>γ</sub> along the clock’s path. The scale factor Ω converts representative proper duration dt<sub>γ</sub> into physical proper duration dt<sub>g</sub>. The cycle count is N = ∫ f dt<sub>g</sub>, where f is the local transition frequency.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Turn an atomic cycle count into a duration</span></span></summary>
+          <div id="clocks-math" class="math-lesson">
+            <p>A clock on a journey accumulates cycles. Which part of that count comes from the journey, and which from the atom?</p>
+            <p class="foundation-link"><a href="math-ratios-and-measurements.html#cancellation">When a frequency and a duration cancel</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">N = ∫ f<sub>g</sub> dt<sub>g</sub><br>dt<sub>g</sub> = Ω dt<sub>γ</sub> = φχ dt<sub>γ</sub></div>
+            <dl class="term-meanings">
+              <div><dt>N, ∫</dt><dd>N is the number of cycles accumulated along the clock’s path. The integral adds the cycles from each small part of the trip.</dd></div>
+              <div><dt>f<sub>g</sub></dt><dd>The clock’s local transition frequency in cycles per unit of physical proper time. The energy gap between the two selected atomic levels sets this frequency.</dd></div>
+              <div><dt>dt<sub>g</sub>, dt<sub>γ</sub></dt><dd>Small proper durations along the same path in the physical metric g and the representative metric γ, respectively.</dd></div>
+              <div><dt>Ω, φ, χ</dt><dd>The positive scale Ω converts the reference duration to physical duration. Its factors are the local geometric response φ and the accumulated history χ (Chronos).</dd></div>
+            </dl>
+            <p>General relativity predicts the proper duration along each clock’s journey. An ideal clock of constant frequency counts cycles in proportion to that duration. CERM also tracks the atom that provides the frequency. In a uniform geometry with φ = 1 and a transition frequency proportional to 1/χ, the same χ that lengthens the interval reduces the cycles per unit of that interval.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Suppose two journeys cover the same stretch of reference time at different values of Chronos. To compare what the displays will show, we need a rule for the atom’s frequency as well as one for duration.</p>
+            <p>In the uniform CERM example the local curvature factor φ is one and dt<sub>g</sub> = χ dt<sub>γ</sub>, where t<sub>γ</sub> is representative proper time. Choose a transition whose energy gap tracks the common mass scale while its relevant dimensionless couplings stay fixed. Let f<sub>*</sub> be its frequency at χ = 1. Then f<sub>g</sub> = f<sub>*</sub>/χ, so the count in each piece is</p>
+            <div class="math-line">dN = (f<sub>*</sub>/χ) × (χ dt<sub>γ</sub>) = f<sub>*</sub> dt<sub>γ</sub>.</div>
+            <h4>Which duration appears on the display?</h4>
+            <p>Use an illustrative f<sub>*</sub> of 12 cycles per time unit. During one representative time unit at χ = 2, the physical duration is 2 units and the frequency is 6 cycles per unit. The clock counts 12 cycles. A display calibrated at χ = 1 divides by 12 and reads 1 time unit. If an independent calibration tells us the rate is 6 cycles per physical time unit on this stretch, the same count gives 12/6 = 2 physical time units. Both recorded the same twelve cycles. Specifying the calibration tells you which duration the number represents.</p>
+            <p><a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=18">Read the atomic-clock calibration in Unfreezing Time and Mass, §6.4</a>.</p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#quantum-math">Next calculation · Quantum evolution in physical time →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#physical-measurements">Follow an atom between two events</a>
         <div class="also"><span>Follow a connection</span><div><a href="#quantum">Quantum evolution</a><a href="#mass">Fading mass</a><a href="#omega">The Omega field</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -398,6 +661,7 @@
       <article id="quantum" aria-labelledby="quantum-title">
         <div class="label">Quantum evolution <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="quantum-title">Who keeps time when the experiment is the whole universe?</h2>
+        <a class="math-jump" href="#quantum-math">Jump to the worked example ↓</a>
         <p>Release an electron into an empty stretch of a laboratory. Where will you find it a moment later? Prepare the electron in the same way, let it travel, and turn on a detector when the laboratory clock reaches a chosen reading. Mark the position of the detection on a strip of paper.</p>
         <p>A single mark tells you where one electron turned up. Repeat the experiment many times and the marks cluster near one part of the strip. Farther out they grow scarce.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="Two readings of an internal clock mark the motion and spreading of a free particle’s probability distribution."><g font-family="Arial, sans-serif" font-size="14"><path d="M16 75h139" fill="none" stroke="#9fbfbb" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M17 75.0 19 75.0 21 75.0 23 75.0 25 75.0 27 75.0 29 74.9 31 74.9 33 74.8 35 74.6 37 74.4 39 73.9 41 73.3 43 72.2 45 70.8 47 68.7 49 65.9 51 62.4 53 58.0 55 52.9 57 47.1 59 41.0 61 34.9 63 29.3 65 24.5 67 21.0 69 19.2 71 19.2 73 21.0 75 24.5 77 29.3 79 34.9 81 41.0 83 47.1 85 52.9 87 58.0 89 62.4 91 65.9 93 68.7 95 70.8 97 72.2 99 73.3 101 73.9 103 74.4 105 74.6 107 74.8 109 74.9 111 74.9 113 75.0 115 75.0 117 75.0 119 75.0 121 75.0 123 75.0 125 75.0 127 75.0 129 75.0 131 75.0 133 75.0 135 75.0 137 75.0 139 75.0 141 75.0 143 75.0 145 75.0 147 75.0 149 75.0 151 75.0 153 75.0 155 75.0" fill="#b1ddd2" stroke="#14675b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="34" cy="27" r="13" fill="#edf5f3" stroke="#233f5b" stroke-width="2"/><path d="M34 18V27l-7 -5" fill="none" stroke="#14675b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="34" cy="27" r="2.2" fill="#14675b" stroke="none" stroke-width="1.75"/><text x="85" y="97" text-anchor="middle" fill="#233f5b" font-size="14">First reading</text><path d="M205 75h139" fill="none" stroke="#9fbfbb" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M206 75.0 208 75.0 210 75.0 212 74.9 214 74.9 216 74.9 218 74.8 220 74.8 222 74.7 224 74.6 226 74.4 228 74.3 230 74.1 232 73.8 234 73.5 236 73.1 238 72.6 240 72.1 242 71.4 244 70.6 246 69.8 248 68.8 250 67.7 252 66.5 254 65.1 256 63.7 258 62.2 260 60.6 262 58.9 264 57.2 266 55.5 268 53.9 270 52.3 272 50.8 274 49.5 276 48.3 278 47.3 280 46.5 282 46.0 284 45.7 286 45.7 288 46.0 290 46.5 292 47.3 294 48.3 296 49.5 298 50.8 300 52.3 302 53.9 304 55.5 306 57.2 308 58.9 310 60.6 312 62.2 314 63.7 316 65.1 318 66.5 320 67.7 322 68.8 324 69.8 326 70.6 328 71.4 330 72.1 332 72.6 334 73.1 336 73.5 338 73.8 340 74.1 342 74.3 344 74.4" fill="#b1ddd2" stroke="#14675b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="223" cy="27" r="13" fill="#edf5f3" stroke="#233f5b" stroke-width="2"/><path d="M223 18V27l8 -5" fill="none" stroke="#14675b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="223" cy="27" r="2.2" fill="#14675b" stroke="none" stroke-width="1.75"/><text x="274" y="97" text-anchor="middle" fill="#233f5b" font-size="14">Later reading</text><path d="M169 48H191m-5 -5l5 5-5 5" fill="none" stroke="#233f5b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></svg></figure>
@@ -420,7 +684,34 @@
         <p>The calculation uses a stretch where the geometric clock runs in one direction, has a well-defined rate across the experiment and can be treated as classical. The electron’s effect on the clock is small enough to neglect here. These conditions allow the same clock reading to serve all parts of the apparatus.</p>
         <p>The electron can still spread out and produce interference. Making the clock reliable leaves the matter free to behave quantum mechanically. That is why the second curve can be broader than the first even when the laboratory knows precisely when it opened the detector.</p>
         <p>What if the clock itself has a substantial quantum spread? Then trials assigned to one reading could include appreciably different stages of the electron’s journey. To interpret the width of the second curve, we would also need to know how sharply geometry can mark a moment. That question takes us back to the clock’s partner, curvature.</p>
-        <details><summary>Explore the mathematics</summary><p>In this limit, iℏ ∂ψ/∂t<sub>g</sub> = Hψ. Here ψ is the matter state, H is its energy operator, t<sub>g</sub> is physical proper time, i is the imaginary unit and ℏ is the reduced Planck constant.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Recover quantum evolution in physical time</span></span></summary>
+          <div id="quantum-math" class="math-lesson">
+            <p>How can a universe described by a constraint still contain an electron whose wave changes from one clock reading to the next?</p>
+            <p class="foundation-link"><a href="math-momentum-and-constraints.html#internal-clock">How to use an internal clock</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">Π<sub>τ</sub> + H<sub>τ</sub> ≈ 0<br>iℏ ∂ψ<sub>m</sub>/∂t<sub>g</sub> = Ĥ<sub>m,g</sub> ψ<sub>m</sub></div>
+            <dl class="term-meanings">
+              <div><dt>Π<sub>τ</sub></dt><dd>The momentum paired with the internal geometric clock coordinate τ<sub>c</sub>. CERM constructs the clock–momentum pair using the geometry in its homogeneous model.</dd></div>
+              <div><dt>H<sub>τ</sub>, ≈ 0</dt><dd>H<sub>τ</sub> generates changes in the remaining variables per unit of clock reading and includes geometry and matter. Here ≈ is the constraint symbol. The sum equals zero exactly on the allowed classical states. This is the locally resolved gravitational and matter constraint.</dd></div>
+              <div><dt>ψ<sub>m</sub></dt><dd>The quantum state of matter conditioned on the selected geometric history. It carries the amplitudes used to predict measurement outcomes.</dd></div>
+              <div><dt>∂ψ<sub>m</sub>/∂t<sub>g</sub></dt><dd>The rate at which that state changes with physical proper time while its other arguments are held fixed.</dd></div>
+              <div><dt>i, ℏ</dt><dd>The imaginary unit (i² = −1) and the reduced Planck constant. Together they relate the rate of phase change to energy in the quantum equation.</dd></div>
+              <div><dt>Ĥ<sub>m,g</sub></dt><dd>The physical matter Hamiltonian, the energy operator acting on the state. Here it is evaluated to leading order on the chosen background.</dd></div>
+            </dl>
+            <p>The <a href="wheeler-dewitt.html">Wheeler–DeWitt equation</a> imposes a gravitational constraint without supplying an external time variable. To obtain the second line, CERM conditions on a semiclassical geometry whose internal clock advances at a nonzero rate, with weak matter backreaction and matter coupled to the same physical metric. The rate used to solve the constraint cancels against the conversion to physical time. Matter then follows the usual Schrödinger equation on that history.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>In the paper’s correspondence calculation, geometry provides a clock reading τ<sub>c</sub>. The clock follows a semiclassical history, so its rate is well defined, and the quantum matter has only a small effect on that history. Write A<sub>τ</sub> for the clock’s nonzero rate per unit of representative proper time. The positive scale Ω converts a small reference duration to a physical one along the same path, dt<sub>g</sub> = Ω dt<sub>γ</sub>.</p>
+            <p>Let Ĥ<sub>m,g</sub> be the operator that generates matter evolution per unit of physical duration. In representative time its generator is ΩĤ<sub>m,g</sub>. Solving the gravitational constraint divides that generator by the rate of the internal clock. To convert back, count how many internal readings pass per unit of physical time.</p>
+            <div class="math-line">Generator per clock reading = ΩĤ<sub>m,g</sub>/A<sub>τ</sub></div>
+            <div class="math-line">Readings per physical time = A<sub>τ</sub>/Ω</div>
+            <p>Multiply the two. The clock rate and the scale cancel, leaving the ordinary equation for the matter state ψ, with ℏ the reduced Planck constant and i the imaginary unit.</p>
+            <div class="math-line">iℏ ∂ψ/∂t<sub>g</sub> = Ĥ<sub>m,g</sub>ψ</div>
+            <h4>What could a laboratory measure?</h4>
+            <p>Prepare a superposition of two energy levels with a constant gap ΔE = h × (2 Hz), where h = 2πℏ. Their relative phase advances by ΔE/h = 2 cycles per physical second. After a quarter second the two components have shifted by half a cycle relative to one another. Recombining them can reveal that shift through interference.</p>
+            <p><a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=6">Follow the clock-rate cancellation in Unfreezing Time and Mass, Eqs. (3.6)–(3.8)</a>.</p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#seed-math">Next calculation · Preparing an aeon →</a></nav>
+          </div>
+        </details>
         <a href="what-cerm-builds-on.html#time">Compare approaches to the problem of time</a>
         <div class="also"><span>Follow a connection</span><div><a href="#qgup">Uncertainty (QGUP)</a><a href="#dirac">The electron wave</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -428,6 +719,7 @@
       <article id="seed" aria-labelledby="seed-title">
         <div class="label">Birth of an aeon <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="seed-title">How can a universe be strongly curved and still look smooth?</h2>
+        <a class="math-jump" href="#seed-math">Jump to the worked example ↓</a>
         <p>Release a cloud of tiny beads in free fall. At first they form a perfect sphere. Take a picture. A moment later take another. At first glance the pictures look identical. Then you notice the scale in the corner. The sphere in the second picture is twice as wide.</p>
         <p>How much has changed? Its width, height and depth have each doubled. The volume inside the sphere has grown eightfold. Yet if you had only the outline to go by, you could have missed the entire expansion.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="The inflationary starting conditions combine high Ricci curvature with very little tidal distortion."><g font-family="Arial, sans-serif" font-size="14"><text x="15" y="32" text-anchor="start" fill="#233f5b">Ricci curvature</text><path d="M148 27H337" fill="none" stroke="#9fbfbb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M148 27H315" fill="none" stroke="#14675b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><text x="148" y="47" text-anchor="middle" fill="#233f5b">Low</text><text x="337" y="47" text-anchor="middle" fill="#233f5b">High</text><text x="15" y="82" text-anchor="start" fill="#233f5b">Tidal distortion</text><path d="M148 77H337" fill="none" stroke="#9fbfbb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M148 77H160" fill="none" stroke="#ad6228" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><text x="148" y="97" text-anchor="middle" fill="#233f5b">Low</text><text x="337" y="97" text-anchor="middle" fill="#233f5b">High</text></g></svg></figure>
@@ -456,7 +748,31 @@
         <p>Pick any one of the possible starting curvatures. How quickly will it fall as the universe expands? The range from twelve to twenty tells us which readings can occur at the beginning. It says nothing about how fast a single reading changes afterward.</p>
         <p>CERM also passes on information about how the geometry responds to its accumulated history. In the family studied in the paper, that response lets curvature begin to fall extraordinarily slowly. The initial range can be wide even while each individual history changes very little.</p>
         <p>Return to the round cloud of beads. We now have a way to describe a beginning that treats every direction alike, a reason the initial curvature could be high, and a rule for how long it might stay high. The next experiment is to take pictures at equal intervals on a physical clock. For how long will each picture show a larger gain in size than the one before?</p>
-        <details><summary>Explore the mathematics</summary><p>In the uniform, isotropic example the Weyl tensor vanishes. The representative Ricci scalar R<sub>γ</sub> is positive and χ′ = q<sub>c</sub> R<sub>γ</sub>, where χ is Chronos, the prime measures change along the history and q<sub>c</sub> is a positive constant.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Sharpen the clock reading</span></span></summary>
+          <div id="seed-math" class="math-lesson">
+            <p>What does a sharply prepared geometric clock determine about the initial curvature, and what else must the model specify?</p>
+            <p class="foundation-link"><a href="math-waves-and-uncertainty.html#bound">How clock width constrains curvature width</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">Δ<i>T</i><sub>i</sub> Δ<i>R</i><sub>i</sub> ≥ <i>L</i><sub>P</sub>/(2<i>V</i><sub>γ,i</sub>)<br>α<i>R</i><sub>max</sub> ≤ <i>R</i> ≤ <i>R</i><sub>max</sub></div>
+            <dl class="term-meanings">
+              <div><dt>Δ<i>T</i><sub>i</sub></dt><dd>The standard deviation of the resolved geometric clock reading in the initial packet. Smaller means more precisely prepared.</dd></div>
+              <div><dt>Δ<i>R</i><sub>i</sub></dt><dd>The standard deviation of the paired Ricci curvature in that same packet. It measures the spread of possible initial readings.</dd></div>
+              <div><dt><i>L</i><sub>P</sub>, <i>V</i><sub>γ,i</sub></dt><dd>The Planck length and the initial cell’s representative volume. Their ratio fixes the uncertainty scale for a uniform cell.</dd></div>
+              <div><dt><i>R</i>, <i>R</i><sub>max</sub>, α</dt><dd>The transfer filter admits positive curvature values <i>R</i> up to an upper edge <i>R</i><sub>max</sub>. The fraction α sets the lower edge and lies between zero and one.</dd></div>
+            </dl>
+            <p>Heisenberg’s uncertainty relation links the spread of position to the spread of momentum. CERM proposes a corresponding relation for a geometric clock and curvature. The inequality limits the widths. The chosen filter and its packet shape supply the further information that lets us locate the band. This calculation uses a homogeneous seed with vanishing Weyl curvature, the smooth initial condition motivated by Penrose.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>The two bands in the table begin at 60% of their upper edge. Why would preparing a sharper clock reading move <em>both</em> ends of a band? Quantum uncertainty by itself connects two spreads. To predict the edges, the inflation paper also specifies how the possible curvatures are distributed.</p>
+            <h4>How wide is the first band?</h4>
+            <p>For the band from 6 to 10, the midpoint is 8 and the half-width <i>w</i> is (10 − 6)/2 = 2. Curvatures near the middle are more likely in this preparation. Its standard deviation Δ<i>R</i>, which weights values by their probability, is smaller than the half-width.</p>
+            <div class="math-line">Δ<i>R</i> = <i>w</i>/√11 ≈ 0.60</div>
+            <h4>Where does the sharper preparation land?</h4>
+            <p>For the paper’s packet, the clock spread obeys Δ<i>T</i> = √3&thinsp;η/<i>w</i>. Here η = L<sub>P</sub>/V, with L<sub>P</sub> the Planck length and V the initial representative volume sampled by the clock. Hold V fixed for this comparison. Halving Δ<i>T</i> therefore doubles <i>w</i> to 4. The full width is now 8. Since the lower edge is 60% of the upper one, the width is 40% of the upper edge.</p>
+            <div class="math-line">Upper edge = 8/0.4 = 20. Lower edge = 0.6 × 20 = 12.</div>
+            <p>The new midpoint is 16. It moved because the chosen preparation keeps the same proportions as it widens. How quickly curvature subsequently falls requires the seed’s history data. <a href="Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_1.pdf#page=5">See equation (2) and the packet in Figure 2.</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#expansion-math">Next calculation · The physical expansion rate →</a></nav>
+          </div>
+        </details>
         <a href="geometric-inflation.html">See how the initial geometry is prepared</a>
         <div class="also"><span>Follow a connection</span><div><a href="#qgup">Uncertainty (QGUP)</a><a href="#inflation">Geometric inflation</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -464,6 +780,7 @@
       <article id="inflation" aria-labelledby="inflation-title">
         <div class="label">Geometric inflation <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="inflation-title">What brings the first burst of expansion to an end?</h2>
+        <a class="math-jump" href="#inflation-math">Jump to the worked example ↓</a>
         <p>Imagine two markers carried apart by expanding space. At equal intervals on a clock, measure the extra distance between them. Suppose the first interval adds one unit, the next adds two, and the next adds four. Now suppose the following intervals add three units, then two.</p>
         <p>By the end, the markers are farther apart than at any earlier moment. Somewhere along the way, however, a change took place. You went from seeing a bigger gain with every tick to seeing a smaller one. If you had been waiting for the markers to turn around, you would have missed it.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="Size grows faster until the exit, then keeps growing at a slower and slower pace."><g font-family="Arial, sans-serif" font-size="14"><path d="M18 10V83H342" fill="none" stroke="#9fbfbb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M18 79C100 79 137 63 174 43C211 23 260 14 340 11" fill="none" stroke="#14675b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M174 21V83" fill="none" stroke="#ad6228" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/><circle cx="174" cy="43" r="4" fill="#ad6228"/><text x="27" y="19" text-anchor="start" fill="#233f5b">Size</text><text x="174" y="16" text-anchor="middle" fill="#ad6228">Exit</text><text x="340" y="101" text-anchor="end" fill="#233f5b">Time</text><text x="94" y="48" text-anchor="middle" fill="#14675b">Speeds up</text><text x="262" y="58" text-anchor="middle" fill="#14675b">Slows down</text></g></svg></figure>
@@ -494,7 +811,31 @@
         <h3>How much curvature is left?</h3>
         <p>If you guessed that the universe had used up almost all its original curvature by this point, the numerical result is striking. In this history roughly 95 percent of the starting curvature remains. What changed so dramatically was the rate at which curvature was falling.</p>
         <p>Chronos continues to accumulate. The markers continue to separate. The same equations that produced the accelerating phase have carried the universe into a decelerating one. To see precisely when that happened, we needed both the distances on the grid and the physical time between pictures. What would go wrong if we used the clock on the reference map instead?</p>
-        <details><summary>Explore the mathematics</summary><p>N = ln(a<sub>final</sub> / a<sub>initial</sub>) counts e-folds of growth in the physical scale factor a. Each e-fold multiplies distances by about 2.72. The family of seeds studied in the supplement gives at least 60.8 e-folds of accelerated expansion, with 63.88 in the worked example.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Find the end of acceleration</span></span></summary>
+          <div id="inflation-math" class="math-lesson">
+            <p>The distance between two markers is still growing. Which terms decide when their separation stops picking up speed?</p>
+            <p class="foundation-link"><a href="math-energy-and-expansion.html#efolds">How to count e-folds</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">(1/<i>a</i><sub>g</sub>) d²<i>a</i><sub>g</sub>/d<i>t</i><sub>g</sub>² = [<i>R</i><sub>γ</sub>/6 − <i>H</i><sub>γ</sub>² + d<i>v</i><sub>χ</sub>/d<i>t</i><sub>γ</sub> + <i>H</i><sub>γ</sub><i>v</i><sub>χ</sub>]/χ²<br><i>v</i><sub>χ</sub> = (1/χ) dχ/d<i>t</i><sub>γ</sub></div>
+            <dl class="term-meanings">
+              <div><dt><i>a</i><sub>g</sub>, <i>t</i><sub>g</sub></dt><dd>Physical scale factor and physical proper time. The second derivative measures the change in separation speed. Dividing by the scale factor makes the result independent of the distance chosen.</dd></div>
+              <div><dt><i>R</i><sub>γ</sub>/6 − <i>H</i><sub>γ</sub>²</dt><dd>Representative acceleration in the spatially flat, uniform background. <i>R</i><sub>γ</sub> measures spacetime Ricci curvature and <i>H</i><sub>γ</sub> is the representative fractional expansion rate.</dd></div>
+              <div><dt>χ, <i>v</i><sub>χ</sub>, <i>t</i><sub>γ</sub></dt><dd>Chronos, its fractional growth rate, and representative proper time. The factor 1/χ² appears when expressing acceleration using the physical clock.</dd></div>
+              <div><dt>d<i>v</i><sub>χ</sub>/d<i>t</i><sub>γ</sub> + <i>H</i><sub>γ</sub><i>v</i><sub>χ</sub></dt><dd>The change in Chronos’s fractional growth rate, plus the effect of that growth acting on a grid that is itself expanding. Together they give the Chronos contribution inside the brackets.</dd></div>
+            </dl>
+            <p>The usual cosmological test for inflation asks whether comoving markers accelerate apart on proper-time clocks. CERM applies that same test to its generated physical metric. In the worked history the Chronos contribution turns negative enough to cancel the positive representative acceleration while the Ricci curvature remains positive.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>During the worked example, two comoving markers keep moving apart even as inflation ends. Let <i>a</i><sub>g</sub> measure their separation in fixed units and let <i>H</i><sub>g</sub> be its fractional growth per unit of physical proper time <i>t</i><sub>g</sub>. Their separation speed is proportional to <i>a</i><sub>g</sub><i>H</i><sub>g</sub>. Inflation lasts while that product increases.</p>
+            <h4>Which change wins?</h4>
+            <p>One e-fold means the separation has grown by a factor of e ≈ 2.72. Write the count as <i>N</i><sub>g</sub> = ln(<i>a</i><sub>g</sub>/<i>a</i><sub>g,i</sub>), where i marks the start. The diagnostic ε<sub>g</sub> tells us how steeply the Hubble rate falls per e-fold. Taking the logarithm of the product turns its two factors into a sum.</p>
+            <div class="math-line">ε<sub>g</sub> = −d ln <i>H</i><sub>g</sub>/d<i>N</i><sub>g</sub></div>
+            <div class="math-line">d ln(<i>a</i><sub>g</sub><i>H</i><sub>g</sub>)/d<i>N</i><sub>g</sub> = 1 − ε<sub>g</sub></div>
+            <p>At ε<sub>g</sub> = 1, the local gain from growing separation exactly offsets the falling fractional rate. The supplement proves at least 60.8 e-folds of acceleration across its specified family of starting conditions. The first upward crossing happens at 63.88 e-folds in the worked seed, while its Ricci curvature is still about 94.6% of its initial value.</p>
+            <h4>How much did the comoving Hubble radius shrink?</h4>
+            <p>That radius is proportional to 1/(<i>a</i><sub>g</sub><i>H</i><sub>g</sub>). In this example its logarithmic shrinkage is 12.77. The difference, 12.77 − 63.88 = −51.11, gives the change in ln <i>H</i><sub>g</sub>. The Hubble rate thus fell to about e<sup>−51.11</sup> ≈ 6.4 × 10<sup>−23</sup> of its starting value during the acceleration. <a href="Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_1.pdf#page=10">Follow the crossing in Figure 3 and the radius calculation on the following page.</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#entropy-math">Next calculation · Records and entropy →</a></nav>
+          </div>
+        </details>
         <a href="geometric-inflation.html#results">Follow the calculation from seed to exit</a>
         <div class="also"><span>Follow a connection</span><div><a href="#seed">Birth of an aeon</a><a href="#expansion">Cosmic expansion</a><a href="#aeons">The next aeon</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -502,6 +843,7 @@
       <article id="expansion" aria-labelledby="expansion-title">
         <div class="label">Cosmic expansion <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="expansion-title">Which clock measures how fast the universe grows?</h2>
+        <a class="math-jump" href="#expansion-math">Jump to the worked example ↓</a>
         <p>Pick the two dots on the smaller grid. Find them again on the larger one. Each dot still sits at the same intersection, yet the distance between them has nearly doubled.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="As the grid expands, two points fixed to the same grid lines move farther apart."><g font-family="Arial, sans-serif" font-size="14"><path d="M67 27v32M67 27h32" fill="none" stroke="#9fbfbb" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M83 27v32M67 43h32" fill="none" stroke="#9fbfbb" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M99 27v32M67 59h32" fill="none" stroke="#9fbfbb" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M67 43H99" fill="none" stroke="#14675b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="67" cy="43" r="4.2" fill="#ad6228"/><circle cx="99" cy="43" r="4.2" fill="#ad6228"/><text x="83" y="97" text-anchor="middle" fill="#233f5b">Earlier</text><path d="M241 13v60M241 13h60" fill="none" stroke="#9fbfbb" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M271 13v60M241 43h60" fill="none" stroke="#9fbfbb" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M301 13v60M241 73h60" fill="none" stroke="#9fbfbb" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M241 43H301" fill="none" stroke="#14675b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="241" cy="43" r="4.2" fill="#ad6228"/><circle cx="301" cy="43" r="4.2" fill="#ad6228"/><text x="271" y="97" text-anchor="middle" fill="#233f5b">Later</text><path d="M152 43h50m-6 -5l6 5 -6 5" fill="none" stroke="#233f5b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></svg></figure>
         <p>Now imagine finding these pictures in a drawer. You have a record of how much the distance grew. Did the change take a million years or a billion? To calculate a rate, you need the time between pictures. And if the universe itself supplies the clocks, you need to know how those clocks worked throughout the interval.</p>
@@ -532,7 +874,30 @@
         <p>During the journey, expansion stretches the light wave and lowers its frequency. If the arriving frequency is lower than the laboratory standard, astronomers call the shift a <strong>redshift</strong>. CERM asks us to follow the standard as carefully as we followed the clock in the photographs.</p>
         <p>Let the galaxy and our laboratory both travel with the expansion. In one case studied in CERM, doubling Chronos halves the frequency of the chosen atomic transition. Imagine the reference grid growing by a factor of three while Chronos doubles. The physical distance grows sixfold. Light emitted at the beginning arrives at one sixth of its original frequency. The laboratory standard today has itself fallen to half the original frequency. The observer comparing the two finds a factor of three.</p>
         <p>The sixfold change describes the physical spacing of the dots. The threefold ratio describes the comparison made at the telescope. To predict what an observer reports, CERM has to explain both the geometry the light crossed and the matter used to read its frequency.</p>
-        <details><summary>Explore the mathematics</summary><p>In this uniform setting, a<sub>g</sub> = χa<sub>γ</sub> and dt<sub>g</sub> = χdt<sub>γ</sub>. The physical expansion rate is H<sub>g</sub> = (H<sub>γ</sub> + χ̇/χ)/χ. Here χ is Chronos, H<sub>γ</sub> is the reference expansion rate and the dot denotes a derivative with respect to reference time.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Calculate the rate between photographs</span></span></summary>
+          <div id="expansion-math" class="math-lesson">
+            <p>Two marks move apart as the reference grid expands and Chronos grows. Which clock measures how quickly that happens?</p>
+            <p class="foundation-link"><a href="math-rates-and-accumulation.html#clocks">How to convert a derivative between clocks</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line"><i>a</i><sub>g</sub> = χ<i>a</i><sub>γ</sub>, &nbsp; d<i>t</i><sub>g</sub> = χ d<i>t</i><sub>γ</sub><br><i>H</i><sub>g</sub> = (<i>H</i><sub>γ</sub> + χ̇/χ)/χ</div>
+            <dl class="term-meanings">
+              <div><dt><i>a</i><sub>γ</sub>, <i>a</i><sub>g</sub></dt><dd>Representative and physical scale factors. Each describes how the distance between fixed grid addresses changes in its own geometry.</dd></div>
+              <div><dt>χ</dt><dd>Accumulated curvature history, called Chronos. In the homogeneous, isotropic background, the local Weyl factor is one and Chronos supplies the full scale conversion.</dd></div>
+              <div><dt>d<i>t</i><sub>γ</sub>, d<i>t</i><sub>g</sub></dt><dd>Short intervals on the representative and physical clocks along the same comoving path. The final division by χ converts a rate to physical time.</dd></div>
+              <div><dt><i>H</i><sub>γ</sub>, χ̇/χ, <i>H</i><sub>g</sub></dt><dd>The first two terms measure fractional growth of the reference spacing and of Chronos, both per representative time. The last symbol is the physical fractional growth per physical time. The dot means d/d<i>t</i><sub>γ</sub>.</dd></div>
+            </dl>
+            <p>Friedmann–Lemaître cosmology measures expansion as the fractional change of a scale factor per unit of proper time. Here the physical scale factor has two factors, and the physical time interval changes with Chronos. Accounting for both is what gives the rate measured along the markers’ paths.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Use the middle photograph, where one reference separation is 12 length units and Chronos is χ = 1.5. Suppose both quantities vary linearly between the three photographs. What instantaneous rate do we get at the middle picture using proper time along a dot’s path? To predict the cycle count on a particular atomic clock we would also need its transition frequency.</p>
+            <h4>Account for both changes in length</h4>
+            <p>Per reference time unit, the spacing increases by 2 and Chronos increases by 0.5. Their <em>fractional</em> rates are 2/12 = 1/6 and 0.5/1.5 = 1/3. In the uniform universe, physical spacing is the product <i>a</i><sub>g</sub> = χ<i>a</i><sub>γ</sub>. For a product, the instantaneous fractional rates add. Together they give 1/2 per reference time unit.</p>
+            <h4>Convert the time used for that rate</h4>
+            <p>At the middle picture each short reference interval corresponds to a physical interval 1.5 times as long. Dividing by χ converts the sum to the rate per unit of physical proper time. A dot over χ means differentiation with respect to reference proper time.</p>
+            <div class="math-line"><i>H</i><sub>g</sub> = (<i>H</i><sub>γ</sub> + χ̇/χ)/χ = (1/6 + 1/3)/1.5 = 1/3</div>
+            <p>The physical separation here is 1.5 × 12 = 18. Its instantaneous speed is therefore 18 × 1/3 = 6 length units per physical time unit. That fits between the two measured average speeds, 6.4 before the picture and about 5.7 afterward. <a href="Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_1.pdf#page=4">Compare the two clocks and rates in Table 1.</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#inflation-math">Next calculation · The end of geometric inflation →</a></nav>
+          </div>
+        </details>
         <a href="model-basics.html#shared-balance">See how the Friedmann constraint ties expansion to energy</a>
         <div class="also"><span>Follow a connection</span><div><a href="#chronos">Chronos</a><a href="#exchange">Energy exchange</a><a href="#entropy">Records and entropy</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -540,6 +905,7 @@
       <article id="entropy" aria-labelledby="entropy-title">
         <div class="label">Records and entropy <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="entropy-title">Could a smaller universe hold every record of a larger one?</h2>
+        <a class="math-jump" href="#entropy-math">Jump to the worked example ↓</a>
         <p>An archive has four spaces and holds three records. A new wing brings its capacity to ten. Could we move everything back into the old room? Certainly. The archivist still has just three records.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="Nine distinct records fit into the later ten spaces but cannot all fit into the earlier four."><g font-family="Arial, sans-serif" font-size="14"><rect x="59" y="18" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="69" cy="28" r="3.4" fill="#14675b"/><rect x="83" y="18" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="93" cy="28" r="3.4" fill="#14675b"/><rect x="59" y="42" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="69" cy="52" r="3.4" fill="#14675b"/><rect x="83" y="42" width="20" height="20" rx="3" fill="#edf5f3" stroke="#9fbfbb" stroke-width="1.3"/><text x="81" y="91" text-anchor="middle" fill="#233f5b">4 spaces, 3 records</text><rect x="206" y="18" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="216" cy="28" r="3.4" fill="#14675b"/><rect x="230" y="18" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="240" cy="28" r="3.4" fill="#14675b"/><rect x="254" y="18" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="264" cy="28" r="3.4" fill="#14675b"/><rect x="278" y="18" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="288" cy="28" r="3.4" fill="#14675b"/><rect x="302" y="18" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="312" cy="28" r="3.4" fill="#14675b"/><rect x="206" y="42" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="216" cy="52" r="3.4" fill="#14675b"/><rect x="230" y="42" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="240" cy="52" r="3.4" fill="#14675b"/><rect x="254" y="42" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="264" cy="52" r="3.4" fill="#14675b"/><rect x="278" y="42" width="20" height="20" rx="3" fill="#b1ddd2" stroke="#14675b" stroke-width="1.3"/><circle cx="288" cy="52" r="3.4" fill="#14675b"/><rect x="302" y="42" width="20" height="20" rx="3" fill="#edf5f3" stroke="#9fbfbb" stroke-width="1.3"/><text x="264" y="91" text-anchor="middle" fill="#233f5b">10 spaces, 9 records</text><path d="M143 40h38m-6 -5l6 5 -6 5" fill="none" stroke="#233f5b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></svg></figure>
         <p>Now six more arrive. There are nine distinct records, each requiring a space of its own. Even the cleverest rearrangement leaves five without a place. When did the return become impossible? The day the fifth record arrived. Until then, the new wing was a convenience. From that day on, keeping the whole collection depended on it.</p>
@@ -562,7 +928,30 @@
         <p>Run a film of the particle chamber backward. The droplets disappear, the track shortens and the particle retreats toward its source. We can reverse the order of the pictures because the film already holds all of them. Now include the film, the camera and every trace of the experiment in the universe we want to return to its earlier condition.</p>
         <p>CERM proposes that as physical space grows, interactions can establish more distinctions than the earlier geometry could ever have held. Once that happens, a return to the earlier capacity has a price. Some distinctions must be erased or passed to a store outside the region we are reversing. If the region is the entire physical universe, where could that store be?</p>
         <p>That is how the model connects expansion with a direction of time. A clock can label the pictures in either order. The physical evidence that those moments occurred needs somewhere to survive.</p>
-        <details><summary>Explore the mathematics</summary><p>If D<sub>rec</sub> &gt; D<sub>old</sub>, the number of distinguishable later records exceeds the earlier capacity. No one-to-one encoding can preserve them all in that earlier space. This count is distinct from the model’s measure of geometric entropy.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Count the records an earlier geometry can hold</span></span></summary>
+          <div id="entropy-math" class="math-lesson">
+            <p>How does a change in physical scale alter the weight that one small region contributes to geometric entropy?</p>
+            <p class="foundation-link"><a href="math-notation.html#counting">How to count distinguishable records</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line"><i>S</i><sub>geom</sub>/<i>k</i><sub>B</sub> = ∫<sub>D</sub> ζ ln(ζ) dμ<sub>γ</sub><br>ζ = Ω³ (ρ/ρ<sub>0</sub>), &nbsp; dμ<sub>γ</sub> = d<i>V</i><sub>γ</sub>/<i>L</i><sub>P</sub>³</div>
+            <dl class="term-meanings">
+              <div><dt><i>S</i><sub>geom</sub>, <i>k</i><sub>B</sub></dt><dd>CERM’s geometric entropy and Boltzmann’s constant. Dividing by the constant expresses entropy as a dimensionless quantity.</dd></div>
+              <div><dt>∫<sub>D</sub>, dμ<sub>γ</sub></dt><dd>Add the contributions over a region D of a spatial slice. Its small representative volume d<i>V</i><sub>γ</sub> is measured in cubes of side <i>L</i><sub>P</sub>, the Planck length.</dd></div>
+              <div><dt>Ω³, ρ/ρ<sub>0</sub></dt><dd>The cube of the conformal factor converts representative volume to physical volume. The positive density weight ρ is measured relative to a density scale ρ<sub>0</sub> with the same units.</dd></div>
+              <div><dt>ζ ln(ζ)</dt><dd>Multiply the combined dimensionless weight ζ by its natural logarithm. This is the contribution per unit of representative volume in Planck units.</dd></div>
+            </dl>
+            <p>Boltzmann’s entropy relates a logarithm to a count of microscopic alternatives. CERM defines a geometric entropy by weighting physical volume. Counting distinguishable records is a further step. Once the occupied record space has more dimensions than the earlier geometry can carry, a faithful return to that earlier space becomes impossible.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Take a uniform region with representative volume equal to one Planck volume, so its measure in the integral is one. Give it Ω = 1 and density weight ρ/ρ<sub>0</sub> = 2. Then ζ = 2 and this region contributes 2 ln 2 ≈ 1.39 to S<sub>geom</sub>/k<sub>B</sub>. Double Ω while keeping the representative region and density weight fixed. The volume factor grows by 2³ = 8, giving ζ = 16 and a contribution of 16 ln 16 ≈ 44.36. The increase comes from both the larger weight and its logarithm. These are values of the geometric functional. To count recoverable records we need a separate argument.</p>
+            <p>Suppose the old chamber can preserve two independent yes-or-no readings at the chosen resolution. It can distinguish four complete records. Call that capacity <i>D</i><sub>old</sub>. Now give the chamber enough physical space for three such readings. Its eight possible records are the eight ways those three answers can come out.</p>
+            <div class="math-line"><i>D</i><sub>old</sub> = 2² = 4. Expanded capacity = 2³ = 8.</div>
+            <h4>When does a faithful return become impossible?</h4>
+            <p>Count how many different histories the later records must still distinguish, <i>D</i><sub>rec</sub>. If only three alternatives have to survive, the four old states can encode them. If five have to survive, assigning four of them different old states exhausts the choices. The fifth must share a state, and that pair can no longer be told apart. In quantum terms, five mutually orthogonal record states require an output space of dimension at least five.</p>
+            <h4>How does geometry enter the count?</h4>
+            <p>With a fixed size for each recording cell, a larger physical volume can accommodate more cells. Whether any of that capacity is used depends on which records have actually formed. That is why the count of occupied alternatives enters the argument for irreversibility. <a href="Unfreezing_Time__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_1___final.pdf#page=234">Read the finite-capacity argument around equation (A.20).</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#aeons-math">Next calculation · Transfer between aeons →</a></nav>
+          </div>
+        </details>
         <a href="unfreezing-time.html">Explore the arrow of time in Unfreezing Time</a>
         <div class="also"><span>Follow a connection</span><div><a href="#chronos">Chronos</a><a href="#aeons">The next aeon</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -570,6 +959,7 @@
       <article id="aeons" aria-labelledby="aeons-title">
         <div class="label">The next aeon <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="aeons-title">What could survive the last clock?</h2>
+        <a class="math-jump" href="#aeons-math">Jump to the worked example ↓</a>
         <p>Imagine that the scale bar on an old map has faded away. You can still trace three roads around a triangular field. Enlarge the map and the roads still meet at the same angles. How many miles would it take to walk the perimeter?</p>
         <p>Now imagine that every surviving ruler has faded with the scale bar. The surveyor’s notebook is gone, along with the town whose distance from the field you once knew. What could you tell someone drawing a new map?</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="CERM proposes that selected geometric relationships from an old aeon help shape the next seed."><g font-family="Arial, sans-serif" font-size="14"><path d="M13 52L42 18L74 27L120 10L139 48L103 69L60 60L13 52M42 18L60 60L74 27L103 69L120 10M74 27L139 48" fill="none" stroke="#9fbfbb" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><circle cx="13" cy="52" r="3" fill="#9fbfbb"/><circle cx="42" cy="18" r="3" fill="#9fbfbb"/><circle cx="120" cy="10" r="3" fill="#9fbfbb"/><circle cx="139" cy="48" r="3" fill="#9fbfbb"/><path d="M74 27L103 69L60 60Z" fill="#b1ddd2" stroke="#14675b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M262 33L282 62L252 56Z" fill="#b1ddd2" stroke="#14675b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="74" cy="27" r="3.7" fill="#14675b"/><circle cx="103" cy="69" r="3.7" fill="#14675b"/><circle cx="60" cy="60" r="3.7" fill="#14675b"/><circle cx="262" cy="33" r="3.7" fill="#14675b"/><circle cx="282" cy="62" r="3.7" fill="#14675b"/><circle cx="252" cy="56" r="3.7" fill="#14675b"/><circle cx="74" cy="27" r="4" fill="#ad6228"/><circle cx="262" cy="33" r="4" fill="#ad6228"/><path d="M152 45h63m-6 -5l6 5 -6 5" fill="none" stroke="#233f5b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><text x="77" y="94" text-anchor="middle" fill="#233f5b">An old aeon</text><text x="267" y="94" text-anchor="middle" fill="#233f5b">A new seed</text><text x="183" y="32" text-anchor="middle" fill="#14675b">Selection</text></g></svg></figure>
@@ -593,7 +983,29 @@
         <p>Suppose the surviving information allows eight distinct possibilities. A new system with only four distinguishable states would have to give at least two of those possibilities the same place. A system of three independent switches, each with two positions, has eight combinations. It could keep all eight distinct.</p>
         <p>CERM applies that counting idea to geometry. If a small region can carry only a finite amount of information, the new physical universe must start with enough room for the distinctions it inherits. The counting gives a minimum capacity. The new geometry must also satisfy the gravitational equations and supply a starting value for Chronos.</p>
         <p>The old map leaves us with a question about the new one. Could the inherited relationships help prepare a universe with very high curvature and almost no distortion in any preferred direction? That is the starting point of CERM’s account of geometric inflation.</p>
-        <details><summary>Explore the mathematics</summary><p>The model’s boundary rule allows local transfer at R<sub>γ</sub> = R<sub>threshold</sub> &gt; 0. R<sub>γ</sub> is the representative Ricci curvature. The threshold depends on the quantum state and the resolution used to measure curvature.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Size a seed for inherited records</span></span></summary>
+          <div id="aeons-math" class="math-lesson">
+            <p>Which curvature does a region have to reach before the model applies its boundary rule?</p>
+            <p class="foundation-link"><a href="math-notation.html#counting">How alternatives become a number of bits</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line"><i>R</i><sub>γ,loc</sub> = <i>R</i><sub>QGUP</sub>[<i>f</i>, ϱ] &gt; 0</div>
+            <dl class="term-meanings">
+              <div><dt><i>R</i><sub>γ,loc</sub></dt><dd>The local representative Ricci curvature, averaged at the chosen resolution in the incoming region.</dd></div>
+              <div><dt><i>f</i>, ϱ</dt><dd>The sampling profile <i>f</i> specifies which nearby points contribute to the average. The symbol ϱ denotes the incoming quantum state.</dd></div>
+              <div><dt><i>R</i><sub>QGUP</sub>[<i>f</i>, ϱ]</dt><dd>CERM’s proposed positive threshold for that profile and state. The region stays physically active while its curvature exceeds the threshold. Equality on the descent marks local transfer.</dd></div>
+            </dl>
+            <p>Penrose’s <a href="what-cerm-builds-on.html#penrose">conformal cyclic cosmology</a> asks what conformal information can connect successive aeons. CERM adds this local boundary prescription. Its clock–curvature uncertainty relation constrains admissible incoming states. The prescription supplies the threshold itself, and a separate transfer rule determines which distinctions reach the successor.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>At the old boundary, CERM compares a region’s resolved Ricci curvature with a positive threshold set for its incoming state and sampling scale. Reaching that threshold ends the region’s physical evolution under the model’s transfer rule. For example, suppose one incoming state and sampling profile set a threshold of 2 in chosen curvature units. At 3 the region is still in its active phase. At 2 on the way down the prescription calls for local transfer. Another region with a threshold of 1 would still be active at the same curvature of 2. Now ask how much space the successor needs for the distinctions that pass through.</p>
+            <h4>Count the distinguishable possibilities</h4>
+            <p>Suppose the selected channel transmits eight reliably distinguishable alternatives. To label them, three independent yes-or-no answers suffice, because 2³ = 8. That makes the information requirement <i>I</i><sub>trans</sub> = log<sub>2</sub> 8 = 3 bits. This counts alternatives that the new seed must keep distinct, including any distinctions carried by correlations.</p>
+            <h4>Turn that count into a volume</h4>
+            <p>Under the companion paper’s finite-capacity postulate, divide the transmitted information by the maximum information per cell, <i>i</i><sub>max</sub>. Multiplying by the model’s reference cell volume <i>L</i><sub>P</sub>³ gives a lower bound on the seed volume <i>V</i><sub>∗</sub>. Here <i>L</i><sub>P</sub> is the Planck length.</p>
+            <div class="math-line"><i>V</i><sub>∗</sub> ≥ (<i>I</i><sub>trans</sub>/<i>i</i><sub>max</sub>) <i>L</i><sub>P</sub>³</div>
+            <p>With an illustrative capacity of one bit per cell, the eight alternatives require at least three cell volumes. A larger seed could carry the same information. Its curvature and initial Chronos must also satisfy the new aeon’s gravitational conditions. <a href="Unfreezing_Time_and_Mass__Conformal_Unification_of_General_Relativity__Quantum_Mechanics__and_the_Standard_Model__v1_2.pdf#page=22">Read the transfer rule and the volume bound in equations (7.3)–(7.4).</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#mass-math">Next calculation · Fading mass →</a></nav>
+          </div>
+        </details>
         <a href="what-cerm-builds-on.html#penrose">Compare Penrose’s aeons with CERM’s proposal</a>
         <div class="also"><span>Follow a connection</span><div><a href="#conformal">Conformal geometry</a><a href="#seed">Birth of an aeon</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -601,6 +1013,7 @@
       <article id="mass" aria-labelledby="mass-title">
         <div class="label">Fading mass <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="mass-title">If both sides of a balance grow lighter, what would you see?</h2>
+        <a class="math-jump" href="#mass-math">Jump to the worked example ↓</a>
         <p>Place a large weight on one side of a balance. On the other, add identical small weights until the beam sits level. It takes five. Leave the room and imagine that, while you are away, everything in the laboratory loses half its mass.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="One large weight balances five small ones, and the beam stays level after every mass is halved."><g font-family="Arial, sans-serif" font-size="14"><g transform="translate(82,0)"><path d="M-14 76L0 51L14 76Z" fill="#b1ddd2" stroke="#233f5b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M-67 51H67" fill="none" stroke="#233f5b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="51" r="4.3" fill="#233f5b"/><circle cx="0" cy="51" r="2" fill="#edf5f3"/><rect x="-56.65" y="17.70" width="31.30" height="31.30" rx="1.5" fill="#b1ddd2" stroke="#14675b" stroke-width="1.4"/><rect x="18.30" y="35.00" width="14.00" height="14.00" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><rect x="34.00" y="35.00" width="14.00" height="14.00" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><rect x="49.70" y="35.00" width="14.00" height="14.00" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><rect x="26.15" y="19.30" width="14.00" height="14.00" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><rect x="41.85" y="19.30" width="14.00" height="14.00" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><text x="0" y="98" text-anchor="middle" fill="#233f5b">Before</text></g><g transform="translate(278,0)"><path d="M-14 76L0 51L14 76Z" fill="#b1ddd2" stroke="#233f5b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M-67 51H67" fill="none" stroke="#233f5b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="51" r="4.3" fill="#233f5b"/><circle cx="0" cy="51" r="2" fill="#edf5f3"/><rect x="-52.07" y="26.86" width="22.14" height="22.14" rx="1.5" fill="#b1ddd2" stroke="#14675b" stroke-width="1.4"/><rect x="24.45" y="39.10" width="9.90" height="9.90" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><rect x="36.05" y="39.10" width="9.90" height="9.90" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><rect x="47.65" y="39.10" width="9.90" height="9.90" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><rect x="30.25" y="27.50" width="9.90" height="9.90" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><rect x="41.85" y="27.50" width="9.90" height="9.90" rx="1.5" fill="#f7d8bb" stroke="#ad6228" stroke-width="1.4"/><text x="0" y="98" text-anchor="middle" fill="#233f5b">Every mass halved</text></g><path d="M165 45H195M189 40L195 45L189 50" fill="none" stroke="#233f5b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></svg></figure>
         <p>When you return, the beam is still level. Take the weights off, switch the pans and repeat the experiment. You still need five small weights. A standard weight from the drawer offers little help. Whatever happened to the weights on the pans also happened inside the drawer.</p>
@@ -622,7 +1035,30 @@
         <p>Consider a simple hydrogen atom. Its size and the frequencies of light it absorbs depend on the masses of its constituents. In the paper’s simplest example, doubling Chronos doubles the characteristic atomic length and halves a characteristic transition frequency, measured against the original references.</p>
         <p>A ruler built from such atoms and a clock tuned to such a transition would change along with the sample. This is why a prediction about fading mass must include an account of the experiment that would reveal it.</p>
         <p>Return to the balance and imagine a small change in the story. What if one side followed the moving Higgs value more strongly than the other? The beam could tip. In CERM, a comparison between neutrinos and electrons offers just such a possibility when the Higgs field strays from its moving target.</p>
-        <details><summary>Explore the mathematics</summary><p>For two masses following the same rule, m<sub>A</sub> = M<sub>A</sub>/χ and m<sub>B</sub> = M<sub>B</sub>/χ. The constants M<sub>A</sub> and M<sub>B</sub> set their reference scales. The ratio m<sub>A</sub>/m<sub>B</sub> = M<sub>A</sub>/M<sub>B</sub> is independent of Chronos χ.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Compare a mass and its measuring standard</span></span></summary>
+          <div id="mass-math" class="math-lesson">
+            <p>What happens to the electron’s mass if the Higgs field tracks a moving target?</p>
+            <p class="foundation-link"><a href="math-ratios-and-measurements.html#fractional-change">How to compare an inverse change</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">m<sub>e</sub> = y<sub>e</sub> r / √2<br>r<sub>target</sub>(χ) = v<sub>★</sub> χ<sub>★</sub> / χ</div>
+            <dl class="term-meanings">
+              <div><dt>m<sub>e</sub></dt><dd>Physical electron mass. The first equation tells us how much mass a given Higgs amplitude gives the electron.</dd></div>
+              <div><dt>y<sub>e</sub></dt><dd>Electron Yukawa coupling, the dimensionless strength with which the electron couples to the Higgs field. It is held fixed here.</dd></div>
+              <div><dt>r, r<sub>target</sub></dt><dd>The actual Higgs amplitude and the amplitude favored by its potential. Their equality is called exact tracking. The √2 reflects the conventional normalization of the Higgs amplitude.</dd></div>
+              <div><dt>χ, χ<sub>★</sub>, v<sub>★</sub></dt><dd>χ is Chronos. The star marks a chosen calibration, where the preferred Higgs amplitude is v★ and Chronos is χ★.</dd></div>
+            </dl>
+            <p>The first equation is the Standard Model’s Higgs mechanism for the electron. CERM gives the preferred amplitude in that equation a dependence on accumulated curvature. When χ doubles and the field tracks its target, the electron mass halves. Extending this result to a proton requires the paper’s additional matching postulate, which makes the strong-interaction scale and the associated binding energies vary in the same proportion.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>If Chronos grows by 25%, how much mass does an electron lose? Call the initial value χ₁ and the later value χ₂. When the Higgs field tracks its moving minimum, the electron mass varies inversely with Chronos. Compare the electron with a proton following the common mass law in this example.</p>
+            <div class="math-line">m₂ / m₁ = χ₁ / χ₂ = 1 / 1.25 = 0.80</div>
+            <p>The mass falls by 20%. The subscripts 1 and 2 compare the <em>same</em> particle species at two epochs using a fixed reference unit. A laboratory comparing <em>two</em> species at the later epoch performs a different division. Both masses now contain the 0.80 factor.</p>
+            <div class="math-line">m<sub>p,2</sub> / m<sub>e,2</sub> = (0.80 m<sub>p,1</sub>) / (0.80 m<sub>e,1</sub>) = m<sub>p,1</sub> / m<sub>e,1</sub></div>
+            <h4>Could a hydrogen atom supply a ruler?</h4>
+            <p>For hydrogen with fixed electromagnetic coupling, its characteristic radius scales inversely with the reduced mass of the electron and proton. When both masses fall to 0.80 of their starting values, their reduced mass does too. The radius grows by 1 / 0.80 = 1.25. A ruler made of 100 such spacings would grow by the same factor. The atom would still cover one hundredth of that ruler. This is why the model specifies what the measuring standard is made of.</p>
+            <p><a href="Fading_Mass__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_0__Final_.pdf#page=13">Fading Mass, §4.4 and the atomic example (PDF, p. 13)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#dirac-math">Next calculation · The electron wave →</a></nav>
+          </div>
+        </details>
         <a href="fading-mass.html">Read how the Higgs and proton scales are linked</a>
         <div class="also"><span>Follow a connection</span><div><a href="#chronos">Chronos</a><a href="#neutrinos">Neutrino oscillations</a><a href="#omegon">Omegon dark matter</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -630,6 +1066,7 @@
       <article id="dirac" aria-labelledby="dirac-title">
         <div class="label">The electron wave <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="dirac-title">How can an electron’s mass change while its wave obeys a familiar law?</h2>
+        <a class="math-jump" href="#dirac-math">Jump to the worked example ↓</a>
         <p>Look at the two waves below. One rise and fall, all the way back to the starting point, makes a full cycle. The first wave squeezes four cycles into a short interval. Each cycle in the second takes longer, yet the wave also finishes four. The slower rhythm and the longer interval compensate exactly.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="The slower wave has a longer interval to travel, so both waves complete four cycles."><g font-family="Arial, sans-serif" font-size="14"><text x="78" y="20" text-anchor="middle" fill="#233f5b">Shorter interval</text><path d="M20 50H136M20 29V71M136 29V71" fill="none" stroke="#9fbfbb" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 50c4.93 -22.67 9.57 -22.67 14.50 0c4.93 22.67 9.57 22.67 14.50 0c4.93 -22.67 9.57 -22.67 14.50 0c4.93 22.67 9.57 22.67 14.50 0c4.93 -22.67 9.57 -22.67 14.50 0c4.93 22.67 9.57 22.67 14.50 0c4.93 -22.67 9.57 -22.67 14.50 0c4.93 22.67 9.57 22.67 14.50 0" fill="none" stroke="#14675b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><text x="258" y="20" text-anchor="middle" fill="#233f5b">Longer interval</text><path d="M176 50H340M176 29V71M340 29V71" fill="none" stroke="#9fbfbb" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" /><path d="M176 50c6.97 -22.67 13.53 -22.67 20.50 0c6.97 22.67 13.53 22.67 20.50 0c6.97 -22.67 13.53 -22.67 20.50 0c6.97 22.67 13.53 22.67 20.50 0c6.97 -22.67 13.53 -22.67 20.50 0c6.97 22.67 13.53 22.67 20.50 0c6.97 -22.67 13.53 -22.67 20.50 0c6.97 22.67 13.53 22.67 20.50 0" fill="none" stroke="#ad6228" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><text x="180" y="97" text-anchor="middle" fill="#233f5b">Four cycles in each interval</text></g></svg></figure>
         <p>Cover the right side of the drawing and look only at the spacing between neighboring crests. You would predict fewer cycles for the slower wave if both were given the same amount of time. Uncover the drawing. The second wave has been given more time. To predict the count, we had to ask how fast the wave cycles and how long it has to do so.</p>
@@ -652,7 +1089,30 @@
         <h3>Would the two descriptions predict the same screen?</h3>
         <p>Imagine dividing the screen into tiny detector areas. Changing the scale used to describe the experiment changes both the numerical density of the wave and the size assigned to each region. The Dirac calculation accounts for both changes. It preserves the total probability for a single electron when the entire state is included.</p>
         <p>The same experiment can therefore be described with either geometry. To predict where its bands fall, we still need the paths, the local geometry and any fields acting on the electron. What the calculation explains is why a shared, evolving Chronos can disappear from the reference mass term even while it helps set the duration of the journey.</p>
-        <details><summary>Explore the mathematics</summary><p>For physical mass m<sub>g</sub> = m₀/χ and scale Ω = φχ, the reference mass term becomes Ωm<sub>g</sub> = φm₀. Here m₀ is fixed, φ is the local geometric response and χ is Chronos.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Follow the mass through the electron wave equation</span></span></summary>
+          <div id="dirac-math" class="math-lesson">
+            <p>Follow the mass term of an electron as its equation is expressed in the reference geometry. Which factor survives?</p>
+            <p class="foundation-link"><a href="math-waves-and-uncertainty.html#operators">How an operator acts on a wave</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">(i Γ<sup>μ</sup><sub>γ</sub> D<sup>(γ)</sup><sub>μ</sub> − φm₀) ψ<sub>γ</sub> = 0<br>Ωm<sub>g</sub> = (φχ)(m₀ / χ) = φm₀</div>
+            <dl class="term-meanings">
+              <div><dt>ψ<sub>γ</sub></dt><dd>The electron spinor in the reference geometry γ. Its components describe the quantum amplitudes needed to represent a relativistic electron with spin.</dd></div>
+              <div><dt>i, Γ<sup>μ</sup><sub>γ</sub></dt><dd>i is the imaginary unit. The Γ matrices tell the wave how its components respond to change in each spacetime direction. The repeated index μ sums over time and three spatial directions.</dd></div>
+              <div><dt>D<sup>(γ)</sup><sub>μ</sub></dt><dd>The covariant derivative compares nearby spinors using the reference geometry’s spin connection. For a charged electron it also includes the electromagnetic connection when an electromagnetic field is present.</dd></div>
+              <div><dt>Ω, φ, χ</dt><dd>The positive scale Ω combines the local curvature response φ and accumulated history χ.</dd></div>
+              <div><dt>m<sub>g</sub>, m₀</dt><dd>The physical mass on the exact tracking branch is m₀ / χ, with m₀ fixed. Units set the reduced Planck constant ℏ and the speed of light c to one.</dd></div>
+            </dl>
+            <p>Dirac’s equation relates how an electron wave varies to its mass. Its curved-spacetime form also tracks how local directions change along the path. CERM rewrites that equation on a smooth conformally related reference geometry. The kinetic operator and the rescaling of the spinor together leave Ω times the physical mass in the reference equation. Where φ = 1 on the tracking branch, that coefficient becomes the constant m₀.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Start with one short stretch of an electron’s path. Its rest energy is m<sub>g</sub>c². Multiply by the physical duration dt<sub>g</sub> and divide by Planck’s constant h to get the number of rest-phase cycles. On the tracking branch, m<sub>g</sub> = m₀ / χ, where m₀ is fixed. The same path has dt<sub>g</sub> = φχ dt<sub>γ</sub>, with φ the local geometric response and dt<sub>γ</sub> the reference duration.</p>
+            <div class="math-line">dN = (m₀c² / (hχ)) × φχ dt<sub>γ</sub> = (φm₀c² / h) dt<sub>γ</sub></div>
+            <p>Suppose m₀c² dt<sub>γ</sub> / h equals four cycles and φ = 1. At χ = 3, the phase advances at one third of the original rate for three times the reference duration. The product gives four cycles. If φ instead rises to 1.25 on this stretch, the same calculation gives five. Different local geometries along two paths can therefore matter when their waves meet.</p>
+            <h4>Where does spin enter?</h4>
+            <p>In four spacetime dimensions the physical electron wave is ψ<sub>g</sub> = Ω<sup>−3/2</sup>ψ<sub>γ</sub>, with Ω = φχ. Differentiating the varying factor adds a term to the Dirac equation. The rule for comparing spin at neighboring points, the spin connection, contributes its opposite. The complete reference equation then has mass coefficient Ωm<sub>g</sub> = φm₀, the same combination that appeared in the cycle count.</p>
+            <p><a href="Fading_Mass__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_0__Final_.pdf#page=14">Fading Mass, Eqs. (5.1)–(5.2) (PDF, p. 14)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#neutrinos-math">Next calculation · Neutrino oscillations →</a></nav>
+          </div>
+        </details>
         <a href="fading-mass.html#abstract">Explore the Dirac result in Fading Mass</a>
         <div class="also"><span>Follow a connection</span><div><a href="#quantum">Quantum evolution</a><a href="#mass">Fading mass</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -660,6 +1120,7 @@
       <article id="neutrinos" aria-labelledby="neutrinos-title">
         <div class="label">Neutrino oscillations <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="neutrinos-title">Where might a change in mass become visible?</h2>
+        <a class="math-jump" href="#neutrinos-math">Jump to the worked example ↓</a>
         <p>A beam of neutrinos leaves a laboratory. Almost all belong to one type, called muon neutrinos. A detector hundreds of miles away finds some electron neutrinos in their place. How can the character of a particle change during the journey?</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="Two waves start in step and gradually drift apart until one is rising where the other is falling."><g font-family="Arial, sans-serif" font-size="14"><path d="M40 26H320M40 64H320" fill="none" stroke="#9fbfbb" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M40 8V82" fill="none" stroke="#9fbfbb" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/><path d="M320 8V82" fill="none" stroke="#9fbfbb" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/><path d="M40 26c11.90 -18.67 23.10 -18.67 35.00 0c11.90 18.67 23.10 18.67 35.00 0c11.90 -18.67 23.10 -18.67 35.00 0c11.90 18.67 23.10 18.67 35.00 0c11.90 -18.67 23.10 -18.67 35.00 0c11.90 18.67 23.10 18.67 35.00 0c11.90 -18.67 23.10 -18.67 35.00 0c11.90 18.67 23.10 18.67 35.00 0" fill="none" stroke="#14675b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M40 64c10.58 -18.67 20.53 -18.67 31.11 0c10.58 18.67 20.53 18.67 31.11 0c10.58 -18.67 20.53 -18.67 31.11 0c10.58 18.67 20.53 18.67 31.11 0c10.58 -18.67 20.53 -18.67 31.11 0c10.58 18.67 20.53 18.67 31.11 0c10.58 -18.67 20.53 -18.67 31.11 0c10.58 18.67 20.53 18.67 31.11 0c10.58 -18.67 20.53 -18.67 31.11 0" fill="none" stroke="#ad6228" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="40" cy="26" r="3.2" fill="#14675b"/><circle cx="40" cy="64" r="3.2" fill="#ad6228"/><circle cx="320" cy="26" r="3.2" fill="#14675b"/><circle cx="320" cy="64" r="3.2" fill="#ad6228"/><text x="40" y="99" text-anchor="middle" fill="#233f5b">In step</text><text x="314" y="99" text-anchor="middle" fill="#233f5b">Out of step</text></g></svg></figure>
         <p>Imagine running the experiment again with a detector closer to the source. The fraction arriving as electron neutrinos could be smaller. Move farther along the route and that fraction could rise, fall and rise again. This recurring change in the chances of detecting each type is called <strong>neutrino oscillation</strong>.</p>
@@ -690,7 +1151,28 @@
         <p>The one-percent departure is an example we deliberately put into the calculation. The size and timing of any actual departure depend on how the Higgs field moves. If it stays on target, the common fading leaves this comparison unchanged.</p>
         <p>The distinctive prediction is that every nonzero gap measured against the electron standard should change by the same fraction. Meanwhile the ratio of the muon mass to the electron mass stays fixed because both respond to the Higgs value in the same way.</p>
         <p>To look for that pattern, we have to return to the beam. The detector records the effect of the entire journey. A brief change near the source and a change lasting the full flight would shift the waves by different amounts. The beam energy, the matter along the route and the behavior of the measuring equipment all enter the calculation. Only then can the proposed change in mass be translated into a prediction for the arrivals counted at the far end.</p>
-        <details><summary>Explore the mathematics</summary><p>Let e be the fractional departure of the Higgs field from its target. Relative to exact tracking, the ratio Δm²/mₑ² changes by a factor (1 + e)². Here Δm² is a nonzero difference of squared neutrino masses and mₑ is the electron mass.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Calculate a shift in the neutrino mass splittings</span></span></summary>
+          <div id="neutrinos-math" class="math-lesson">
+            <p>An oscillation measurement depends on differences between squared masses. How could that difference change relative to the electron mass?</p>
+            <p class="foundation-link"><a href="math-ratios-and-measurements.html#cancellation">Which factors cancel in a mass ratio</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">R<sub>ij,e</sub> = (m<sub>i</sub>² − m<sub>j</sub>²) / m<sub>e</sub>²<br>R<sub>ij,e</sub>(t) / R<sub>ij,e</sub>(t₀) = [(1 + e(t)) / (1 + e(t₀))]²</div>
+            <dl class="term-meanings">
+              <div><dt>m<sub>i</sub>, m<sub>j</sub></dt><dd>Masses of two neutrino waves that propagate with definite mass. Their squared-mass difference affects how their relative phase develops during flight.</dd></div>
+              <div><dt>m<sub>e</sub>, R<sub>ij,e</sub></dt><dd>Dividing the splitting by the squared electron mass forms a number independent of mass units. The second equation compares a nonzero splitting at two epochs t and t₀.</dd></div>
+              <div><dt>e(t)</dt><dd>Fractional departure of the actual Higgs amplitude from its preferred value at that time. An amplitude 1% above target gives e = 0.01. The subscript e on m and R labels the electron standard.</dd></div>
+            </dl>
+            <p>The Standard Model gives a charged fermion one power of the Higgs amplitude. The dimension-five Weinberg interaction generates a Majorana neutrino mass with two powers. CERM chooses how the strength of this interaction varies with Chronos. That choice cancels the shared mass scale in the ratio while retaining the two powers left by the different Higgs responses. For an oscillation probability, the squared-mass difference must still be followed along the path with the evolving beam energy.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Pick two neutrino mass states, i and j. An oscillation experiment is sensitive to their squared-mass difference, Δm² = m<sub>i</sub>² − m<sub>j</sub>². Divide a nonzero difference by the electron mass squared to form a number independent of the choice of mass unit. What would make that number move?</p>
+            <p>Write the actual Higgs amplitude as its target value times (1 + e). In the paper’s chosen Majorana interaction, each neutrino mass contains two factors of (1 + e), while the electron mass contains one. All three masses share the same inverse-Chronos factor. Squaring the neutrino masses puts the same fourth power in both terms of their difference. Dividing by the squared electron mass cancels two powers and the shared dependence on Chronos.</p>
+            <div class="math-line">R = Δm² / m<sub>e</sub>²<br>R<sub>later</sub> / R<sub>earlier</sub> = [(1 + e<sub>later</sub>) / (1 + e<sub>earlier</sub>)]²</div>
+            <h4>What if the starting point is already above target?</h4>
+            <p>Take the Higgs from 1% above its target to 1% below. The ratio becomes (0.99 / 1.01)² ≈ 0.961. Each nonzero normalized splitting falls in magnitude by about 3.9%. If both epochs sit 1% above target, the ratio is one, even if Chronos has grown. To predict counts at a detector, the oscillation phase also requires the splitting and the beam energy along the flight.</p>
+            <p><a href="Fading_Mass__Unifying_General_Relativity_and_Quantum_Mechanics_through_Conformal_Emergent_Geometry_v1_0__Final_.pdf#page=20">Fading Mass, Eqs. (8.1)–(8.2) (PDF, p. 20)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="#omegon-math">Next calculation · An Omegon wavelength →</a></nav>
+          </div>
+        </details>
         <a href="fading-mass.html#abstract">Read about the proposed neutrino test in Fading Mass</a>
         <div class="also"><span>Follow a connection</span><div><a href="#mass">Fading mass</a><a href="#quantum">Quantum evolution</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -698,6 +1180,7 @@
       <article id="omegon" aria-labelledby="omegon-title">
         <div class="label">Omegon dark matter <a class="return" href="#map">↑ Map</a></div>
         <h2 tabindex="-1" id="omegon-title">Could the field that sets distances also help hold galaxies together?</h2>
+        <a class="math-jump" href="#omegon-math">Jump to the worked example ↓</a>
         <p>Follow a star far from the bright center of a spiral galaxy. Measure its orbital speed and estimate how much gravity it takes to keep the star on that orbit. In many galaxies, the visible stars and gas supply too little attraction. What else is pulling?</p>
         <p>CERM proposes a connection between those orbits and the geometry of space itself. The drawing shows the two parts of the idea. The geometry helps set the mass of a proposed particle called the <strong>Omegon</strong>, and a cloud of those particles helps shape the geometry. To see what such a cloud would have to do, we need another star.</p>
         <figure><svg viewBox="0 0 360 108" role="img" aria-label="Geometry influences the Omegon’s mass, and energy in Omegon excitations contributes to gravity."><g font-family="Arial, sans-serif" font-size="14"><path d="M20 11q15 31 0 62" fill="none" stroke="#233f5b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 12Q50 31 81 12" fill="none" stroke="#233f5b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 11q10 31 0 62" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 22Q50 43 81 22" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M40 11q5 31 0 62" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 32Q50 55 81 32" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M50 11q0 31 0 62" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 42Q50 67 81 42" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M60 11q-5 31 0 62" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 52Q50 75 81 52" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M70 11q-10 31 0 62" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 62Q50 83 81 62" fill="none" stroke="#14675b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M80 11q-15 31 0 62" fill="none" stroke="#233f5b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 72Q50 91 81 72" fill="none" stroke="#233f5b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /><text x="50" y="99" text-anchor="middle" fill="#233f5b">Geometry</text><circle cx="310" cy="43" r="33" fill="none" stroke="#9fbfbb" stroke-width="1.8"/><circle cx="310" cy="43" r="24" fill="none" stroke="#14675b" stroke-width="1.8"/><circle cx="310" cy="43" r="15" fill="none" stroke="#14675b" stroke-width="1.8"/><circle cx="310" cy="43" r="7" fill="none" stroke="#ad6228" stroke-width="1.8"/><circle cx="310" cy="43" r="3" fill="#ad6228"/><text x="310" y="99" text-anchor="middle" fill="#233f5b">Omegon</text><path d="M103 34H256L249 29M256 34L249 39" fill="none" stroke="#14675b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /><text x="180" y="24" text-anchor="middle" fill="#14675b">Influences mass</text><path d="M256 54H103L110 49M103 54L110 59" fill="none" stroke="#ad6228" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /><text x="180" y="76" text-anchor="middle" fill="#ad6228">Adds to gravity</text></g></svg></figure>
@@ -722,7 +1205,30 @@
         <h3>Can the same halo explain the view through the galaxy?</h3>
         <p>Look beyond our two stars at a distant galaxy whose light passes through the foreground halo. Gravity bends the light and slightly distorts the distant image. Astronomers can combine many such distortions to map the foreground gravity. This is gravitational lensing.</p>
         <p>We now have two views of the same invisible structure. The stars trace the pull on orbiting matter. The background images trace the bending of light. A decisive calculation would begin with one distribution of Omegons and predict both, all the way from the bright center to the last measured orbit.</p>
-        <details><summary>Explore the mathematics</summary><p>In the uniform, curvature-dominated approximation, m ≈ √(ξ<sub>Ω</sub> R<sub>γ</sub>) / χ. Here m is the physical Omegon mass, ξ<sub>Ω</sub> is its coupling to curvature, R<sub>γ</sub> is the representative Ricci scalar and χ is Chronos. Local changes can add further terms.</p></details>
+        <details>
+          <summary><span>Explore the mathematics <span class="math-question">Work from curvature to a wavelength</span></span></summary>
+          <div id="omegon-math" class="math-lesson">
+            <p>What mass does curvature give an excitation, and how much of a galaxy can its wave span?</p>
+            <p class="foundation-link"><a href="math-ratios-and-measurements.html#wavelength">How to compare a wavelength with a galaxy</a> · <a href="math-foundations.html#symbols">Look up a symbol</a></p>
+            <div class="math-line">m<sub>Ω,g</sub> ≈ √(ξ<sub>Ω</sub> R<sub>γ</sub>) / χ<br>Q = λ<sub>dB</sub> / L = h / (m<sub>Ω,g</sub> v L)</div>
+            <dl class="term-meanings">
+              <div><dt>m<sub>Ω,g</sub></dt><dd>Physical mass of one Omegon, an excitation of the scale field. The leading mass equation uses units with ℏ = c = 1.</dd></div>
+              <div><dt>ξ<sub>Ω</sub>, R<sub>γ</sub>, χ</dt><dd>The positive coupling ξΩ sets the strength of the curvature contribution. Rγ is the representative Ricci scalar and χ records accumulated curvature. This approximation uses a smooth homogeneous background, Ω = χ, with positive curvature and small scale-derivative and interaction corrections.</dd></div>
+              <div><dt>λ<sub>dB</sub>, h, v</dt><dd>The nonrelativistic de Broglie wavelength equals Planck’s constant divided by mass times speed. The second equation restores ordinary units, with m expressed as a rest mass.</dd></div>
+              <div><dt>L, Q</dt><dd>L is the physical size being probed. Q gives the fraction of that size spanned by one wavelength.</dd></div>
+            </dl>
+            <p>The de Broglie relation connects a particle’s momentum to its wavelength. CERM supplies an environmental mass to put into that relation. At fixed speed a larger mass shortens the wave. Comparing the wavelength with a measured physical radius then tells us whether a wave spans the region in which a halo is being studied.</p>
+            <h4 class="worked-heading">Work through the calculation</h4>
+            <p>Could a change in geometry move the same kind of particle into a regime where waves matter across a galaxy? First calculate the mass of one Omegon. In a homogeneous background with small derivative and interaction corrections, the paper’s leading result is</p>
+            <div class="math-line">m ≈ √(ξ<sub>Ω</sub> R<sub>γ</sub>) / χ.</div>
+            <p>Here R<sub>γ</sub> is the positive reference scalar curvature, χ is Chronos, and ξ<sub>Ω</sub> is a fixed positive curvature coupling. The formula uses units with ℏ = c = 1. Compare two smooth backgrounds. Let the curvature fall to one quarter of its initial value while Chronos doubles. The square root supplies a factor of one half. Dividing by the larger Chronos supplies another half. One excitation now has one quarter of its former mass.</p>
+            <h4>How much of the galaxy can one wave span?</h4>
+            <div class="math-line">λ = h / (mv)<br>Q = λ / L</div>
+            <p>In ordinary units, h is Planck’s constant, v is the nonrelativistic speed and L is the physical size being examined. Hold v and L fixed to isolate the mass effect. A wavelength initially equal to one quarter of L grows fourfold, so Q rises from 0.25 to 1. A single wavelength now spans the region. Computing its gravitational pull takes another input, the distribution of the occupied excitations across that region.</p>
+            <p><a href="Adaptive_Dark_Matter__When_Geometry_Sets_the_Mass___v1_0.pdf#page=5">Adaptive Dark Matter, physical mass (PDF, p. 5)</a> · <a href="Adaptive_Dark_Matter__When_Geometry_Sets_the_Mass___v1_0.pdf#page=10">Wavelength compared with system size (PDF, p. 10)</a></p>
+            <nav class="math-continue" aria-label="Continue the math lessons"><a href="math-foundations.html#model-path">Return to the list of model calculations</a></nav>
+          </div>
+        </details>
         <a href="adaptive-dark-matter.html">Explore the Omegon in galaxies and clusters</a>
         <div class="also"><span>Follow a connection</span><div><a href="#omega">The Omega field</a><a href="#local">Local curvature</a></div></div>
         <a class="back-map" href="#map">↑ Back to the map</a>
@@ -731,6 +1237,6 @@
   </div>
 </main>
 <footer><div class="wrap"><span>Conformal Emergent Reality Model · Salman Akhtar</span><a href="what-cerm-builds-on.html">Background reading</a><a href="sitemap-cerm.xml">Sitemap</a><a href="index.html">Research hub →</a></div></footer>
-<script src="assets/explore.js?v=2"></script>
+<script src="assets/explore.js?v=3"></script>
 </body>
 </html>

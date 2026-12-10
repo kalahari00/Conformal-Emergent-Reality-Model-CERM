@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geometry, metrics and light cones · CERM</title>
+  <meta name="description" content="Work out how much cable reaches across a floor, then use a spacetime interval to predict whether a light signal arrives in time.">
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/math-geometry-and-metrics.html">
+  <link rel="stylesheet" href="assets/math-foundations.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to the lesson</a>
+<header><nav class="wrap" aria-label="Site navigation">
+  <a class="brand" href="index.html" aria-label="CERM home"><span aria-hidden="true">Ω</span> CERM</a>
+  <a href="model-basics.html">Model Basics</a><a href="explore-cerm.html">Explore CERM</a>
+</nav></header>
+<main id="main" class="wrap">
+  <div class="heading"><p class="trail"><a href="math-foundations.html">Math foundations</a></p>
+    <h1>Geometry, metrics and light cones</h1><p>Work out how much cable reaches across a floor, then use a spacetime interval to predict whether a light signal arrives in time.</p>
+  </div>
+  <div class="reading">
+    <nav class="contents" aria-label="On this page"><p>On this page</p>
+      <ul>
+          <li><a href="#lengths">Will the cable reach the other corner?</a></li>
+          <li><a href="#metric">How does a metric turn marks on a grid into lengths?</a></li>
+          <li><a href="#light-cone">Which events can a flash of light reach?</a></li>
+          <li><a href="#curvature">What would falling beads tell us about curvature?</a></li>
+        <li><a href="#applications">Use this in CERM</a></li>
+      </ul>
+    </nav>
+    <article class="chapter">
+      <section id="lengths">
+        <h2>Will the cable reach the other corner?</h2>
+        <p>A technician stands in a rectangular room, three metres wide and four metres long. She needs a cable between opposite corners. Following the walls takes seven metres. Could a five-metre cable reach?</p>
+      <figure class="primer-figure" style="margin:1.3rem 0;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 275" role="img" aria-labelledby="room-diagram-title room-diagram-desc" style="display:block;width:100%;max-width:26rem;height:auto;" font-family="system-ui, sans-serif" font-size="14" fill="#243c49">
+          <title id="room-diagram-title">A five-metre cable in a three-by-four-metre room</title>
+          <desc id="room-diagram-desc">On a square grid of one-metre intervals, a solid diagonal joins the technician at position zero, zero to the far corner at three, four. A dashed route follows the two walls. The diagonal is five metres long, while the route along the walls is seven metres.</desc>
+          <text x="19" y="18">Along the room (m)</text>
+          <rect x="64" y="45" width="132" height="176" fill="#f2f7f6" stroke="#879aa3"/>
+          <path d="M108 45V221 M152 45V221 M64 89H196 M64 133H196 M64 177H196" fill="none" stroke="#bbcacc"/>
+          <path d="M64 35V221H216" fill="none" stroke="#405766" stroke-width="1.4"/>
+          <path d="M64 221H196V45" fill="none" stroke="#99511e" stroke-width="3" stroke-dasharray="7 4"/>
+          <path d="M184 221V209H196" fill="none" stroke="#99511e" stroke-width="1.5"/>
+          <path d="M64 221L196 45" fill="none" stroke="#156658" stroke-width="3"/>
+          <g fill="#156658"><circle cx="64" cy="221" r="4"/><circle cx="196" cy="45" r="4"/></g>
+          <g text-anchor="end"><text x="51" y="182">1</text><text x="51" y="138">2</text><text x="51" y="94">3</text><text x="51" y="50">4</text></g>
+          <g text-anchor="middle"><text x="64" y="244">0</text><text x="108" y="244">1</text><text x="152" y="244">2</text><text x="196" y="244">3</text><text x="132" y="266">Across the room (m)</text></g>
+          <text transform="translate(123 124) rotate(-53.13)" text-anchor="middle" fill="#10584c" font-weight="600">5 m cable</text>
+          <text x="207" y="50">Far corner</text>
+        </svg>
+        <figcaption>Each grid square is one metre wide. Following the dashed walls takes 3 + 4 = 7 metres. The straight cable joins the same two corners in 5 metres.</figcaption>
+      </figure>
+        <p>The walls meet at a right angle, so she can use the Pythagorean theorem. Square each change in position, add the two squares, and take the square root to recover the straight-line distance.</p>
+        <div class="math-line">Distance² = (3 m)² + (4 m)² = 25 m²</div>
+        <p>Five metres fits exactly. The calculation assumed perpendicular directions measured in metres. What happens if someone changes the grid on the floor plan?</p>
+      </section>
+      <section id="metric">
+        <h2>How does a metric turn marks on a grid into lengths?</h2>
+        <p>The new plan marks horizontal positions every half metre and vertical positions every metre. The far corner is now six horizontal steps and four vertical steps away. The same cable still fits. How does the arithmetic change?</p>
+        <div class="math-line">Distance² = (½ m × 6)² + (1 m × 4)² = 25 m²</div>
+        <p>A <strong>metric</strong> stores the numbers that make this work. On the new grid, the horizontal step count squared gets a weight of ¼ m², and the vertical step count squared gets a weight of 1 m². When grid lines meet at a slant, the rule also includes a term that combines the two directions. Here that term is zero because the axes meet at a right angle.</p>
+        <p>On a physics page you will see the metric written <i>g</i><sub>μν</sub>. Read μ (“mu”) and ν (“nu”) as row and column labels. The entry <i>g</i><sub>xx</sub> gives the weight for a horizontal step squared. The entry <i>g</i><sub>xy</sub> pairs a horizontal step with a vertical one. On a curved surface the table can change as you move. To measure a route there, divide it into short pieces, find each piece’s length with the metric at that location, and add the lengths.</p>
+      </section>
+      <section id="light-cone">
+        <h2>Which events can a flash of light reach?</h2>
+        <p>Imagine two space stations at rest relative to each other, three light-seconds apart, with synchronized clocks. A light-second is a distance, the distance light travels in one second. The near station sends a flash. Could it trigger an alarm at the far station two, three, or five seconds later?</p>
+        <p>Use flat spacetime and one spatial direction. Let Δ mean “difference between the two events.” Multiplying elapsed time Δ<i>t</i> by light speed <i>c</i> gives a distance we can compare with the separation Δ<i>x</i>. The spacetime metric gives a signed quantity called the <strong>squared interval</strong>.</p>
+        <div class="math-line">Δ<i>s</i>² = −(<i>c</i>Δ<i>t</i>)² + (Δ<i>x</i>)²</div>
+        <p>At two seconds the result is −4 + 9 = +5 square light-seconds. The flash is still a light-second short. At three seconds the result is −9 + 9 = 0. The flash arrives. In a diagram with one space direction and time pointing up, light leaving in either direction traces the two edges of a V. With two spatial directions those edges sweep out the surface of a cone. That is the <strong>light cone</strong>.</p>
+        <p>At five seconds the result is −25 + 9 = −16. The alarm is now inside the cone. A traveler leaving with the flash could reach the far station at that moment moving steadily at three-fifths of light speed. What would the traveler’s clock read? Along this straight journey, take the square root of 16 square light-seconds and divide by <i>c</i>. The result is <strong>four seconds of proper time</strong>, the duration on the traveling clock.</p>
+        <p>CERM starts with a representative metric γ and assigns a positive local scale Ω (“Omega”) to form the physical metric.</p>
+        <div class="math-line"><i>g</i><sub>μν</sub> = Ω² γ<sub>μν</sub></div>
+        <p>Suppose Ω is 2 throughout this journey. The traveler’s squared interval acquires a factor of 4, from −16 to −64. For a timelike path, proper duration is √(−Δs²)/c. Take the square root of 64 square light-seconds, then divide by light speed to get eight seconds of physical proper time. The interval for the flash is still zero because four times zero is zero. This preservation of the light cone is what <strong>conformal</strong> means here. <a href="explore-cerm.html#omega-math">Follow a journey on which Omega varies.</a></p>
+        <p><strong>Try it.</strong> Two other stations are six light-seconds apart in the representative geometry. A steady traveler takes ten reference seconds to get from one to the other. What duration does the physical metric give along that journey if Ω is 1.5 everywhere?</p>
+        <details><summary>Check your reasoning</summary><p>The squared interval is −10² + 6² = −64 square light-seconds. The representative proper duration is eight seconds. Multiply by 1.5 to get <strong>twelve physical seconds</strong> on the traveler’s path.</p></details>
+      </section>
+      <section id="curvature">
+        <h2>What would falling beads tell us about curvature?</h2>
+        <p>Release a tiny ball of freely falling beads, initially at rest relative to one another. Measure the separation of neighboring beads in several directions as they fall. If initially matched beads begin to accelerate toward or away from each other, their relative motion reveals <strong>tidal acceleration</strong>.</p>
+        <p>One part of curvature, called <strong>Ricci curvature</strong>, controls the average inward or outward tidal acceleration around the ball. Another part, <strong>Weyl curvature</strong>, can stretch it along one axis while squeezing it across the others. This tidal effect can be measured in empty space around a spherical mass.</p>
+        <p>CERM uses this distinction in its inflation example. In a universe exactly alike at every point and in every direction, the Weyl tensor vanishes. The expanding spacetime can still have a large positive Ricci scalar, a number formed from Ricci curvature. The model can therefore start with a smooth, strongly curved seed. <a href="Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_1.pdf#page=3">Read the seed conditions in the inflation paper.</a> <a href="explore-cerm.html#seed-math">Explore the birth of an aeon.</a></p>
+      </section>
+      <section id="applications"><h2>Use this in CERM</h2>
+        <ul>
+          <li><a href="explore-cerm.html#conformal-math">Conformal geometry</a></li>
+          <li><a href="explore-cerm.html#local-math">The local curvature response</a></li>
+        </ul>
+      </section>
+      <nav class="pager" aria-label="Continue reading"><a href="math-notation.html">← Reading the notation</a><a href="math-rates-and-accumulation.html">Rates, slopes and accumulated history →</a></nav>
+    </article>
+  </div>
+</main>
+<footer><nav class="wrap" aria-label="More from CERM"><a href="index.html">Research hub</a><a href="math-foundations.html">Math foundations</a><a href="unfreezing-time-and-mass.html">Unfreezing Time and Mass</a><a href="sitemap-cerm.xml">Sitemap</a></nav></footer>
+</body></html>

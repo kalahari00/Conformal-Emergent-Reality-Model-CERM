@@ -37,7 +37,8 @@
   }
 
   function show(hash, source) {
-    current = linkFor(hash) || leaves[0];
+    const math = document.getElementById(hash.slice(1))?.closest('details');
+    current = linkFor(math ? '#' + math.closest('article').id : hash) || leaves[0];
     const article = document.getElementById(current.hash.slice(1));
     const group = current.parentElement;
     groups.forEach((g,i) => {
@@ -55,7 +56,12 @@
     document.title = current.textContent.trim() + ' · Explore CERM';
     draw();
     const heading = article.querySelector('h2');
-    if (source === 'branch') {
+    if (math) {
+      math.open = true;
+      const summary = math.querySelector('summary');
+      summary.focus({preventScroll:true});
+      summary.scrollIntoView({block:'start'});
+    } else if (source === 'branch') {
       if (compact.matches) map.scrollIntoView({block:'nearest'});
       else if (reader.getBoundingClientRect().top < 0) reader.scrollIntoView({block:'start'});
     } else if (source === 'topic' || source === 'related' || (source === 'start' && hash && compact.matches)) {
@@ -76,7 +82,8 @@
       map.scrollIntoView({block:'nearest'});
       return;
     }
-    if (!link.getAttribute('href').startsWith('#') || !linkFor(link.hash)) return;
+    if (!link.getAttribute('href').startsWith('#')) return;
+    if (!linkFor(link.hash) && !document.getElementById(link.hash.slice(1))?.closest('details')) return;
     e.preventDefault();
     const branch = link.matches('.branch');
     const target = branch && link.getAttribute('aria-expanded') === 'true' ? current.hash : link.hash;
@@ -87,4 +94,21 @@
   if (window.ResizeObserver) new ResizeObserver(draw).observe(map);
   window.addEventListener('resize',draw);
   document.fonts.ready.then(draw);
+
+  const trial = document.querySelector('.chronos-trial');
+  if (trial) {
+    const middleCurvature = trial.querySelector('select');
+    function updateChronosTrial() {
+      const middle = Number(middleCurvature.value);
+      const totals = [10, 11, 11 + middle, 11 + 2 * middle, 12 + 2 * middle];
+      const gap = totals[4] - 14;
+      trial.querySelector('.chronos-totals').textContent = totals.join(' → ');
+      trial.querySelector('.chronos-difference').textContent = gap === 0
+        ? 'Both histories finish at 14.'
+        : `Orange finishes ${Math.abs(gap)} ${Math.abs(gap) === 1 ? 'unit' : 'units'} ${gap > 0 ? 'higher' : 'lower'}.`;
+    }
+    middleCurvature.addEventListener('change', updateChronosTrial);
+    updateChronosTrial();
+    trial.hidden = false;
+  }
 })();

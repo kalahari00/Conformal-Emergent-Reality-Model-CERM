@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rates, slopes and accumulated history · CERM</title>
+  <meta name="description" content="Start with two readings of Chronos. Work from the change between them to a derivative, then run the calculation backward with an integral.">
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/math-rates-and-accumulation.html">
+  <link rel="stylesheet" href="assets/math-foundations.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to the lesson</a>
+<header><nav class="wrap" aria-label="Site navigation">
+  <a class="brand" href="index.html" aria-label="CERM home"><span aria-hidden="true">Ω</span> CERM</a>
+  <a href="model-basics.html">Model Basics</a><a href="explore-cerm.html">Explore CERM</a>
+</nav></header>
+<main id="main" class="wrap">
+  <div class="heading"><p class="trail"><a href="math-foundations.html">Math foundations</a></p>
+    <h1>Rates, slopes and accumulated history</h1><p>Start with two readings of Chronos. Work from the change between them to a derivative, then run the calculation backward with an integral.</p>
+  </div>
+  <div class="reading">
+    <nav class="contents" aria-label="On this page"><p>On this page</p>
+      <ul>
+          <li><a href="#changes">What can two readings tell you?</a></li>
+          <li><a href="#accumulation">Can you reconstruct the readings from the rates?</a></li>
+          <li><a href="#product">What if both factors change?</a></li>
+          <li><a href="#clocks">Which clock was running?</a></li>
+          <li><a href="#try-rates">Try changing the clock on a growing geometry</a></li>
+        <li><a href="#applications">Use this in CERM</a></li>
+      </ul>
+    </nav>
+    <article class="chapter">
+      <section id="changes">
+        <h2>What can two readings tell you?</h2>
+        <p>Suppose you could read Chronos, the scale contribution CERM assigns to accumulated history. You record 10 at the start of a journey and 14 two steps later. The gain is 14 − 10 = 4. Dividing that gain by the number of steps gives an average rate of 2 units of Chronos per step.</p>
+        <p>Draw a graph with the step number along the bottom and Chronos up the side. The straight line joining your readings rises 4 units while moving 2 units to the right. Its <strong>slope</strong> is the same 4/2 you just calculated. Here the Greek letter Δ, “delta”, denotes the change between two readings. Let λ, “lambda”, count progress along the chosen history. Now the average rate fits in one line.</p>
+        <div class="math-line">average rate = Δχ / Δλ = (14 − 10) / (2 − 0) = 2</div>
+        <p>The journey could have begun slowly and picked up speed. To see that, look between the two readings. Suppose you find χ = 11 after the first step. The first step added 1 and the second added 3. For a smooth curve you can bring the readings closer still. As the gap shrinks, the slope approaches the rate <em>at a point</em>. That rate is the <strong>derivative</strong>, written dχ/dλ. A positive derivative means the graph is climbing. A declining positive derivative means it still climbs, more slowly with each step.</p>
+      </section>
+
+      <section id="accumulation">
+        <h2>Can you reconstruct the readings from the rates?</h2>
+        <p>Now imagine someone gives you the rates first. CERM proposes that the rate of adding to Chronos equals a positive constant q<sub>c</sub> times the representative Ricci curvature R<sub>γ</sub>. We write dχ/dλ = q<sub>c</sub> R<sub>γ</sub>. In a graph of that rate, height tells us how much Chronos is being added per unit of λ.</p>
+        <p>Suppose the rate holds at 1 for the first unit of λ, then at 3 for the next unit. Each contribution is its rate multiplied by how long that rate holds. On the graph that is the area of a rectangle. Start at 10 and add both areas.</p>
+      <figure class="primer-figure" style="margin:1.3rem 0;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 240" role="img" aria-labelledby="rate-diagram-title rate-diagram-desc" style="display:block;width:100%;max-width:29rem;height:auto;" font-family="system-ui, sans-serif" font-size="14" fill="#243c49">
+          <title id="rate-diagram-title">Chronos gained during two successive steps</title>
+          <desc id="rate-diagram-desc">The horizontal axis shows the ordering parameter lambda from zero to two. A rectangle one step wide and one unit high represents the first step. A rectangle of equal width and height three represents the next step. Their areas give gains of one and three, a total gain of four.</desc>
+          <text x="12" y="21">Rate (Chronos units per step)</text>
+          <rect x="54" y="139" width="110" height="43" fill="#d2e9df" stroke="#296c5b"/>
+          <rect x="164" y="53" width="110" height="129" fill="#e7edf3" stroke="#3f627a"/>
+          <path d="M54 53H274 M54 96H274 M54 139H274" fill="none" stroke="#8b9fa9" stroke-dasharray="3 5" stroke-width="0.8"/>
+          <path d="M54 39V182H292" fill="none" stroke="#405766" stroke-width="1.6"/>
+          <path d="M54 139H164" stroke="#296c5b" stroke-width="3"/>
+          <path d="M164 53H274" stroke="#3f627a" stroke-width="3"/>
+          <g text-anchor="end"><text x="44" y="187">0</text><text x="44" y="144">1</text><text x="44" y="101">2</text><text x="44" y="58">3</text></g>
+          <g text-anchor="middle"><text x="54" y="204">0</text><text x="164" y="204">1</text><text x="274" y="204">2</text><text x="164" y="228">History step λ</text></g>
+          <g font-weight="600" text-anchor="middle"><text x="109" y="166" fill="#165243">Gain of 1</text><text x="219" y="123" fill="#2f5069">Gain of 3</text></g>
+        </svg>
+        <figcaption>Height gives the rate. Width gives the length of the step. Each shaded area gives the gain in Chronos during that step, so a starting value of 10 becomes 11 and then 14.</figcaption>
+      </figure>
+        <div class="math-line">χ<sub>end</sub> = 10 + (1 × 1) + (3 × 1) = 14</div>
+        <p>If the rate varies smoothly, use thinner strips. The total they approach as their widths shrink is the <strong>integral</strong>. In the expression below, ∫ means to add the contributions, dλ gives each strip’s width, and the limits 0 and 2 give the range along the history.</p>
+        <div class="math-line">χ(2) − χ(0) = ∫<sub>0</sub><sup>2</sup> q<sub>c</sub> R<sub>γ</sub> dλ</div>
+        <p>Notice what is on the left. The area gives the <em>gain</em>. To find the final reading you must also know the starting value. This is how two histories can have the same curvature today yet arrive with different accumulated scales.</p>
+      </section>
+
+      <section id="product">
+        <h2>What if both factors change?</h2>
+        <p>In CERM’s homogeneous and isotropic universe, the physical scale factor a<sub>g</sub> equals χ times the reference scale factor a<sub>γ</sub>. A scale factor tracks the separation of points carried along with expansion. You can picture the product as a rectangle, with χ marking its width and a<sub>γ</sub> its height.</p>
+        <p>Begin with width 2 and height 4. Increase each by one unit. The area grows from 8 to 15. The new strip on the side adds 4, the strip across the top adds 2, and the new corner adds 1. All seven units are accounted for.</p>
+        <p>Now let each change be tiny and smooth. Over half as much time, each small change is roughly half as large, and the corner is roughly one quarter as large. As we shrink the interval and divide the area gain by the time taken, the corner’s contribution to the rate goes to zero. The two strips give the <strong>product rule</strong>. Using a prime for a derivative with respect to λ, it reads</p>
+        <div class="math-line">a<sub>g</sub>′ = χ′ a<sub>γ</sub> + χ a<sub>γ</sub>′.</div>
+        <p>The first term tells you how much the physical scale grows through Chronos at the current reference scale. The second tells you how much it grows through the reference geometry at the current value of Chronos.</p>
+      </section>
+
+      <section id="clocks">
+        <h2>Which clock was running?</h2>
+        <p>The horizontal axis matters. A prime above used λ, the parameter that orders the history. A dot in the following calculation means a derivative with respect to representative proper time t<sub>γ</sub>. Physical proper time t<sub>g</sub> measures duration along the same path in the physical geometry. In the uniform setting here, dt<sub>g</sub> = χ dt<sub>γ</sub>.</p>
+        <p>Suppose χ is 2 at the instant of interest. One small unit of representative duration then corresponds to two physical units. If a quantity X grows at 6 units per representative second at that instant, its rate per physical second is 6/2 = 3. Written out, the conversion is the <strong>chain rule</strong>.</p>
+        <div class="math-line">dX/dt<sub>g</sub> = (dX/dt<sub>γ</sub>) × (dt<sub>γ</sub>/dt<sub>g</sub>) = Ẋ/χ.</div>
+        <p>We followed the same change in X throughout. Specifying the time in the denominator tells a reader exactly which rate we measured.</p>
+      </section>
+
+      <section id="try-rates">
+        <h2>Try changing the clock on a growing geometry</h2>
+        <p>At one instant χ = 2 and a<sub>γ</sub> = 4. Per representative second, χ is rising at 0.1 and a<sub>γ</sub> at 0.5. How quickly does their product grow per representative second? What rate would you assign per physical second?</p>
+        <details><summary>Check your reasoning</summary>
+          <p>Use the product rule with both rates measured on the same clock. The contribution from Chronos is 0.1 × 4 = 0.4. The contribution from the reference geometry is 2 × 0.5 = 1.0. Together they give 1.4 per representative second. Divide by the current χ of 2 to get 0.7 per physical second. If you also want the fractional growth rate, divide 0.7 by the current physical scale factor of 8.</p>
+        </details>
+        <p><a href="explore-cerm.html#expansion-math">Use both rules to work out the physical Hubble rate in the expansion chapter.</a></p>
+      </section>
+      <section id="applications"><h2>Use this in CERM</h2>
+        <ul>
+          <li><a href="explore-cerm.html#omega-math">The physical scale Ω</a></li>
+          <li><a href="explore-cerm.html#chronos-math">Accumulated curvature</a></li>
+          <li><a href="explore-cerm.html#expansion-math">The physical expansion rate</a></li>
+        </ul>
+      </section>
+      <nav class="pager" aria-label="Continue reading"><a href="math-geometry-and-metrics.html">← Geometry, metrics and light cones</a><a href="math-ratios-and-measurements.html">Ratios, measurements and changing standards →</a></nav>
+    </article>
+  </div>
+</main>
+<footer><nav class="wrap" aria-label="More from CERM"><a href="index.html">Research hub</a><a href="math-foundations.html">Math foundations</a><a href="unfreezing-time-and-mass.html">Unfreezing Time and Mass</a><a href="sitemap-cerm.xml">Sitemap</a></nav></footer>
+</body></html>

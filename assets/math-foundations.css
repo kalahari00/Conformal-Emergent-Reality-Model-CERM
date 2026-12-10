@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+  --ink: #182f43;
+  --teal: #125e58;
+  --line: #cbdfdc;
+  --night: #0c1c30;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: #fafbf9; color: var(--ink); font: 1.075rem/1.68 system-ui, sans-serif }
+a { color: var(--teal); text-underline-offset: .17em }
+a:hover { text-decoration-thickness: .13em }
+:focus-visible { outline: 3px solid #b26927; outline-offset: 4px }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.18; text-wrap: balance }
+h1 { margin: .3rem 0 .6rem; font-size: clamp(2.2rem, 5.4vw, 4rem); letter-spacing: -.035em }
+h2 { font-size: clamp(1.55rem, 3.1vw, 2.08rem); color: #143e45; margin: 0 0 .8rem }
+h3 { font-size: 1.28rem }
+.wrap { width: min(66rem, 92%); margin-inline: auto }
+.skip { position: absolute; left: 1rem; top: -7rem; background: white; padding: .5rem 1rem; z-index: 2 }
+.skip:focus { top: .5rem }
+header, footer { background: var(--night); color: white }
+header nav, footer nav { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem 1.45rem; padding-block: 1rem }
+header a, footer a { color: #b1ebd9 }
+header .brand { font: 650 1.35rem/1.5 system-ui, sans-serif; letter-spacing: .08em; margin-right: auto; text-decoration: none; color: white }
+.brand span { color: #a4e4cf; margin-right: .35rem }
+.heading { padding: clamp(1.6rem, 4vw, 3.4rem) 0 1.6rem; border-bottom: 1px solid var(--line) }
+.heading p { margin: 0; max-width: 45rem }
+.heading .trail { font-size: .95rem; margin: 0 0 1.25rem }
+.reading { display: grid; grid-template-columns: minmax(0, 43rem) minmax(12rem, 16rem); grid-template-areas: "chapter contents"; gap: clamp(2rem, 6vw, 6rem); align-items: start; padding-block: 2rem 3rem }
+.chapter { grid-area: chapter; min-width: 0; overflow-wrap: break-word }
+.chapter section + section { margin-top: 2.4rem }
+.chapter section { scroll-margin-top: 1rem }
+.chapter p { margin: .8rem 0 }
+.chapter :is(sub,sup) { line-height: 0 }
+.math-line { background: #e9f3ef; border-inline-start: 3px solid #418e7d; padding: .7rem 1rem; margin: 1rem 0; font: 1.19rem/1.7 Georgia, serif; overflow-wrap: anywhere }
+details { border-block: 1px solid var(--line); margin-block: 1rem; padding: .25rem .25rem .25rem .75rem; background: #eff5f2 }
+summary { cursor: pointer; color: var(--teal); font-weight: 650; padding: .65rem .2rem }
+details p, details ol { padding-right: .8rem }
+figure { margin: 1.25rem 0; max-width: 35rem }
+figure svg { width: 100%; height: auto; display: block }
+figcaption { font-size: .95rem; color: #344f5b; margin-top: .45rem }
+.contents { grid-area: contents; position: sticky; top: 1.5rem; font-size: .97rem; border-inline-start: 1px solid var(--line); padding-left: 1.25rem }
+.contents p { margin: 0 0 .6rem; font-weight: 650 }
+.contents ul { padding-left: 1rem; margin: 0 }
+.contents li + li { margin-top: .55rem }
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .8rem 1.4rem; border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1rem; font-weight: 600 }
+.lesson-list { padding-inline-start: 1.7rem }
+.lesson-list li { padding: .3rem 0 .8rem .2rem }
+.lesson-list li::marker { color: var(--teal); font-weight: 600 }
+.lesson-list a { font-weight: 650 }
+.lesson-list p { margin: .2rem 0 }
+.key { margin: 0 }
+.key div { display: grid; grid-template-columns: minmax(5.5rem, .32fr) 1fr; gap: .6rem; border-bottom: 1px solid var(--line); padding: .65rem .2rem }
+.key dt { font: 1.2rem/1.55 Georgia, serif }
+.key dd { margin: 0 }
+footer { font-size: .94rem }
+footer nav { gap: .5rem 1.6rem }
+@media (max-width: 800px) {
+  .reading { display: flex; flex-direction: column; gap: 1.5rem }
+  .contents { position: static; padding: .55rem .85rem; border-left: 2px solid var(--line) }
+  .contents ul { display: flex; flex-wrap: wrap; gap: .3rem 1rem; list-style: none; padding: 0 }
+  .contents li + li { margin: 0 }
+}
+@media (max-width: 480px) {
+  body { font-size: 1rem }
+  header nav { gap: .45rem .9rem; font-size: .9rem }
+  .wrap { width: 91% }
+  .key div { grid-template-columns: 4.4rem 1fr }
+}
+@media print {
+  header, footer, .skip, .contents, .pager { display: none }
+  .wrap, .reading { width: auto; display: block }
+  .heading { padding: 0 }
+  h2, h3 { break-after: avoid }
+  figure, .math-line { break-inside: avoid }
+}

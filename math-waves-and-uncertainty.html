@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waves, spread and quantum uncertainty · CERM</title>
+  <meta name="description" content="Count waves passing a pier. Use repeated readings to calculate a spread and see what limits the precision of a geometric clock.">
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/math-waves-and-uncertainty.html">
+  <link rel="stylesheet" href="assets/math-foundations.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to the lesson</a>
+<header><nav class="wrap" aria-label="Site navigation">
+  <a class="brand" href="index.html" aria-label="CERM home"><span aria-hidden="true">Ω</span> CERM</a>
+  <a href="model-basics.html">Model Basics</a><a href="explore-cerm.html">Explore CERM</a>
+</nav></header>
+<main id="main" class="wrap">
+  <div class="heading"><p class="trail"><a href="math-foundations.html">Math foundations</a></p>
+    <h1>Waves, spread and quantum uncertainty</h1><p>Count waves passing a pier. Use repeated readings to calculate a spread and see what limits the precision of a geometric clock.</p>
+  </div>
+  <div class="reading">
+    <nav class="contents" aria-label="On this page"><p>On this page</p>
+      <ul>
+          <li><a href="#cycles">How many times did the wave repeat?</a></li>
+          <li><a href="#spread">How wide is a pulse?</a></li>
+          <li><a href="#operators">How does a quantum state enter the calculation?</a></li>
+          <li><a href="#bound">What plays the partner to a geometric clock?</a></li>
+        <li><a href="#applications">Use this in CERM</a></li>
+      </ul>
+    </nav>
+    <article class="chapter">
+      <section id="cycles">
+        <h2>How many times did the wave repeat?</h2>
+        <p>Imagine a cork bobbing beside a pier. Start your stopwatch at the top of a rise. Count one cycle when the cork next reaches the top, having fallen and risen again. If you count twelve complete cycles in six seconds, the cork has completed two cycles per second. That rate is the <strong>frequency</strong>. Its symbol is <i>f</i>, and one cycle per second is one hertz (Hz).</p>
+        <div class="math-line">f = 12 cycles / 6 seconds = 2 Hz</div>
+        <p>Each cycle here takes half a second. You can use successive crests as clock ticks. Now listen to a finger snap. The snap marks an instant beautifully, but you might have trouble singing its pitch. What would a microphone see that explains the difference?</p>
+      </section>
+
+      <section id="spread">
+        <h2>How wide is a pulse?</h2>
+        <p>First, try measuring a spread by hand. Imagine a timer whose readings are equally likely to be 9 or 11 milliseconds. The mean is 10. The deviations from the mean are −1 and +1. Squaring makes each contribution positive, averaging gives 1, and taking the square root gives a width of 1 millisecond. That width is the <strong>standard deviation</strong>. Move both readings up by 5 milliseconds. The center moves to 15, but the spread stays at 1.</p>
+        <p>For a recorded pulse, the microphone gives a signal amplitude at each time. Square its magnitude to get an intensity. A time at which the pulse carries twice the intensity receives twice the weight when we calculate the mean time and its spread. The symbol Δ<i>t</i>, pronounced “delta t,” stands for this width. Here Δ measures how the signal is distributed around its center.</p>
+        <p>A <strong>Fourier transform</strong> describes the same pulse as a sum of waves at different frequencies. Each has a strength and a phase, which specifies where it is in its cycle. Arrange their crests to meet and they reinforce one another. Away from that instant the crests slip apart. A wider range of frequencies can slip apart faster, allowing a briefer pulse.</p>
+        <p>Square the magnitude of the Fourier amplitudes and calculate the corresponding frequency width, Δ<i>f</i>. Use the whole signal and normalize each intensity distribution so its total weight is one. For a pulse with finite time and frequency spreads, these two widths obey</p>
+        <div class="math-line">Δt × Δf ≥ 1/(4π).</div>
+        <p>The symbol ≥ means “greater than or equal to.” A time width of 0.020 seconds requires a frequency width of at least 1/(4π × 0.020) ≈ 4 Hz. A 6 Hz spread would also satisfy the bound. The 4 Hz figure describes a width. To describe an audible tone centered at a positive pitch, use its complex envelope around that carrier, or the corresponding positive-frequency signal. A real microphone recording also has a mirror peak at the negative frequency. The width bound uses the intensity distribution of the signal representation you choose. <a href="explore-cerm.html#fourier-math">Work through a shorter pulse</a>.</p>
+      </section>
+
+      <section id="operators">
+        <h2>How does a quantum state enter the calculation?</h2>
+        <p>Prepare an electron the same way many times and record where it arrives on a screen. In quantum mechanics the letter ψ, pronounced “psi,” represents a <strong>probability amplitude</strong>. Its phase affects how different paths interfere. The squared magnitude |ψ|² gives the probability density at a position. Adding that density over a strip of the screen gives the probability that a detection lands in the strip. This gives us a distribution whose width we can calculate.</p>
+        <p>An <strong>operator</strong> is a rule acting on a state. An observable, such as position or momentum, has an associated operator. When you combine two operators, the order can matter. Try an ordinary calculation first. Call doubling a number A and adding one B. Start at 3. Doing B and then A gives 8. Doing A and then B gives 7.</p>
+        <div class="math-line">[A, B] = AB − BA</div>
+        <p>Read each pair from right to left. The square brackets, called a <strong>commutator</strong>, tell us to compare the two orders by subtracting one result from the other. The calculator example explains the notation. In quantum physics a pair of observable operators with a known commutator can give a lower bound on the product of the two measurement spreads.</p>
+      </section>
+
+      <section id="bound">
+        <h2>What plays the partner to a geometric clock?</h2>
+        <p>CERM finds a pair in a simplified calculation with uniform cells treated independently and accumulated history (Chronos) held fixed. One member is a clock reading built from geometric variables. Call its volume-normalized reading <i>T</i>. The other member, <i>R</i>, measures curvature in the same cell. The gravitational equations pair these quantities. Quantizing that pair and averaging uniformly over a fixed representative volume <i>V</i> gives a commutator we can use.</p>
+        <div class="math-line">[T, R] = i L<sub>P</sub>/V</div>
+        <p>Here <i>i</i> is the imaginary unit (i² = −1) and L<sub>P</sub> is the Planck length. The magnitude of this coefficient is L<sub>P</sub>/V. Half its magnitude sets the bound on the spreads.</p>
+        <div class="math-line">ΔT × ΔR ≥ L<sub>P</sub>/(2V)</div>
+        <p>Imagine repeated preparations of the same cell. Use one set of trials to build the clock distribution and a second set to build the curvature distribution. At fixed volume, halving the clock width doubles the minimum curvature width allowed by this equation. This is CERM’s quantum-geometric uncertainty principle (QGUP). The clock reading is in geometric units. Converting it to the seconds on a laboratory clock involves the clock’s dynamics.</p>
+        <p>A preparation has a curvature spread of 9 units when the bound requires at least 4. If a new preparation halves the clock width and still has a curvature spread of 9, has it violated the bound?</p>
+        <details>
+          <summary>Check your reasoning</summary>
+          <p>The new minimum is 8. A spread of 9 still clears it. Knowing the minimum tells you which preparations the bound rules out. Finding the actual spread and the curvature around which the readings cluster requires the state itself.</p>
+        </details>
+        <p><a href="explore-cerm.html#qgup-math">Calculate the uncertainty in a cell of known volume</a> or <a href="cosmic-wavepacket.html#ch-3">change the widths in the geometric-clock demonstration</a>.</p>
+      </section>
+      <section id="applications"><h2>Use this in CERM</h2>
+        <ul>
+          <li><a href="explore-cerm.html#fourier-math">Fourier opposites</a></li>
+          <li><a href="explore-cerm.html#qgup-math">The geometric uncertainty principle</a></li>
+          <li><a href="explore-cerm.html#seed-math">Preparing an aeon</a></li>
+          <li><a href="explore-cerm.html#dirac-math">The electron wave</a></li>
+        </ul>
+      </section>
+      <nav class="pager" aria-label="Continue reading"><a href="math-momentum-and-constraints.html">← Momentum, constraints and internal clocks</a><a href="math-energy-and-expansion.html">Energy balance and cosmic expansion →</a></nav>
+    </article>
+  </div>
+</main>
+<footer><nav class="wrap" aria-label="More from CERM"><a href="index.html">Research hub</a><a href="math-foundations.html">Math foundations</a><a href="unfreezing-time-and-mass.html">Unfreezing Time and Mass</a><a href="sitemap-cerm.xml">Sitemap</a></nav></footer>
+</body></html>
