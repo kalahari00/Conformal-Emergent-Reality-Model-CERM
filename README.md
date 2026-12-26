@@ -74,11 +74,11 @@ Topics: Optional geometric inflation · Ricci curvature · Weyl curvature · QGU
 
 ### [Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html)
 
-*A Lean Proof via Rees Algebras and Projective Bundles* · Salman Akhtar · v1.0
+*A Lean Proof via Rees Algebras and Projective Bundles* · Salman Akhtar · v1.0 · Published on Zenodo 26 December 2026
 
 What can an observer infer from a few measurements? That question in CERM led to an independent problem in positive geometry. Two different inputs give the same value, 19.695. Halfway between them the value drops to 19.5. That small dip rules out a property Aluffi asked about. The paper constructs counterexamples in every degree from two upward and shows how sixteen distinct Segre series can share one numerator.
 
-[Explore the four questions](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html#guide) · [Slice the cone](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html#slice) · [Read the PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Beyond_Positivity_v1.0.pdf) · [Zenodo DOI 10.5281/zenodo.25667359](https://doi.org/10.5281/zenodo.25667359)
+[Explore the four questions](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html#guide) · [Slice the cone](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html#slice) · [Read the PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Beyond_Positivity_v1.0.pdf) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25667359) · [Latest version](https://doi.org/10.5281/zenodo.25667358)
 
 **Proofs and verification** · [Lean 4 proofs for the two examples](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity/Beyond_Positivity_Aluffi_v1.0_Lean.zip) · [Lean 4 proofs for Appendix A](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity/Segre_Appendix_A_Lean.zip) · [Python checks for Appendices B–D](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity/Segre_Appendices_BCD_Checks.zip)
 
