@@ -29,6 +29,7 @@
     <a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a>
     <div class="nav-links">
       <a href="index.html#mathematics">Mathematics</a>
+      <a href="#video">Video</a>
       <a href="#guide">Mind map</a>
       <a href="#slice">3D cone</a>
       <a href="#proofs">PDF &amp; proofs</a>
@@ -91,6 +92,39 @@
         </div>
         <p class="chart-note">The vertical scale magnifies the dip of 0.195. <a href="#midpoint">Why does it matter?</a></p>
       </figure>
+    </div>
+  </section>
+  <section id="video" aria-labelledby="video-title">
+    <div class="wrap">
+      <div class="film-row">
+        <div class="film-intro">
+          <p class="eyebrow">Video introduction · 5:10</p>
+          <h2 id="video-title">The Blueprint of a Disproof</h2>
+          <p>Why does the graph above dip in the middle when every term is positive? Watch how two examples overturn Aluffi’s conjecture.</p>
+          <p>At 3:09, the video introduces the cone. <a href="#slice">Rotate the 3D model</a> to see what each of the four pieces adds to the numerator.</p>
+          <a class="button" href="https://youtu.be/9re1Qi60QEg">Watch on YouTube</a>
+        </div>
+        <div class="film-frame">
+          <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/9re1Qi60QEg?rel=0"
+            title="The Blueprint of a Disproof: Counterexamples to Aluffi’s Lorentzian Conjecture"
+            width="640" height="360" referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        </div>
+      </div>
+      <aside class="film-notes" aria-label="Three details from the paper">
+        <div>
+          <h3><a href="https://youtu.be/9re1Qi60QEg?t=37" aria-label="Watch at 0:37 on YouTube">0:37</a> The quadratic test</h3>
+          <p>For a Lorentzian quadratic, the Hessian has at most one strictly positive eigenvalue. Zeros are allowed. Both examples have two positive eigenvalues.</p>
+        </div>
+        <div>
+          <h3><a href="https://youtu.be/9re1Qi60QEg?t=128" aria-label="Watch at 2:08 on YouTube">2:08</a> Why five factors?</h3>
+          <p>For three nonconstant monomial generators, five projective factors are the minimum for a counterexample. Some five-factor examples still pass.</p>
+        </div>
+        <div>
+          <h3><a href="https://youtu.be/9re1Qi60QEg?t=249" aria-label="Watch at 4:09 on YouTube">4:09</a> What Lean checks</h3>
+          <p>Lean 4 verifies the numerator identities and the failure of the test in both examples. The paper proves the geometric link to Chow classes.</p>
+        </div>
+      </aside>
     </div>
   </section>
   <section class="section wrap" id="guide" aria-labelledby="guide-title">
