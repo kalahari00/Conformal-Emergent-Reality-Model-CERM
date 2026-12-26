@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators | Salman Akhtar</title>
+  <meta name="description" content="Try the midpoint test and explore four questions behind Salman Akhtar’s counterexamples to Aluffi’s Lorentzian conjecture. Includes the paper, Lean proofs and Python checks.">
+  <meta name="author" content="Salman Akhtar">
+  <meta name="theme-color" content="#091627">
+  <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators">
+  <meta property="og:description" content="Try the midpoint test and explore four questions behind Salman Akhtar’s counterexamples to Aluffi’s Lorentzian conjecture. Includes the paper, Lean proofs and Python checks.">
+  <meta property="og:url" content="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html">
+  <meta name="citation_author" content="Akhtar, Salman">
+  <meta name="citation_title" content="Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators">
+  <meta name="citation_doi" content="10.5281/zenodo.25667359">
+  <meta name="citation_pdf_url" content="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Beyond_Positivity_v1.0.pdf">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://doi.org/10.5281/zenodo.25667359", "url": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html", "headline": "Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators", "alternativeHeadline": "A Lean Proof via Rees Algebras and Projective Bundles", "identifier": "10.5281/zenodo.25667359", "version": "1.0", "author": {"@type": "Person", "name": "Salman Akhtar", "sameAs": "https://orcid.org/0009-0000-8105-9597"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Beyond_Positivity_v1.0.pdf", "encodingFormat": "application/pdf"}, "isAccessibleForFree": true, "inLanguage": "en", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+  <link rel="stylesheet" href="assets/beyond-positivity.css">
+  <script defer src="assets/beyond-positivity.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a>
+    <div class="nav-links">
+      <a href="index.html#mathematics">Mathematics</a>
+      <a href="#guide">Mind map</a>
+      <a href="#slice">Cone slices</a>
+      <a href="#proofs">PDF &amp; proofs</a>
+      <a href="#citation">Cite</a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Algebraic geometry · Research preprint v1.0</p>
+        <h1>Beyond Positivity<span class="punctuation">:</span> <span class="full-title">Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators</span></h1>
+        <p class="subtitle">A Lean Proof via Rees Algebras and Projective Bundles</p>
+        <p class="byline">Salman Akhtar · Manuscript dated 25 December 2026</p>
+        <div class="actions">
+          <a class="button primary" href="#guide">Explore the mind map <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#proofs">Paper &amp; Lean proofs</a>
+        </div>
+        <a class="record" href="https://doi.org/10.5281/zenodo.25667359">Zenodo · 10.5281/zenodo.25667359</a>
+      </div>
+      <figure id="experiment" aria-labelledby="test-name">
+        <figcaption>
+          <h2 id="test-name">A dip that settles a question</h2>
+          <p>Two settings with positive inputs give the same result. If the conjecture held, every point between them would have to stay at least that high. Look at the middle.</p>
+        </figcaption>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" role="img" aria-labelledby="plot-title plot-description">
+  <title id="plot-title">The midpoint test</title>
+  <desc id="plot-description">At the two ends the result is 19.695. At the midpoint it is 19.5, below the minimum required by log-concavity. The vertical scale shows the small difference in detail.</desc>
+  <defs>
+    <linearGradient id="dip-fill" x2="0" y2="1">
+      <stop stop-color="#71d9be" stop-opacity=".06"/><stop offset="1" stop-color="#71d9be" stop-opacity=".3"/>
+    </linearGradient>
+  </defs>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <g stroke="#364d68" stroke-width="1">
+      <path d="M53 48V199M240 48V199M427 48V199M53 199H427" />
+      <path stroke-dasharray="2 6" d="M53 88H427M53 128H427M53 168H427" />
+    </g>
+    <path d="M53 48Q240 288 427 48Z" fill="url(#dip-fill)"/>
+    <path d="M53 48H427" stroke="#ffcf83" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M53 48Q240 288 427 48" stroke="#9ce8d1" stroke-width="4" fill="none"/>
+    <g fill="#ffcf83" font-size="18" font-weight="600">
+      <circle cx="53" cy="48" r="5"/><circle cx="427" cy="48" r="5"/>
+      <text x="53" y="30">19.695</text><text x="427" y="30">19.695</text>
+    </g>
+    <text x="240" y="30" fill="#ffdb9e" font-size="16">Required minimum</text>
+    <circle cx="240" cy="168" r="5" fill="#9ce8d1"/>
+    <text x="240" y="142" fill="#b7ffeb" font-size="26" font-weight="600">19.5</text>
+    <g fill="#dae7f5" font-size="17">
+      <text x="53" y="227">Start</text><text x="240" y="227">Midpoint</text><text x="427" y="227">End</text>
+    </g>
+  </g>
+  <circle id="cursor" cx="240" cy="168" r="8" fill="#fff" stroke="#18584f" stroke-width="3"/>
+</svg>
+        <div id="controls" hidden>
+          <label for="mix">Move the slider to change both inputs, x and y</label>
+          <input type="range" id="mix" min="0" max="100" step="5" value="50">
+          <output for="mix" id="values"><span>x = 1</span><span>y = 1</span><strong>Result 19.5</strong></output>
+        </div>
+        <p class="chart-note">The vertical scale magnifies the dip of 0.195. <a href="#midpoint">Why does it matter?</a></p>
+      </figure>
+    </div>
+  </section>
+  <section class="section wrap" id="guide" aria-labelledby="guide-title">
+    <p class="eyebrow">Interactive mind map</p>
+    <h2 id="guide-title">The idea in four questions</h2>
+    <p class="intro">Choose a question for a short example. Open the details below it to follow the mathematics.</p>
+    <div class="guide-grid">
+      <nav class="map" aria-label="Ideas in Beyond Positivity">
+        <div class="root">Is positivity enough?</div>
+        <div class="tree" id="branches">
+        <a href="#midpoint"><span>01</span>Why does the dip matter?</a>
+        <a href="#pairs"><span>02</span>What causes the dip?</a>
+        <a href="#sixteen"><span>03</span>What gets lost?</a>
+        <a href="#lean"><span>04</span>How do we know?</a>
+      </div>
+      </nav>
+      <div class="reader">
+        <article id="midpoint" tabindex="-1">
+  <p class="eyebrow">Idea 1 of 4</p>
+  <h3>Try it with two numbers</h3>
+  <p>Square 1 and 3 and add the answers. You get 10. Swap the numbers and you still get 10. Now take the average of each input. Both are 2. What happens to the answer?</p>
+  <div class="calculation"><span>1² + 3² = 10</span><strong>2² + 2² = 8</strong><span>3² + 1² = 10</span></div>
+  <p>Everything stayed positive, but the middle dipped. Paolo Aluffi asked whether certain formulas from geometry always have a stronger property called <strong>Lorentzianity</strong>. For these formulas, that property would rule out exactly this kind of dip on positive inputs.</p>
+  <p class="takeaway">In the paper’s first example both ends give 19.695 and the midpoint gives 19.5. That one dip is enough to answer Aluffi’s question. The paper goes on to construct counterexamples in every degree from two upward.</p>
+  <details><summary>Which geometric formulas did Aluffi ask about?</summary>
+    <p>Paolo Aluffi asked about a special class of formulas that come from geometry. A <strong>Segre zeta function</strong>, written ζ, collects information about where equations vanish together. Write 1 − ζ as a fraction using the denominator fixed by the equations. The expression on top is its <strong>numerator</strong>.</p>
+  <p>After two standard adjustments, must this numerator always be <strong>Lorentzian</strong>? Here is one consequence of that property. If two settings use only positive inputs and give the same result, every setting on the straight line between them must give at least that result.</p>
+    <p><strong>Homogenizing</strong> gives every term the same total degree. For instance, 1 + x + xy becomes t₀² + t₀x + xy. Setting t₀ to 1 recovers the original expression.</p>
+    <p><strong>Factorial normalization</strong> divides each coefficient by the factorials of the exponents in its term. For a quadratic this halves the coefficients of squares and leaves products of two different variables unchanged.</p>
+    <p>Aluffi’s separate result on sectional log-concavity concerns the coefficients before normalization. The counterexample leaves that result intact.</p>
+  </details>
+  <details><summary>How do we get 19.695 and 19.5?</summary>
+    <p>For a positive <strong>log-concave</strong> function, the value at the midpoint must be at least the geometric mean of the endpoint values. When both ends have the same value, their geometric mean is that value too. Every Lorentzian polynomial in this example’s setting must pass this test.</p>
+  <p>We can move all six inputs with two controls. Let <em>x</em> set t₀, t₃ and t₅ together. Let <em>y</em> set t₁, t₂ and t₄ together. After normalization the first numerator becomes</p>
+  <p class="formula">F(x, y) = 7.5x² + 9xy + 3y².</p>
+  <table><caption>Three exact evaluations</caption><thead><tr><th scope="col">Setting</th><th scope="col">x</th><th scope="col">y</th><th scope="col">F</th></tr></thead><tbody>
+    <tr><th scope="row">Start</th><td>0.5</td><td>1.8</td><td>19.695</td></tr>
+    <tr class="highlight"><th scope="row">Halfway</th><td>1</td><td>1</td><td>19.5</td></tr>
+    <tr><th scope="row">End</th><td>1.5</td><td>0.2</td><td>19.695</td></tr>
+  </tbody></table>
+  </details>
+  <details><summary>How does the curvature proof work?</summary>
+    <p>A Hessian is a table of second derivatives. Its eigenvalues describe how the surface bends along its principal directions. A quadratic with nonnegative coefficients passes the Lorentzian test if at most one eigenvalue is strictly positive. Zero does not count.</p>
+    <p>For the full six-input formula, four eigenvalues are −1. The other two have sum 7 and product 1, so both are positive. You can see the upward bend in a whole plane by rewriting the formula as 3(y + 1.5x)² + 0.75x². It is positive except at the origin.</p>
+  </details>
+  <details><summary>Could a limit of Lorentzian quadratics still work?</summary>
+    <p>In the same two controls, take u = (1, −1) and v = (−1, 2). The values at u, v and u + v are 1.5, 1.5 and 3. Since the last value is the sum of the first two, the mixed term vanishes in this basis. The whole plane bends upward, and a small change to the coefficients preserves that fact. This excludes even limits of quadratics with only one positive eigenvalue.</p>
+  </details>
+</article>
+<article id="pairs" tabindex="-1">
+  <p class="eyebrow">Idea 2 of 4</p>
+  <h3>Look for what the products share</h3>
+  <p>Here are the three products in the first example. The little numbers name the variables. Each product has something of its own, and two variables appear more than once.</p>
+  <div class="calculation"><span>x₄<strong>x₅</strong></span><span>x₂<strong>x₃</strong></span><span>x₁<strong>x₃x₅</strong></span></div>
+  <p>Look at x₅. Setting it to zero makes both the first and third products zero. Now set x₂ to zero. That takes care of the second product too. Can you find another pair that works?</p>
+  <div class="experiment" id="pair-game" hidden>
+    <fieldset><legend>Choose two variables to set to zero</legend>
+      <div class="choices" id="variables">
+        <label><input type="checkbox" value="1">x₁</label>
+        <label><input type="checkbox" value="2" checked>x₂</label>
+        <label><input type="checkbox" value="3">x₃</label>
+        <label><input type="checkbox" value="4">x₄</label>
+        <label><input type="checkbox" value="5" checked>x₅</label>
+      </div>
+    </fieldset>
+    <p class="small">Choosing a third replaces the first one you selected.</p>
+    <div class="products"><span data-vars="45">x₄x₅</span><span data-vars="23">x₂x₃</span><span data-vars="135">x₁x₃x₅</span></div>
+    <p id="pair-result" role="status"></p>
+    <button id="clear-pair" type="button">Clear selection</button>
+  </div>
+  <p class="takeaway">For triples like this, the Lorentzian test fails exactly when each product has a variable of its own and at least two variables are shared. Here x₃ and x₅ are shared.</p>
+  <details><summary>Which three pairs work, and why count them?</summary>
+    <p>Out of ten possible pairs, exactly three work. They are (2, 5), (3, 4) and (3, 5). Mathematicians call them <strong>hitting sets</strong> because each pair hits every product.</p>
+  <p class="takeaway">Each successful pair contributes one term. Together they give t₂t₅ + t₃t₄ + t₃t₅, the entire degree-two part of the Segre series for <em>I</em>.</p>
+  <p>Setting x₁, x₂ and x₄ to zero also works, but it takes three conditions. That combination does not contribute in degree two. For these three generators the cubic terms in the fraction cancel when we form 1 − ζ. The calculation with pairs then gives the same numerator as the geometric calculation.</p>
+  </details>
+  <details><summary>When does the rule about sharing apply?</summary>
+    <p>Start with three products where no variable repeats inside a product. This is what <strong>squarefree</strong> means. Assume each product is needed, no variable appears in all three, and each variable belongs to its own projective factor.</p>
+  <p>Call a variable <strong>private</strong> if just one product uses it and <strong>shared</strong> if two use it. Here is the first example again.</p><table><caption>Where each variable appears</caption>
+    <thead><tr><th scope="col">Product</th><th scope="col">Private</th><th scope="col">Shared</th></tr></thead>
+    <tbody><tr><th scope="row">x₄x₅</th><td>x₄</td><td>x₅</td></tr><tr><th scope="row">x₂x₃</th><td>x₂</td><td>x₃</td></tr><tr><th scope="row">x₁x₃x₅</th><td>x₁</td><td>x₃, x₅</td></tr></tbody>
+  </table>
+  <p class="takeaway">The test fails exactly when every product has a private variable and there are at least two distinct shared variables. This example has three private variables and two shared ones.</p>
+  <p>Remove x₅ from both places where it appears. The products become x₄, x₂x₃ and x₁x₃. Each still has a private variable, but now only x₃ is shared. The normalized numerator passes.</p>
+  </details>
+  <details><summary>Why are five projective factors needed?</summary>
+    <p>Imagine giving each variable a colour. Variables with the same colour belong to the same projective space. When counting degrees, their contributions go into the same column. The number of colours is the number of <strong>projective factors</strong>.</p>
+  <p>The first example uses five colours. Three private variables and two shared ones explain that count in the squarefree setting. But could higher powers or several variables of one colour get around it?</p>
+  <p>The paper derives a formula that allows arbitrary powers in the three products. It accounts for pairs of variables whose largest and smallest powers occur in opposite products. It then checks the curvature after combining the columns of each colour.</p>
+  <p class="takeaway">For three nonconstant monomials, four or fewer projective factors always pass. Five are enough for failure. The extra symbol t₀ used to balance degrees is not a sixth projective factor.</p>
+  <p><strong>What changes when we combine two columns?</strong></p>
+    <p>If two variables belong to different factors, their product contributes a term such as t₁t₂. If we give them the same label, that term becomes t₁². Normalization then halves its coefficient. Grouping before normalization can change how the surface bends.</p>
+  
+  </details>
+</article>
+<article id="sixteen" tabindex="-1">
+  <p class="eyebrow">Idea 3 of 4</p>
+  <h3>One numerator can hide sixteen series</h3>
+  <p>Look at 1/2 and 1/3. Both have the same number on top, the <strong>numerator</strong>. Knowing only that number leaves you unable to tell the fractions apart.</p>
+  <p>The paper finds a similar loss of information in geometry. Begin with x₁, x₂ and x₃. Two more variables, <em>a</em> and <em>b</em>, can each go into every product or skip just one. Try changing where they go.</p>
+  <div class="experiment" id="family" hidden>
+    <fieldset><legend>Where should each variable go?</legend>
+      <div class="selects">
+        <label>Variable a<select id="omit-a"><option value="0">In all three</option><option value="1">Skip product 1</option><option value="2">Skip product 2</option><option value="3" selected>Skip product 3</option></select></label>
+        <label>Variable b<select id="omit-b"><option value="0">In all three</option><option value="1">Skip product 1</option><option value="2" selected>Skip product 2</option><option value="3">Skip product 3</option></select></label>
+      </div>
+    </fieldset>
+    <div role="status" aria-atomic="true">
+      <div id="new-products" class="calculation"></div>
+      <p id="explain-choice"></p>
+      <details><summary>See the terms that give it away</summary><p id="mixed"></p>
+      <p id="recovery"></p></details>
+    </div>
+    <div class="presets"><button type="button" data-example="32">Skip different products</button><button type="button" data-example="00">Include both everywhere</button></div>
+  </div>
+  <p class="takeaway">Four choices for <em>a</em> times four for <em>b</em> give sixteen different series. Call each series ζ. The fraction for 1 − ζ has the same numerator every time. Looking at the terms of degree two in the series tells us exactly where each variable went.</p>
+  <details><summary>How can we recover a missing variable?</summary>
+    <p>Here <em>a</em> = x₄ and <em>b</em> = x₅. The Segre series, written ζ, records information about where the products vanish together.</p><p>For example, if <em>a</em> skips the third product and <em>b</em> skips the second, the three products are x₁ab, x₂a and x₃b. That is the first example from the paper after exchanging labels 3 and 4. Include both everywhere and you get the second example.</p><p>In the degree-two part of the series, a term pairing product 3 with <em>a</em> tells us that <em>a</em> skipped product 3. A similar term for product 2 tells us where <em>b</em> is missing. If no such term appears for a variable, that variable went into every product.</p>
+  </details>
+  <details><summary>How does the second example work?</summary>
+    <p>Start with x₁, x₂ and x₃. Their normalized numerator passes the test. Multiply all three by x₄x₅ and call the new ideal <em>J</em>.</p>
+  <div class="calculation"><span>x₁x₄x₅</span><span>x₂x₄x₅</span><span>x₃x₄x₅</span></div>
+  <p>Now setting just x₄ to zero makes all three products vanish. So does setting just x₅ to zero. In the first example, no single variable could do this. The difference shows up immediately in the series. Its linear part changes from zero to t₄ + t₅.</p>
+  <p class="takeaway">Yet swapping the labels 3 and 4 in the first numerator gives the second numerator exactly. The same two positive eigenvalues come back. The numerator alone has lost information about the equations.</p>
+  <p><strong>Why can a common multiplier matter?</strong></p>
+    <p>In the original numerator, replace t₀ by t₀ + t₄ + t₅. Expanding the square produces new cross terms. Normalization halves square terms and keeps cross terms intact. Doing the expansion first leaves an extra t₀t₄ + t₀t₅ + t₄t₅ compared with normalizing first. The order changes the answer.</p>
+  
+  </details>
+  <details><summary>Why does this reach every degree?</summary>
+    <p>With m products and s shared variables, each shared variable has m + 1 choices. The resulting (m + 1)<sup>s</sup> series exhaust the possibilities for this numerator on these labelled factors, even allowing more general equations with the prescribed denominator.</p>
+    <p>For m ≥ 3 the numerator has degree m − 1. In this family, failure begins at two shared variables. Taking suitable derivatives of higher-degree examples brings back the same quadratic obstruction.</p>
+  </details>
+</article>
+<article id="lean" tabindex="-1">
+  <p class="eyebrow">Idea 4 of 4</p>
+  <h3>Calculate the same answer two ways</h3>
+  <p>Imagine finding the area of a rectangle by multiplying its sides, then checking by counting the squares inside it. The paper takes a similar approach to the formula at the heart of the counterexample.</p>
+  <p><strong>From a shape.</strong> The three products describe a shape called a cone. Split it into simpler pieces and add their contributions. <a href="#slice">See how to slice the cone ↓</a></p>
+  <p><strong>From multiplication.</strong> Track how the products combine. A repeating rule explains why all the higher terms cancel when we clear the denominator.</p>
+  <p class="takeaway">Both routes give the same numerator for each example. Lean, a computer proof assistant, checks the algebra step by step. The written proof explains why the algebra represents the geometry.</p>
+  <details><summary>How do three products become a cone?</summary>
+    <p>Take five variables. Form the three products below. Each product is called a <strong>generator</strong>. Together they generate the first ideal, called <em>I</em>. We care about where all three products equal zero.</p>
+  <div class="calculation"><span>x₄x₅</span><span>x₂x₃</span><span>x₁x₃x₅</span></div>
+  <p>Record which variables appear in each product. For x₄x₅ the record is (0, 0, 0, 1, 1). Put a 1 in front to mark it as one generator. The resulting list describes an arrow in six dimensions.</p>
+  <p>Take the three arrows and five more for the individual variables. Stretch them by any nonnegative amounts and add them. All the points you can reach form a <strong>cone</strong>.</p>
+  <p class="takeaway">Think of finding the area of a polygon by cutting it into triangles. Here the cone splits into four simpler cones. Each gives one product to add to the numerator.</p>
+  <p><strong>How does a piece contribute?</strong></p>
+    <p>Each piece uses six of the eight arrows. The two it leaves out supply the two factors to multiply. One piece leaves out the arrows for x₂ and x₄, so it contributes t₂t₄. All four pieces have weight one.</p>
+    <p>The t’s track degrees. Set U = t₀ + t₃ + t₅ and V = t₁ + t₂ + t₄. The four contributions simplify to the same expression obtained by counting pairs.</p>
+    <p class="formula">R = U² + UV + t₁t₂ + t₁t₄ + t₂t₄</p>
+  
+  </details>
+  <details><summary>How can a rule check infinitely many terms?</summary>
+    <p>Imagine multiplying 1 + r + r² + r³ + … by 1 − r. Each term after the first cancels against a shifted copy of the one before it. Once you know the rule, you know what happens at the millionth term.</p>
+  <p class="formula">(1 − r)(1 + r + r² + …) = 1</p>
+  <p>The paper finds a more involved cancellation rule for each example. It begins by tracking how the generators multiply. Different expressions can describe the very same product. The <strong>Rees algebra</strong> records those relationships so we can count each result once.</p>
+  <p>The next step uses a <strong>projective bundle</strong>. Think of attaching to each point the possible ratios of the three generators. Keeping the limiting ratios also captures what happens where all three vanish. The geometry gives a rule expressing later coefficients in terms of earlier ones. Such a rule is called a <strong>recurrence</strong>.</p>
+  <p class="takeaway">Multiplying 1 − ζ by its prescribed denominator cancels every term above degree two. This independently derives the same numerator as the cone calculation, including the fact that it stops at degree two.</p>
+  <p><strong>What is a repeated expression?</strong></p>
+    <p>Use A for the first product x₄x₅ and B for the second product x₂x₃, each with the same extra marker tracking one generator. Then x₂x₃A and x₄x₅B represent exactly the same thing. The proof gives rewriting rules and proves they lead to a unique final expression for each product.</p>
+  
+  </details>
+  <details><summary>What exactly did Lean verify?</summary>
+    <p>Checking a million cases still leaves the next case open. Lean is a proof assistant. It checks that each step in a formal argument follows from the rules and earlier steps. A proof about every term of a series can therefore cover infinitely many terms.</p>
+  <p><strong>The two examples.</strong> Starting with the powers of the variables in each product, Lean checks both calculations of the numerator, their agreement, and the failure of the Lorentzian condition. That includes the exact midpoint comparison.</p>
+  <p><strong>The larger family.</strong> The second Lean project checks the general algebra, the count of distinct series, recovery of the missing factors from degree two and the threshold at two shared variables.</p>
+  <p class="takeaway">The written proof connects the algebra to geometric objects called Chow classes. It also proves the classification and the five-factor minimum. Separate Python programs check examples from the last three appendices.</p>
+  <p><strong>Where do the formal proofs start?</strong></p>
+    <p>In the first archive, <code>SegreProof.counterexamples</code> combines the calculations and <code>SegreProof.both_fail</code> states the two failures. The second project starts in <code>SegreAppendix.lean</code>. Both include a README and scripts for reproducing the checks.</p>
+  
+  </details>
+</article>
+        <div class="advance" hidden>
+          <a href="#guide" class="return">All topics ↑</a>
+          <a href="#pairs" id="next">Next idea →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section geometry" id="slice" aria-labelledby="slice-title">
+    <div class="wrap">
+      <p class="eyebrow">A visual proof guide</p>
+      <h2 id="slice-title">How to slice a cone</h2>
+      <p class="intro">A cone can have straight edges. Imagine four light rays leaving the same point and passing through the corners of a square. The light between them fills a cone.</p>
+      <div class="slices">
+        <figure aria-labelledby="cut-title">
+          <figcaption>
+            <h3 id="cut-title">1. Make a flat cut</h3>
+            <p>Hold a sheet of paper parallel to the square. The patch of light is also a square. Move it farther from the tip and the square grows.</p>
+          </figcaption>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 326" role="img" aria-labelledby="cone-title cone-desc">
+            <title id="cone-title">Cutting a square cone across its rays</title>
+            <desc id="cone-desc">A cut across four rays makes a square shown in perspective. Its diagonal splits it into two triangles. Each triangle and the tip determine a simpler cone.</desc>
+            <defs>
+              <linearGradient id="light-front" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#8aebd1" stop-opacity=".35"/><stop offset="1" stop-color="#8aebd1" stop-opacity=".02"/>
+              </linearGradient>
+              <linearGradient id="light-back" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#76b2f0" stop-opacity=".6"/><stop offset="1" stop-color="#76b2f0" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M46.1 191L245 22L443.9 237.8L294.4 289.8Z" fill="url(#light-back)"/>
+            <path d="M245 22L195.6 139" stroke="#96abbf" stroke-width="2" stroke-dasharray="6 6"/>
+            <path d="M46.1 191L245 22L294.4 289.8Z" fill="url(#light-front)"/>
+            <path d="M245 22L443.9 237.8L294.4 289.8Z" fill="url(#light-front)" opacity=".55"/>
+            <g stroke="#9bbad3" stroke-width="2" fill="none">
+              <path d="M46.1 191L245 22L443.9 237.8"/>
+              <path d="M46.1 191L17.8 215M443.9 237.8L472 268.3M294.4 289.8L299.7 318.6" stroke-dasharray="5 7"/>
+            </g>
+            <g id="cut-plane" transform="translate(245 22) scale(1) translate(-245 -22)">
+              <path d="M92 152L207 112L398 188L283 228Z" fill="#5bc8af" stroke="#e0fbff" stroke-width="2.5"/>
+              <g id="cut-diagonal">
+                <path d="M92 152L207 112L398 188Z" fill="#ffcc7e" stroke="#fff1d6" stroke-width="2"/>
+                <path d="M92 152L398 188" stroke="#12253c" stroke-width="3.5" stroke-dasharray="8 5"/>
+              </g>
+              <g fill="white" stroke="#163047" stroke-width="2">
+                <circle cx="92" cy="152" r="5"/><circle cx="207" cy="112" r="5"/><circle cx="398" cy="188" r="5"/><circle cx="283" cy="228" r="5"/>
+              </g>
+            </g>
+            <path d="M245 22L294.4 289.8" stroke="#d9f5ff" stroke-width="2"/>
+            <circle cx="245" cy="22" r="6" fill="#fff8d8"/>
+            <path d="M257 22H300" stroke="#b1c9e2"/>
+            <text x="310" y="28" font-size="19" fill="#fff">Tip</text>
+          </svg>
+          <div class="cut-controls" hidden>
+            <label for="height">Distance from the tip</label>
+            <input type="range" min="45" max="120" step="5" value="100" id="height">
+            <label><input type="checkbox" checked id="divide"> Split the square along a diagonal</label>
+          </div>
+          <p class="lesson">Draw one diagonal across the square. Each triangle, joined back to the tip, gives a simpler cone. Dividing a shape this way is called <strong>triangulation</strong>.</p>
+        </figure>
+        <figure aria-labelledby="real-title">
+          <figcaption>
+            <h3 id="real-title">2. Find the four pieces</h3>
+            <p>The first example has a six-dimensional cone. Hold four coordinates fixed and let two vary. This flat window cuts through all four pieces.</p>
+          </figcaption>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 326" role="img" aria-labelledby="slice-graph-title slice-graph-desc">
+            <title id="slice-graph-title">An exact slice of the first example</title>
+            <desc id="slice-graph-desc">Cell 1 lies at the left. Cell 2 is at the upper right. Cells 3 and 4 fill the space between them, meeting along a diagonal. Each contributes a product listed below.</desc>
+            <g fill="#dbe9f6" font-size="18" text-anchor="middle">
+              <text x="72" y="290">0</text><text x="192" y="290">½</text><text x="312" y="290">1</text><text x="432" y="290">1½</text>
+              <text x="51" y="272">½</text><text x="51" y="152">1</text><text x="48" y="32">1½</text>
+              <text x="252" y="317" font-size="22">x₂</text><text x="19" y="151" font-size="22">x₃</text>
+            </g>
+            <g stroke="#12253c" stroke-width="3" stroke-linejoin="round" fill="#12253c" font-size="30" font-weight="700" text-anchor="middle">
+              <g data-region="1"><path fill="#9ce8d1" d="M72 26H192V266H72Z"/><text stroke="none" x="132" y="156">1</text></g>
+              <g data-region="2"><path fill="#ffcf83" d="M312 26H432V146H312Z"/><text stroke="none" x="372" y="96">2</text></g>
+              <g data-region="3"><path fill="#9acfff" d="M192 26H312V146L192 266Z"/><text stroke="none" x="247" y="116">3</text></g>
+              <g data-region="4"><path fill="#d1bafd" d="M192 266L312 146H432V266Z"/><text stroke="none" x="345" y="218">4</text></g>
+            </g>
+          </svg>
+          <p class="piece-prompt">Each piece uses six of the eight rays. The two left out give the term to add.</p>
+          <div class="pieces" aria-label="Contributions from the four pieces">
+            <span data-piece="1"><b>1</b> t₂t₄</span>
+            <span data-piece="2"><b>2</b> AC</span>
+            <span data-piece="3"><b>3</b> t₂C</span>
+            <span data-piece="4"><b>4</b> t₃C</span>
+          </div>
+          <p class="lesson" id="contribution" role="status">Adding the four products gives the numerator. The areas in this window play no role in the sum.</p>
+        </figure>
+      </div>
+      <div class="equation">
+        <p class="eyebrow">Add the four contributions</p>
+        <p class="sum">R = <span>t₂t₄</span> + <span>AC</span> + <span>t₂C</span> + <span>t₃C</span></p>
+        <p>Here A = t₀ + t₄ + t₅ and C = t₀ + t₁ + t₃ + t₅. This gives the numerator before normalization. Each piece has weight one. Its area in the drawing does not determine its weight.</p>
+      </div>
+      <details>
+        <summary>How was the exact slice drawn?</summary>
+        <p>The first illustration uses an ordinary three-dimensional cone. The second diagram uses the actual cone for the first example. In this diagram the x’s are coordinates of a point in the cone. The t’s in the formula track degrees.</p>
+        <p>Fix x₀ = x₁ = x₅ = 1 and x₄ = ½. Show 0 ≤ x₂ ≤ 1½ and ½ ≤ x₃ ≤ 1½. The horizontal axis is x₂ and the vertical axis is x₃. This rectangle shows a bounded part of an unbounded slice.</p>
+        <p>The rule for the coefficient of ray C is max(0, ½ − x₂). It is positive to the left of x₂ = ½, giving piece 1. On the right, compare 1, x₂ and x₃. If 1 is smallest, we are in piece 2. If x₂ is smallest, we are in piece 3. If x₃ is smallest, we are in piece 4. Ties trace the shared edges.</p>
+        <p>The four determinants are −1, −1, −1 and 1. Their absolute values supply the four weights. Adding the products of the omitted linear forms gives the cone adjoint, which agrees with the numerator calculated from the Rees algebra.</p>
+      </details>
+    </div>
+  </section>
+  <section id="proofs" class="section resources" aria-labelledby="proofs-title">
+    <div class="wrap">
+      <p class="eyebrow">Research materials · v1.0</p>
+      <h2 id="proofs-title">The paper and its proofs</h2>
+      <p class="intro">Read the complete argument or reproduce the calculations. Each ZIP includes a README with the commands for that project.</p>
+      <div class="downloads">
+        <a href="Beyond_Positivity_v1.0.pdf"><span>Full paper</span><small>PDF · manuscript and appendices</small></a>
+        <a href="beyond-positivity/Beyond_Positivity_Aluffi_v1.0_Lean.zip" download><span>Lean proofs · Main paper</span><small>ZIP · two counterexamples · 22 modules</small></a>
+        <a href="beyond-positivity/Segre_Appendix_A_Lean.zip" download><span>Lean proofs · Appendix A</span><small>ZIP · general family · 21 modules</small></a>
+        <a href="beyond-positivity/Segre_Appendices_BCD_Checks.zip" download><span>Python checks · Appendices B–D</span><small>ZIP · exact calculations</small></a>
+      </div>
+      <p class="small">The two Lean projects use Lean and Mathlib 4.19.0. Extract each project separately. The paper gives the geometric interpretation of the formal algebra.</p>
+      <p class="resource-links"><a href="https://doi.org/10.5281/zenodo.25667359">View the Zenodo record ↗</a><a href="https://github.com/kalahari00/Conformal-Emergent-Reality-Model-CERM/tree/main/beyond-positivity">Verification files on GitHub ↗</a></p>
+    </div>
+  </section>
+  <section class="section wrap" id="citation" aria-labelledby="citation-title">
+    <p class="eyebrow">Reference</p>
+    <h2 id="citation-title">Cite the paper</h2>
+    <p class="citation">Akhtar, Salman (2026). <cite>Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators</cite>. Version 1.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.25667359">https://doi.org/10.5281/zenodo.25667359</a></p>
+    <p class="small"><a href="https://orcid.org/0009-0000-8105-9597">ORCID 0009-0000-8105-9597</a> · Paper and original verification materials under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    <details><summary>Abstract and keywords</summary>
+      <p>We disprove Aluffi’s Lorentzian conjecture (Question 1) in every degree d ≥ 2. For each of two ideals L, we derive the numerator of 1 − ζ<sub>L</sub> independently by cone triangulation and from the Rees algebra. On (ℙ²)⁵ choose a coordinate x<sub>i</sub> on factor i and take</p>
+      <p class="formula">I = (x₄x₅, x₂x₃, x₁x₃x₅), &nbsp; J = x₄x₅(x₁, x₂, x₃).</p>
+      <p>From the graph class we derive a projective bundle recurrence for the entire Segre series. We prove that every term above degree two vanishes after clearing the denominator of 1 − ζ<sub>L</sub>. The resulting quadratic homogenizes to the cone adjoint. Lean verifies both calculations and their agreement in this explicit presentation. The text gives the comparison with Chow classes.</p>
+      <p>The series differ in degree one, yet their homogenized numerators agree after exchanging t₃ and t₄. After factorial normalization, each Hessian has characteristic polynomial (λ + 1)⁴(λ² − 7λ + 1). Two positive roots rule out Lorentzianity. A second proof uses three evaluations. With one coordinate per factor, we classify failures among minimal squarefree triples with greatest common divisor one.</p>
+      <p>For m ≥ 3 generators and s shared variables, we construct (m + 1)<sup>s</sup> distinct labelled Segre series with a common numerator. Lean verifies recovery of every label from the quadratic term and the sharp failure threshold s ≥ 2. We prove that these series exhaust all possibilities for this numerator among m multihomogeneous generators on the same labelled factors. We further derive an explicit numerator formula for arbitrary monomial triples and establish that five projective factors are necessary and sufficient for a counterexample in this class.</p>
+      <p><strong>Keywords</strong> Segre zeta functions, Lorentzian polynomials, Rees algebras, monomial ideals, cone adjoints, projective bundles, Lean 4.</p>
+    </details>
+    <details><summary>BibTeX citation</summary>
+      <pre>@misc{akhtar2026beyondpositivity,
+  author = {Akhtar, Salman},
+  title = {{Beyond Positivity: Counterexamples to Aluffi's Lorentzian Conjecture for Segre Zeta Numerators}},
+  year = {2026},
+  version = {1.0},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.25667359},
+  url = {https://doi.org/10.5281/zenodo.25667359}
+}</pre>
+    </details>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap footer-row"><p>Conformal Emergent Reality Model · Salman Akhtar<br /><a href="mailto:kalahari00@gmail.com">kalahari00@gmail.com</a></p><div class="footer-links"><a href="index.html">Research hub</a><a href="https://www.youtube.com/playlist?list=PLachbSm40vp8" target="_blank" rel="noopener noreferrer">YouTube playlist</a><a href="https://independent.academia.edu/SalmanAkhtar61" target="_blank" rel="noopener noreferrer">Academia.edu</a><a href="sitemap-cerm.xml">Sitemap</a></div></div></footer>
+</body>
+</html>

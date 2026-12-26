@@ -70,6 +70,20 @@ Topics: Optional geometric inflation · Ricci curvature · Weyl curvature · QGU
 
 [Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/geometric-inflation.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_1.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.24704442)
 
+## Mathematics emerging from CERM
+
+### [Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html)
+
+*A Lean Proof via Rees Algebras and Projective Bundles* · Salman Akhtar · v1.0
+
+What can an observer infer from a few measurements? That question in CERM led to an independent problem in positive geometry. Two different inputs give the same value, 19.695. Halfway between them the value drops to 19.5. That small dip rules out a property Aluffi asked about. The paper constructs counterexamples in every degree from two upward and shows how sixteen distinct Segre series can share one numerator.
+
+[Explore the four questions](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html#guide) · [Slice the cone](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html#slice) · [Read the PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Beyond_Positivity_v1.0.pdf) · [Zenodo DOI 10.5281/zenodo.25667359](https://doi.org/10.5281/zenodo.25667359)
+
+**Proofs and verification** · [Lean 4 proofs for the two examples](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity/Beyond_Positivity_Aluffi_v1.0_Lean.zip) · [Lean 4 proofs for Appendix A](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity/Segre_Appendix_A_Lean.zip) · [Python checks for Appendices B–D](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity/Segre_Appendices_BCD_Checks.zip)
+
+The paper and its original verification materials are licensed under [CC BY 4.0](beyond-positivity/LICENSE.txt).
+
 ## Explore the mathematics
 
 **[The Cosmic Wavepacket](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/cosmic-wavepacket.html)** — Why proto-time and curvature form a quantum pair.
@@ -124,6 +138,6 @@ Questions, comments or collaboration enquiries are welcome at **[kalahari00@gmai
 
 ## About this repository
 
-This repository hosts the CERM research hub, individual paper pages and manuscript PDFs. The pages preserve direct PDF access and links to the latest Zenodo releases.
+This repository hosts the CERM research hub, individual paper pages, manuscript PDFs and verification files. The pages preserve direct PDF access and links to the latest Zenodo releases.
 
 [Sitemap](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/sitemap-cerm.xml)

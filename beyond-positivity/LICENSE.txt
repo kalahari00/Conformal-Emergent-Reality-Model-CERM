@@ -1,0 +1,16 @@
+Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators
+A Lean Proof via Rees Algebras and Projective Bundles
+
+Copyright 2026 Salman Akhtar
+https://orcid.org/0009-0000-8105-9597
+
+The author licenses the preprint, its LaTeX source, and the accompanying
+original verification materials under the Creative Commons Attribution
+4.0 International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Please credit Salman Akhtar, cite this work and version, link to the
+license and indicate any changes. Third-party works, dependencies,
+logos and trademarks remain subject to their own terms.
