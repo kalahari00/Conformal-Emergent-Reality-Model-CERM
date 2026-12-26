@@ -19,6 +19,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://doi.org/10.5281/zenodo.25667359", "url": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html", "headline": "Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators", "alternativeHeadline": "A Lean Proof via Rees Algebras and Projective Bundles", "identifier": "10.5281/zenodo.25667359", "version": "1.0", "datePublished": "2026-12-26", "author": {"@type": "Person", "name": "Salman Akhtar", "sameAs": "https://orcid.org/0009-0000-8105-9597"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Beyond_Positivity_v1.0.pdf", "encodingFormat": "application/pdf"}, "isAccessibleForFree": true, "inLanguage": "en", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
   <link rel="stylesheet" href="assets/beyond-positivity.css">
   <script defer src="assets/beyond-positivity.js"></script>
+  <link rel="stylesheet" href="assets/cone-3d.css">
+  <script defer src="assets/cone-3d.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +30,7 @@
     <div class="nav-links">
       <a href="index.html#mathematics">Mathematics</a>
       <a href="#guide">Mind map</a>
-      <a href="#slice">Cone slices</a>
+      <a href="#slice">3D cone</a>
       <a href="#proofs">PDF &amp; proofs</a>
       <a href="#citation">Cite</a>
     </div>
@@ -226,7 +228,7 @@
   <p class="eyebrow">Idea 4 of 4</p>
   <h3>Calculate the same answer two ways</h3>
   <p>Imagine finding the area of a rectangle by multiplying its sides, then checking by counting the squares inside it. The paper takes a similar approach to the formula at the heart of the counterexample.</p>
-  <p><strong>From a shape.</strong> The three products describe a shape called a cone. Split it into simpler pieces and add their contributions. <a href="#slice">See how to slice the cone ↓</a></p>
+  <p><strong>From a shape.</strong> The three products describe a shape called a cone. Split it into simpler pieces and add their contributions. <a href="#slice">Explore the cone in 3D ↓</a></p>
   <p><strong>From multiplication.</strong> Track how the products combine. A repeating rule explains why all the higher terms cancel when we clear the denominator.</p>
   <p class="takeaway">Both routes give the same numerator for each example. Lean, a computer proof assistant, checks the algebra step by step. The written proof explains why the algebra represents the geometry.</p>
   <details><summary>How do three products become a cone?</summary>
@@ -272,6 +274,71 @@
     <div class="wrap">
       <p class="eyebrow">A visual proof guide</p>
       <h2 id="slice-title">How to slice a cone</h2>
+      <div id="cone-explorer" hidden>
+        <p class="intro">Drag the cone to turn it. Move the cut to see the same four pieces at different sizes. Choose a number to see the term that piece adds to the numerator.</p>
+        <div class="cone-lab">
+          <div class="cone-view">
+            <div class="cone-toolbar">
+              <div class="cone-turn">
+                <button type="button" id="turn-left" aria-label="Rotate left" title="Rotate left">↶</button>
+                <button type="button" id="turn-right" aria-label="Rotate right" title="Rotate right">↷</button>
+              </div>
+              <button type="button" id="plan-view" aria-pressed="false">Top view</button>
+              <button type="button" id="home-view">Reset view</button>
+            </div>
+            <canvas id="cone-model" tabindex="0" aria-label="Rotatable 3D section of the cone" aria-describedby="orbit-help model-info">
+              Four regions in a rectangular slice extend to the same tip. The four numbered buttons below describe the regions and their contributions.
+            </canvas>
+            <div class="height-row">
+              <label for="slice-height">Distance from tip</label>
+              <input id="slice-height" type="range" min="30" max="100" step="1" value="84">
+              <output id="slice-percent" for="slice-height">84%</output>
+            </div>
+            <p id="orbit-help">Drag or use the arrow keys to turn. Tap a piece or press 1–4.</p>
+          </div>
+          <div class="cone-guide">
+            <div id="cone-steps" role="group" aria-label="Explore the four contributions">
+              <button type="button" data-stage="0">All</button>
+              <button type="button" data-stage="1" aria-label="Piece 1">1</button>
+              <button type="button" data-stage="2" aria-label="Piece 2">2</button>
+              <button type="button" data-stage="3" aria-label="Piece 3">3</button>
+              <button type="button" data-stage="4" aria-label="Piece 4">4</button>
+              <button type="button" data-stage="5">Sum</button>
+            </div>
+            <div class="cone-arrows">
+              <button type="button" id="previous-piece">← Back</button>
+              <button type="button" id="next-piece">Start with piece 1 →</button>
+            </div>
+            <div id="step-info" aria-live="polite" aria-atomic="true">
+              <h3 id="step-heading"></h3>
+              <p id="step-story"></p>
+              <div id="ray-strip" aria-label="The eight original rays">
+                <span>e₁</span><span>e₂</span><span>e₃</span><span>e₄</span><span>e₅</span><span>A</span><span>B</span><span>C</span>
+              </div>
+              <p id="step-rule"></p>
+              <div class="total-box">
+                <p id="sum-label"></p>
+                <p id="running-sum"></p>
+                <p id="unit-value"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p id="model-info">The original cone has six dimensions. This view shows a bounded part of a three-dimensional section through its tip. The colors match the flat diagram below. Moving the cut changes the visible areas, while the four terms stay fixed.</p>
+        <details id="model-math">
+          <summary>How do the 3D model and the formula fit together?</summary>
+          <p>Let h measure the distance along the model from its tip, with h = 1 at the far frame. In the original six coordinates, the displayed points have the form</p>
+          <p class="section-formula">h(1, 1, u, v, ½, 1), &nbsp; 0 ≤ u ≤ 1½, &nbsp; ½ ≤ v ≤ 1½.</p>
+          <p>In the top view the horizontal direction is u and the vertical direction is v. At h = 1 these are x₂ and x₃ in the flat diagram. The drawing centers each cut on a vertical axis by a shear and stretches the height for clarity. The boundaries and which pieces meet are preserved.</p>
+          <p>The six-dimensional cone has eight rays. Each original piece uses six, so two are absent. A coordinate ray eᵢ carries the label tᵢ. The other three labels come from adding the variables indicated by the rays.</p>
+          <p class="section-formula">A = t₀ + t₄ + t₅ &nbsp; · &nbsp; B = t₀ + t₂ + t₃ &nbsp; · &nbsp; C = t₀ + t₁ + t₃ + t₅</p>
+          <p>Multiply the two absent labels and weight the product by the absolute determinant of the six rays used. Those determinants are −1, −1, −1 and 1, so the four weights are all one. This is why a small patch can contribute a large term.</p>
+          <p>The result is R = t₂t₄ + (A + t₂ + t₃)C. Put U = t₀ + t₃ + t₅ and V = t₁ + t₂ + t₄. Expanding gives R = U² + UV + t₁t₂ + t₁t₄ + t₂t₄. Only t₀², t₃² and t₅² are squares, each with coefficient one. Factorial normalization halves those coefficients.</p>
+          <p><a href="#experiment">Return to the midpoint test ↑</a></p>
+        </details>
+      </div>
+      <details class="flat-guide" id="flat-guide" open>
+        <summary>See the flat diagram and a simpler example</summary>
       <p class="intro">A cone can have straight edges. Imagine four light rays leaving the same point and passing through the corners of a square. The light between them fills a cone.</p>
       <div class="slices">
         <figure aria-labelledby="cut-title">
@@ -361,6 +428,7 @@
         <p>Fix x₀ = x₁ = x₅ = 1 and x₄ = ½. Show 0 ≤ x₂ ≤ 1½ and ½ ≤ x₃ ≤ 1½. The horizontal axis is x₂ and the vertical axis is x₃. This rectangle shows a bounded part of an unbounded slice.</p>
         <p>The rule for the coefficient of ray C is max(0, ½ − x₂). It is positive to the left of x₂ = ½, giving piece 1. On the right, compare 1, x₂ and x₃. If 1 is smallest, we are in piece 2. If x₂ is smallest, we are in piece 3. If x₃ is smallest, we are in piece 4. Ties trace the shared edges.</p>
         <p>The four determinants are −1, −1, −1 and 1. Their absolute values supply the four weights. Adding the products of the omitted linear forms gives the cone adjoint, which agrees with the numerator calculated from the Rees algebra.</p>
+      </details>
       </details>
     </div>
   </section>
