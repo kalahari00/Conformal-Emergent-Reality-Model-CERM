@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators | Salman Akhtar</title>
-  <meta name="description" content="Try the midpoint test and explore four questions behind Salman Akhtar’s counterexamples to Aluffi’s Lorentzian conjecture. Includes the paper, Lean proofs and Python checks.">
+  <meta name="description" content="Salman Akhtar disproves Aluffi’s Lorentzian conjecture for Segre zeta numerators in every degree from two upward. See the proof in three numbers and explore the geometry.">
   <meta name="author" content="Salman Akhtar">
   <meta name="theme-color" content="#091627">
   <link rel="canonical" href="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators">
-  <meta property="og:description" content="Try the midpoint test and explore four questions behind Salman Akhtar’s counterexamples to Aluffi’s Lorentzian conjecture. Includes the paper, Lean proofs and Python checks.">
+  <meta property="og:description" content="Salman Akhtar disproves Aluffi’s Lorentzian conjecture for Segre zeta numerators in every degree from two upward. See the proof in three numbers and explore the geometry.">
   <meta property="og:url" content="https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/beyond-positivity.html">
   <meta name="citation_author" content="Akhtar, Salman">
   <meta name="citation_title" content="Beyond Positivity: Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators">
@@ -29,6 +29,7 @@
     <a class="brand" href="index.html" aria-label="CERM home"><span class="brand-mark" aria-hidden="true">Ω</span>CERM</a>
     <div class="nav-links">
       <a href="index.html#mathematics">Mathematics</a>
+      <a href="#experiment">Midpoint test</a>
       <a href="#video">Video</a>
       <a href="#guide">Mind map</a>
       <a href="#slice">3D cone</a>
@@ -45,17 +46,41 @@
         <h1>Beyond Positivity<span class="punctuation">:</span> <span class="full-title">Counterexamples to Aluffi’s Lorentzian Conjecture for Segre Zeta Numerators</span></h1>
         <p class="subtitle">A Lean Proof via Rees Algebras and Projective Bundles</p>
         <p class="byline">Salman Akhtar · Manuscript dated 25 December 2026</p>
+      </div>
+      <div class="result-copy">
+        <p class="eyebrow">The result</p>
+        <h2>Aluffi’s conjecture fails in every degree from two upward.</h2>
+        <p>Paolo Aluffi asked whether a family of polynomials arising from geometry always has a property called <em>Lorentzianity</em>. The paper gives two explicit quadratic counterexamples and shows how to construct others in every higher degree.</p>
+        <p><strong>Why it matters.</strong> When two sets of positive inputs give the same result, Lorentzianity guarantees that averaging the inputs gives at least as much. In the first example every term stays positive, yet the midpoint falls below both ends.</p>
+        <p>Two independent calculations, one using cones and one using Rees algebras, give the same numerator in each example. Lean 4 verifies the calculations and the failure of the test.</p>
+      </div>
+      <div class="hero-links">
         <div class="actions">
-          <a class="button primary" href="#guide">Explore the mind map <span aria-hidden="true">↓</span></a>
+          <a class="button primary" href="#experiment">See the counterexample <span aria-hidden="true">↓</span></a>
           <a class="button secondary" href="#proofs">Paper &amp; Lean proofs</a>
         </div>
         <a class="record" href="https://doi.org/10.5281/zenodo.25667359">Zenodo · 26 December 2026 · 10.5281/zenodo.25667359</a>
       </div>
+    </div>
+    <div class="wrap">
       <figure id="experiment" aria-labelledby="test-name">
         <figcaption>
-          <h2 id="test-name">A dip that settles a question</h2>
-          <p>Two settings with positive inputs give the same result. If the conjecture held, every point between them would have to stay at least that high. Look at the middle.</p>
+          <p class="eyebrow">The first counterexample</p>
+          <h2 id="test-name">A dip of 0.195 settles the question</h2>
+          <p>Both pairs of inputs give <strong>19.695</strong> in the first example. Average the two x values and the two y values to find the midpoint.</p>
+          <table class="test-data">
+            <caption>F(x, y) = 7.5x² + 9xy + 3y²</caption>
+            <thead><tr><th scope="col">Position</th><th scope="col">x</th><th scope="col">y</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Start</th><td>0.5</td><td>1.8</td><td>19.695</td></tr>
+              <tr><th scope="row">Midpoint</th><td>1</td><td>1</td><td>19.5</td></tr>
+              <tr><th scope="row">End</th><td>1.5</td><td>0.2</td><td>19.695</td></tr>
+            </tbody>
+          </table>
+          <p>If the conjecture held, the midpoint would be at least <strong>19.695</strong>. The exact answer is <strong>19.5</strong>. That single violation disproves the general claim.</p>
+          <a href="#slice">Where does 19.5 come from?</a>
         </figcaption>
+        <div class="graph-panel">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" role="img" aria-labelledby="plot-title plot-description">
   <title id="plot-title">The midpoint test</title>
   <desc id="plot-description">At the two ends the result is 19.695. At the midpoint it is 19.5, below the minimum required by log-concavity. The vertical scale shows the small difference in detail.</desc>
@@ -86,11 +111,12 @@
   <circle id="cursor" cx="240" cy="168" r="8" fill="#fff" stroke="#18584f" stroke-width="3"/>
 </svg>
         <div id="controls" hidden>
-          <label for="mix">Move the slider to change both inputs, x and y</label>
+          <label for="mix">Position between the two endpoints</label>
           <input type="range" id="mix" min="0" max="100" step="5" value="50">
           <output for="mix" id="values"><span>x = 1</span><span>y = 1</span><strong>Result 19.5</strong></output>
         </div>
-        <p class="chart-note">The vertical scale magnifies the dip of 0.195. <a href="#midpoint">Why does it matter?</a></p>
+        <p class="chart-note">The vertical scale magnifies the dip of 0.195. <a href="#midpoint">Explore the math</a></p>
+        </div>
       </figure>
     </div>
   </section>
@@ -100,8 +126,8 @@
         <div class="film-intro">
           <p class="eyebrow">Video introduction · 5:10</p>
           <h2 id="video-title">The Blueprint of a Disproof</h2>
-          <p>Why does the graph above dip in the middle when every term is positive? Watch how two examples overturn Aluffi’s conjecture.</p>
-          <p>At 3:09, the video introduces the cone. <a href="#slice">Rotate the 3D model</a> to see what each of the four pieces adds to the numerator.</p>
+          <p>How do you find a counterexample? Follow the search from three simple products to the decisive test of Aluffi’s conjecture.</p>
+          <p>At 3:09 the video introduces the cone. <a href="#slice">See how its four pieces give the formula</a> behind the graph.</p>
           <a class="button" href="https://youtu.be/9re1Qi60QEg">Watch on YouTube</a>
         </div>
         <div class="film-frame">
@@ -306,10 +332,93 @@
   </section>
   <section class="section geometry" id="slice" aria-labelledby="slice-title">
     <div class="wrap">
-      <p class="eyebrow">A visual proof guide</p>
-      <h2 id="slice-title">How to slice a cone</h2>
+      <p class="eyebrow">The geometry behind the graph</p>
+      <div class="beam-guide">
+        <div>
+          <h2 id="slice-title">Where does 19.5 come from?</h2>
+          <p>The cone shows how to <strong>build the formula</strong> tested in the graph. Dividing the cone into four pieces gives four terms. Adding them gives the numerator, the top part of a fraction.</p>
+          <h3>Why does it look like a pyramid?</h3>
+          <p>Imagine light spreading from a single point. Shine it through a circle and the beam is round. Shine it through a rectangle and the beam has flat sides. Both are cones because every ray starts at the same tip and continues beyond the opening.</p>
+        </div>
+        <figure class="beam-comparison">
+          <svg viewBox="0 0 520 246" role="img" aria-labelledby="beam-title beam-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="beam-title">Two ways to see a cone</title>
+            <desc id="beam-desc">Light from a point passes through a circle on the left and a rectangle on the right. The two beams extend along the dashed lines. A short part of the rectangular beam looks like a pyramid.</desc>
+            <defs>
+              <linearGradient id="beam-light" x1="0" x2="0" y1="0" y2="1">
+                <stop stop-color="#ffdb99" stop-opacity=".8"/>
+                <stop offset=".48" stop-color="#b6eafb" stop-opacity=".39"/>
+                <stop offset="1" stop-color="#6bafeb" stop-opacity=".08"/>
+              </linearGradient>
+              <radialGradient id="tip-glow">
+                <stop stop-color="#ffeac4" stop-opacity=".92"/>
+                <stop offset="1" stop-color="#e6a95c" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="beam-cut" x1=".15" x2=".8" y1="0" y2="1">
+                <stop stop-color="#b4faed"/><stop offset="1" stop-color="#4fbea9"/>
+              </linearGradient>
+            </defs>
+            <g fill="url(#beam-light)" stroke="#b4d2e9" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M128 24L49.52 144.8A80 25 0 1 0 206.48 144.8Z"/>
+              <path d="M391 24L293 158L422 184L489 147Z" stroke="none"/>
+              <path d="M293 158L391 24L489 147" fill="none"/>
+              <path d="M391 24L360 121" stroke-dasharray="5 5"/>
+              <path d="M293 158L391 24L422 184Z" fill="#a9e8ff" fill-opacity=".11" stroke="none"/>
+            </g>
+            <g stroke="#b7ccdf" stroke-dasharray="4 6" stroke-linecap="round" stroke-width="1.8">
+              <path d="M49.52 144.8L21.27 188.3M206.48 144.8L234.73 188.3M293 158L267.52 192.84M489 147L514.48 178.98M422 184L426.65 208"/>
+            </g>
+            <g fill="url(#beam-cut)" stroke="#d1fff6" stroke-width="2">
+              <ellipse cx="128" cy="149.8" rx="80" ry="25"/>
+              <path d="M293 158L360 121L489 147L422 184Z"/>
+            </g>
+            <path d="M391 24L422 184" stroke="#f5faff" stroke-opacity=".7" stroke-width="2"/>
+            <g fill="url(#tip-glow)"><circle cx="128" cy="24" r="24"/><circle cx="391" cy="24" r="24"/></g>
+            <g fill="#ffedc9"><circle cx="128" cy="24" r="5"/><circle cx="391" cy="24" r="5"/></g>
+            <g text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="21" fill="#e2f3ff">
+              <text x="128" y="235">Round opening</text>
+              <text x="391" y="235">Rectangular opening</text>
+            </g>
+          </svg>
+          <figcaption>The dashed lines show where the light continues.</figcaption>
+        </figure>
+      </div>
+      <div class="cone-purpose">
+        <div>
+          <h3>Four colors, four contributions</h3>
+          <p>The cone in the first example has six dimensions. The pyramid below frames a small three-dimensional part of it. The colored rectangle cuts across all four pieces. Its edges mark the limits of our view.</p>
+          <p>Each input in the graph, x or y, stands for three variables. At the midpoint all six equal 1. The smallest patch, shown in gold, contributes the most. Its two factors are 3 and 4, so it adds <strong>12</strong>. What counts is which rays form the piece.</p>
+        </div>
+        <div class="midpoint-sum">
+          <svg viewBox="0 0 240 160" role="img" aria-labelledby="top-name top-summary" xmlns="http://www.w3.org/2000/svg">
+            <title id="top-name">Contributions at the midpoint, seen from above</title>
+            <desc id="top-summary">At the midpoint the green piece on the left adds one, the small gold patch adds twelve, and the blue and purple pieces each add four.</desc>
+            <g stroke="#12253c" stroke-width="3" stroke-linejoin="round">
+              <path d="M0 0H80V160H0Z" fill="#9ce8d1"/>
+              <path d="M160 0H240V80H160Z" fill="#ffcf83"/>
+              <path d="M80 0H160V80L80 160Z" fill="#9acfff"/>
+              <path d="M80 160L160 80H240V160Z" fill="#d1bafd"/>
+            </g>
+            <g fill="#091627" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700">
+              <text x="40" y="88">+1</text><text x="200" y="48">+12</text>
+              <text x="116" y="62">+4</text><text x="181" y="130">+4</text>
+            </g>
+          </svg>
+        <div class="sum-work">
+          <span class="work-label">Add the four terms</span>
+          <div class="numeric-sum" aria-label="Piece 1 adds 1, piece 2 adds 12, piece 3 adds 4, piece 4 adds 4. The sum is 21.">
+            <span data-part="1">1</span> + <span data-part="2">12</span> + <span data-part="3">4</span> + <span data-part="4">4</span> = <strong>21</strong>
+          </div>
+        </div>
+        <div class="sum-work">
+          <span class="work-label">Apply the normalization</span>
+          <div class="numeric-sum">21 <span class="math-minus">−</span> 3 × ½ = <strong>19.5</strong></div>
+        </div>
+          <p>Aluffi’s test halves the coefficients of three square terms. Each square equals 1 here. Subtracting three halves gives the graph’s midpoint.</p>
+        </div>
+      </div>
       <div id="cone-explorer" hidden>
-        <p class="intro">Drag the cone to turn it. Move the cut to see the same four pieces at different sizes. Choose a number to see the term that piece adds to the numerator.</p>
+        <p class="intro">Select a piece to see its contribution and the running total through that step. Move the cut to see why the areas can change while the sum stays fixed.</p>
         <div class="cone-lab">
           <div class="cone-view">
             <div class="cone-toolbar">
@@ -320,15 +429,15 @@
               <button type="button" id="plan-view" aria-pressed="false">Top view</button>
               <button type="button" id="home-view">Reset view</button>
             </div>
-            <canvas id="cone-model" tabindex="0" aria-label="Rotatable 3D section of the cone" aria-describedby="orbit-help model-info">
+            <canvas id="cone-model" tabindex="0" aria-label="3D window through four parts of the cone. Select a numbered part to explore its contribution." aria-describedby="orbit-help model-info">
               Four regions in a rectangular slice extend to the same tip. The four numbered buttons below describe the regions and their contributions.
             </canvas>
             <div class="height-row">
-              <label for="slice-height">Distance from tip</label>
+              <label for="slice-height">Cut position</label>
               <input id="slice-height" type="range" min="30" max="100" step="1" value="84">
               <output id="slice-percent" for="slice-height">84%</output>
             </div>
-            <p id="orbit-help">Drag or use the arrow keys to turn. Tap a piece or press 1–4.</p>
+            <p id="orbit-help">Drag or use the arrows to rotate. Select a patch or press 1–4.</p>
           </div>
           <div class="cone-guide">
             <div id="cone-steps" role="group" aria-label="Explore the four contributions">
@@ -346,6 +455,7 @@
             <div id="step-info" aria-live="polite" aria-atomic="true">
               <h3 id="step-heading"></h3>
               <p id="step-story"></p>
+              <div class="ray-key" id="ray-key">The eight rays of the original cone</div>
               <div id="ray-strip" aria-label="The eight original rays">
                 <span>e₁</span><span>e₂</span><span>e₃</span><span>e₄</span><span>e₅</span><span>A</span><span>B</span><span>C</span>
               </div>
@@ -358,16 +468,19 @@
             </div>
           </div>
         </div>
-        <p id="model-info">The original cone has six dimensions. This view shows a bounded part of a three-dimensional section through its tip. The colors match the flat diagram below. Moving the cut changes the visible areas, while the four terms stay fixed.</p>
+        <p id="model-info"><strong>Try the top view.</strong> Move the cut toward the tip. All four patches shrink together. Their areas change, but the gold piece still contributes 12. <a href="#experiment">Compare with the midpoint graph</a>, where moving the slider changes the inputs themselves.</p>
         <details id="model-math">
           <summary>How do the 3D model and the formula fit together?</summary>
           <p>Let h measure the distance along the model from its tip, with h = 1 at the far frame. In the original six coordinates, the displayed points have the form</p>
           <p class="section-formula">h(1, 1, u, v, ½, 1), &nbsp; 0 ≤ u ≤ 1½, &nbsp; ½ ≤ v ≤ 1½.</p>
           <p>In the top view the horizontal direction is u and the vertical direction is v. At h = 1 these are x₂ and x₃ in the flat diagram. The drawing centers each cut on a vertical axis by a shear and stretches the height for clarity. The boundaries and which pieces meet are preserved.</p>
-          <p>The six-dimensional cone has eight rays. Each original piece uses six, so two are absent. A coordinate ray eᵢ carries the label tᵢ. The other three labels come from adding the variables indicated by the rays.</p>
+          <p>The three monomials in the first example determine three directions A, B and C. Together with the five coordinate directions they give eight rays starting at the tip. Each original piece uses six, so two are absent. The four edges of the pyramid only frame the viewing window. A coordinate ray eᵢ carries the label tᵢ. The other three labels come from adding the variables indicated by the rays.</p>
           <p class="section-formula">A = t₀ + t₄ + t₅ &nbsp; · &nbsp; B = t₀ + t₂ + t₃ &nbsp; · &nbsp; C = t₀ + t₁ + t₃ + t₅</p>
           <p>Multiply the two absent labels and weight the product by the absolute determinant of the six rays used. Those determinants are −1, −1, −1 and 1, so the four weights are all one. This is why a small patch can contribute a large term.</p>
           <p>The result is R = t₂t₄ + (A + t₂ + t₃)C. Put U = t₀ + t₃ + t₅ and V = t₁ + t₂ + t₄. Expanding gives R = U² + UV + t₁t₂ + t₁t₄ + t₂t₄. Only t₀², t₃² and t₅² are squares, each with coefficient one. Factorial normalization halves those coefficients.</p>
+          <p>To get the opening graph, first normalize the six-variable polynomial. Then set t₀ = t₃ = t₅ = x and t₁ = t₂ = t₄ = y. This gives</p>
+          <p class="section-formula">F(x, y) = 7.5x² + 9xy + 3y².</p>
+          <p>At x = y = 1 the calculation gives 7.5 + 9 + 3 = 19.5. This is the same value we found from the four colors.</p>
           <p><a href="#experiment">Return to the midpoint test ↑</a></p>
         </details>
       </div>

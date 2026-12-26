@@ -14,24 +14,24 @@
   const pieces = [
     {color:'#9ce8d1', vertices:[[0,.5],[.5,.5],[.5,1.5],[0,1.5]],
      omit:[1,3], term:'t₂t₄', factors:'1 × 1', value:1,
-     heading:'Two coordinate rays',
-     story:'Piece 1 leaves out e₂ and e₄. The little numbers tell us which variables to use. We take t₂ from the first ray and t₄ from the second.',
-     rule:'Multiply the two labels. The first term is t₂t₄.'},
+     heading:'Piece 1 adds 1',
+     story:'The green patch belongs to a piece that uses six of the eight rays. The two missing rays, e₂ and e₄, are highlighted below.',
+     rule:'The labels for e₂ and e₄ are t₂ and t₄. Multiply them. At the midpoint, both equal 1.'},
     {color:'#ffcf83', vertices:[[1,1],[1.5,1],[1.5,1.5],[1,1.5]],
      omit:[5,7], term:'AC', factors:'3 × 4', value:12,
-     heading:'Two sums multiply',
-     story:'Piece 2 leaves out A and C. Each stands for a sum. A = t₀ + t₄ + t₅ and C = t₀ + t₁ + t₃ + t₅.',
-     rule:'Add AC. With every input set to 1, A is 3 and C is 4, so this piece adds 12.'},
+     heading:'Piece 2 adds 12',
+     story:'The smallest patch gives the largest contribution. Its piece leaves out A and C. Their labels are sums of three and four inputs.',
+     rule:'A = t₀ + t₄ + t₅ = 3 and C = t₀ + t₁ + t₃ + t₅ = 4 at the midpoint. Their product is 12.'},
     {color:'#9acfff', vertices:[[.5,.5],[1,1],[1,1.5],[.5,1.5]],
      omit:[1,7], term:'t₂C', factors:'1 × 4', value:4,
-     heading:'A variable times a sum',
-     story:'Piece 3 leaves out e₂ and C. The first label is t₂. The other is the same sum C = t₀ + t₁ + t₃ + t₅ that appeared in piece 2.',
-     rule:'Add t₂C. With all inputs set to 1, that adds 4 to the running total.'},
+     heading:'Piece 3 adds 4',
+     story:'The blue patch belongs to a piece that leaves out e₂ and C. Their labels are t₂ and the four-input sum C.',
+     rule:'At the midpoint, t₂ = 1 and C = 4. Their product adds 4 to the running total.'},
     {color:'#d1bafd', vertices:[[.5,.5],[1.5,.5],[1.5,1],[1,1]],
      omit:[2,7], term:'t₃C', factors:'1 × 4', value:4,
-     heading:'One label changes',
-     story:'Piece 4 leaves out e₃ and C. Compare it with piece 3 across the diagonal. The label t₂ changes to t₃, while C stays the same.',
-     rule:'Add t₃C. All four pieces now contribute to the numerator R.'}
+     heading:'Piece 4 adds 4',
+     story:'Across the diagonal, the purple piece leaves out e₃ and C. Compared with piece 3, one label changes from t₂ to t₃.',
+     rule:'At the midpoint t₃ also equals 1, so this product adds another 4. All four pieces are now in the sum.'}
   ]
   const stepButtons = Array.from(el('cone-steps').querySelectorAll('button'))
   const rays = Array.from(el('ray-strip').children)
@@ -61,21 +61,26 @@
     prev.disabled = index === 0
     next.textContent = ['Start with piece 1 →','Add piece 2 →','Add piece 3 →','Add piece 4 →','See the sum →','Start again ↻'][index]
     el('step-info').style.setProperty('--active', piece ? piece.color : '#9ce8d1')
-    el('ray-strip').hidden = final
+    el('ray-strip').hidden = !piece
+    const key=el('ray-key')
+    if (key) {
+      key.hidden = !piece
+      key.textContent = piece ? 'Two missing rays · piece ' + index : ''
+    }
     rays.forEach((ray,i) => {
       const omitted = piece && piece.omit.includes(i)
       ray.classList.toggle('left-out',Boolean(omitted))
       ray.title = !piece ? '' : omitted ? 'Left out' : 'Used in this piece'
     })
     el('step-heading').textContent = piece ? piece.heading :
-      final ? 'How 21 becomes 19.5' : 'Eight rays, one rule'
+      final ? 'How 21 becomes 19.5' : 'Why do the colors matter?'
     el('step-story').textContent = piece ? piece.story : final
-      ? 'The last three terms all contain C. Grouping them gives R = t₂t₄ + (A + t₂ + t₃)C. When all six inputs are 1, the four pieces give 1 + 12 + 4 + 4 = 21.'
-      : 'The original cone has eight rays. Each of its four pieces uses six. To find what a piece adds, look for the two rays it leaves out.'
+      ? 'At the midpoint each input equals 1, so the four terms give 1 + 12 + 4 + 4 = 21. The test calls for one more step.'
+      : 'A ray is a direction from the tip. The original six-dimensional cone has eight defining rays. Each color represents a piece that uses six of them. The other two give us the numbers to multiply.'
     el('step-rule').textContent = piece ? piece.rule : final
-      ? 'Aluffi’s test uses a normalized numerator. It halves the coefficients of the three squares t₀², t₃² and t₅². At these inputs that takes away ½ three times.'
-      : 'Multiply the labels of those two rays. Each piece has weight one here, regardless of its size. Start with piece 1.'
-    el('sum-label').textContent = !index ? 'What we are building' : final ? 'Before normalization' :
+      ? 'Halve the coefficients of the three square terms t₀², t₃² and t₅². This subtracts ½ three times. The result falls below the required 19.695.'
+      : 'Start with piece 1 or choose the gold patch to see why the smallest region adds 12. The size of the patch has no effect on the calculation.'
+    el('sum-label').textContent = !index ? 'Each color adds one term' : final ? 'Before normalization' :
       index === 4 ? 'Complete numerator' : 'Running sum · ' + index + ' of 4'
     const sum = el('running-sum')
     sum.textContent = ''
@@ -88,14 +93,16 @@
       }
       sum.appendChild(part)
     }
-    add(!index || count === 4 ? 'R =' : 'Sum =')
+    if (index) add(count === 4 ? 'R =' : 'Sum =')
     pieces.slice(0,count || 4).forEach((p,i) => {
       if (i) add('+')
-      add(p.term, !piece || i === index-1 ? p.color : '')
+      add(!index ? String(p.value) : p.term, !piece || i === index-1 ? p.color : '')
+      if (!index) sum.lastChild.classList.add('numeral')
     })
+    if (!index) add('= 21')
     const before = pieces.slice(0,Math.max(0,count-1)).reduce((n,p) => n+p.value,0)
     el('unit-value').textContent = !index
-      ? 'Set each t to 1 to follow the arithmetic at each step.'
+      ? 'Halving three square terms gives 21 − 1.5 = 19.5, the midpoint of the graph.'
       : final ? '21 − 3 × ½ = 19.5, the midpoint in the opening graph.'
       : 'With each t = 1, ' + (before ? before + ' + ' : '') + piece.factors + ' = ' + (before + piece.value) + '.'
     hover = -1
@@ -180,7 +187,16 @@
     labels=[]
 
     // The dark wireframe marks the fixed h=1 boundary, beyond the cut.
-    fill(base,'#254a68',.24)
+    // The window has a far frame for reference. The beam continues beyond it.
+    if (!overhead) outline.forEach((p,i)=>{
+      const far=project(p,1.23)
+      const mid=project(p,1.02)
+      const gradient=ctx.createLinearGradient(mid[0],mid[1],far[0],far[1])
+      gradient.addColorStop(0,'#bfdfed')
+      gradient.addColorStop(1,'#bfdfed00')
+      line([base[i],far],gradient,1.55,[4,4])
+    })
+    fill(base,'#254a68',.19)
     for (let k=1;k<12;k++) {
       const u=1.5*k/12
       line([project([u,.5],1),project([u,1.5],1)],'#31516b',.8)
@@ -244,6 +260,19 @@
       ctx.fillText('Tip',tip[0]+13,tip[1])
     }
     if (t>.45) cut.forEach(p=>dot(p,2.7,'white'))
+    // Point to the actual cross-section without covering the selectable areas.
+    if (pitch>17 && pitch<60 && t>.5) {
+      const edge=cut.reduce((a,b)=>a[0]>b[0]?a:b)
+      if (width-edge[0]>73 && edge[1]>34) {
+        const x=edge[0]+20,y=edge[1]-18
+        line([edge,[x,y]],'#c3e2ee',1.2)
+        ctx.fillStyle='#e6f7ff'
+        ctx.textAlign='left'
+        ctx.textBaseline='middle'
+        ctx.font='500 13px system-ui, sans-serif'
+        ctx.fillText('Slice',x+5,y)
+      }
+    }
     const mids=targets.map(center)
     const sep=Math.min(...mids.flatMap((a,i)=>mids.slice(i+1).map(b=>Math.hypot(a[0]-b[0],a[1]-b[1]))))
     const r=Math.min(width<360?12:15,sep*.41)
@@ -385,7 +414,6 @@
   if (window.ResizeObserver) new ResizeObserver(schedule).observe(canvas)
   setStage(0)
   changeHeight()
-  el('slice-title').textContent='Build the numerator in 3D'
   el('slice').classList.add('has-model')
   el('flat-guide').open=false
   root.hidden=false

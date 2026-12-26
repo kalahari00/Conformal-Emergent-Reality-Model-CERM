@@ -164,3 +164,63 @@
   #cone-explorer { display:none }
   #slice .flat-guide { display:block }
 }
+
+/* Introduce the geometry with two familiar cross sections. */
+.beam-guide { display:grid; grid-template-columns:1.12fr 1fr; gap:3.5rem; align-items:center }
+.beam-guide p,.cone-purpose p { color:#d9e7f6; line-height:1.55; margin-bottom:.95rem }
+.beam-guide strong,.cone-purpose strong { color:var(--mint) }
+.beam-guide h3 { margin-top:1.45rem }
+.beam-comparison { padding:1rem 1.35rem; background:radial-gradient(ellipse at 50% 40%,#1a3952,#102238 77%) }
+.beam-comparison svg { margin:0 }
+.beam-comparison figcaption { text-align:center; color:#c7d8e8; font-size:.89rem; margin:.7rem auto 0 }
+.cone-purpose { margin:1.4rem 0; padding-top:1.6rem; border-top:1px solid #324d63; display:grid; grid-template-columns:1.12fr 1fr; align-items:center; column-gap:3.5rem }
+.cone-purpose strong { color:#ffcf83 }
+.midpoint-sum { display:grid; grid-template-columns:.9fr 1.15fr; align-items:center; border:1px solid #37516a; background:#12253c; padding:1.1rem 1.25rem; border-radius:10px; gap:.78rem 1.5rem }
+.midpoint-sum svg { display:block; width:100%; grid-row:1 / 3 }
+.midpoint-sum p { margin:0; grid-column:1/-1; color:#d6e5f4; font-size:.94rem; line-height:1.45; border-top:1px solid #415b72; padding-top:.8rem }
+.math-minus { font-family:Arial,"DejaVu Sans",sans-serif }
+.work-label,.ray-key { font-size:.75rem; font-weight:650; color:#b3cbe1; letter-spacing:.09em; text-transform:uppercase }
+.numeric-sum { font:clamp(1.45rem,2.18vw,1.95rem)/1.5 Georgia,serif; margin-top:.12rem; white-space:nowrap; word-spacing:.04em }
+.numeric-sum [data-part] { border-bottom:2px solid currentColor }
+.numeric-sum [data-part="1"],.numeric-sum strong { color:#9ce8d1 }
+.numeric-sum [data-part="2"] { color:#ffcf83 }
+.numeric-sum [data-part="3"] { color:#9acfff }
+.numeric-sum [data-part="4"] { color:#d1bafd }
+#model-info a { color:var(--mint); text-decoration:underline; text-underline-offset:.19em }
+#cone-explorer .intro { max-width:96ch; margin-bottom:1.1rem; font-size:1rem; line-height:1.55 }
+.ray-key { margin:0 0 .3rem; font-size:.7rem }
+#step-info .left-out { box-shadow:0 0 0 1px #fff8 }
+#running-sum .numeral { font-family:Georgia,serif; font-size:1.16em; font-variant-numeric:tabular-nums }
+@media(max-width:1080px) {
+  .beam-guide,.cone-purpose { gap:0 1.5rem; grid-template-columns:1fr 1fr }
+  .midpoint-sum { gap:.75rem 1rem }
+  .numeric-sum { font-size:1.4rem }
+  .work-label { font-size:.68rem }
+}
+@media(max-width:770px) {
+  .beam-guide,.cone-purpose { display:block }
+  .beam-guide p,.cone-purpose p { font-size:1rem }
+  .beam-comparison { padding:.65rem .75rem }
+  .beam-comparison figcaption { font-size:.81rem; margin-top:.52rem }
+  .cone-purpose { border:0; padding:0; margin-top:1.45rem }
+  .midpoint-sum { margin:1rem 0 1.23rem; padding:1rem; gap:.7rem 1rem }
+  .midpoint-sum p { font-size:.91rem; margin:0 }
+  .beam-guide h3,.cone-purpose h3 { font-size:1.48rem }
+}
+@media(max-width:440px) {
+  .midpoint-sum { grid-template-columns:minmax(0,1fr) auto; padding:.82rem; gap:.7rem }
+  .work-label { font-size:.64rem; letter-spacing:.05em }
+  .numeric-sum { font-size:1.17rem }
+}
+@media(max-width:365px) {
+  .midpoint-sum { grid-template-columns:1fr; text-align:center }
+  .midpoint-sum svg { width:68%; margin:auto; grid-row:auto }
+  .work-label { font-size:.7rem }
+  .numeric-sum { font-size:1.36rem }
+  .midpoint-sum p { text-align:left }
+}
+@media print {
+  .beam-guide,.cone-purpose,.midpoint-sum { display:block }
+  .beam-guide p,.cone-purpose p,.midpoint-sum p,.beam-guide strong,.numeric-sum strong,.cone-purpose strong,.numeric-sum [data-part],.work-label { color:black }
+  .midpoint-sum { background:white }
+}

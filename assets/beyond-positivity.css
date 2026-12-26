@@ -278,3 +278,63 @@ pre { white-space:pre-wrap; font-size:.9rem; background:white; padding:1rem; ove
   table,.formula,.calculation { break-inside:avoid }
   .reader article { margin-block:2rem !important }
 }
+
+
+/* Explain the claim and the test before the controls. */
+.hero .result-copy { padding-left:clamp(1.5rem,3.4vw,3rem); border-left:1px solid #365069 }
+.result-copy h2 { font-size:clamp(1.75rem,2.54vw,2.35rem); line-height:1.16 }
+.result-copy p:not(.eyebrow),#experiment figcaption p:not(.eyebrow) { color:#d6e5f5; line-height:1.54; font-size:1.01rem; margin-bottom:.95rem }
+.result-copy p:last-child { margin-bottom:0 }
+.result-copy strong,#experiment strong { color:var(--mint) }
+.hero>.wrap:last-child { padding-bottom:3rem }
+#experiment { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); align-items:center; gap:clamp(1.5rem,4vw,4rem); padding:clamp(1.2rem,3vw,2.7rem) }
+#experiment figcaption h2 { font-size:clamp(1.7rem,2.6vw,2.28rem); margin-bottom:.85rem }
+#experiment figcaption a { font-size:.96rem; font-weight:600 }
+#experiment .eyebrow { font-size:.76rem; margin-bottom:.65rem }
+#experiment svg { margin:0 auto .35rem }
+#experiment .test-data { width:100%; font-variant-numeric:tabular-nums; margin:1rem 0; background:transparent; color:#f6f9fd; border:0; border-collapse:collapse }
+.test-data caption { color:#f3fbfe; padding-bottom:.65rem; text-align:center; font:1.2rem/1.4 Georgia,serif }
+#experiment .test-data th,#experiment .test-data td { font-size:.94rem; padding:.28rem .6rem; text-align:right; color:inherit; background:transparent; border:0; border-bottom:1px solid #395069 }
+#experiment .test-data th:first-child { text-align:left }
+#experiment .test-data thead { background:#1b314a; color:#e5effa }
+#experiment .test-data tbody tr:nth-child(2) { background:#1d414a; color:var(--mint); font-weight:650 }
+#experiment .test-data tr:not(:nth-child(2)) td:last-child { color:#ffda98 }
+#controls label { color:#d3e3f2 }
+@media(max-width:955px) {
+  .nav-links { gap:.55rem 1rem }
+  .hero .result-copy { padding-left:1.3rem }
+  #experiment .test-data th,#experiment .test-data td { padding:.3rem .34rem }
+}
+@media(max-width:770px) {
+  .hero .result-copy { border:0; border-top:1px solid #365069; padding:1.65rem 0 0 }
+  .hero .hero-grid { gap:1.65rem; padding:2rem 0 }
+  #experiment { grid-template-columns:minmax(0,1fr); gap:1.45rem; padding:1.16rem }
+  .hero>.wrap:last-child { padding-bottom:2rem }
+  .hero .byline { margin-top:1rem }
+  .hero .actions { margin:1rem 0 .75rem }
+  #experiment .test-data th,#experiment .test-data td { font-size:.9rem; padding:.35rem .3rem }
+}
+@media (max-width:375px) {
+  #experiment { padding:.82rem }
+  #experiment .test-data th,#experiment .test-data td { font-size:.83rem; padding:.25rem .17rem }
+}
+@media print {
+  .hero .result-copy { padding:0; border:none }
+  .hero .result-copy p:not(.eyebrow),.hero .result-copy strong { color:black }
+  #experiment { display:none }
+}
+
+@media (min-width:771px) {
+  .hero-grid { grid-template-rows:auto auto; row-gap:0 }
+  .hero-grid > :first-child { align-self:end }
+  .hero-links { grid-area:2 / 1; align-self:start }
+  .result-copy { grid-area:1 / 2 / 3 / 3 }
+}
+.hero .byline { margin-bottom:0 }
+@media (max-width:770px) {
+  .hero-grid .hero-links .actions { margin-top:0 }
+  .hero .hero-grid { gap:1.3rem }
+  .hero .result-copy { padding-top:1.25rem }
+  .hero .hero-grid .eyebrow { letter-spacing:.1em; font-size:.69rem; margin-bottom:.65rem }
+  .hero-grid .byline { font-size:.83rem }
+}
