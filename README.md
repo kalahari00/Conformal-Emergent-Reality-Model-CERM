@@ -18,7 +18,7 @@ The field **Ω = φχ** combines a local geometric response with **Chronos**, ac
 
 ## Read the papers
 
-Start with **Unfreezing Time and Mass**, then follow the topic that interests you. Each paper page has a short introduction, an explanatory graphic, the full abstract and citation details. The direct PDFs are the hosted versions; the Zenodo links lead to the latest revisions.
+Start with **Unfreezing Time and Mass**, then follow the topic that interests you. Each paper page has a short introduction, an explanatory graphic, the full abstract and citation details. The direct PDFs are the hosted versions. Each Zenodo link identifies the release or the latest revision as labelled.
 
 ### 1. Unfreezing Time and Mass
 
@@ -69,6 +69,22 @@ Topics: Pulsar timing · Vector dark matter · Scalar–tensor gravity.
 Topics: Optional geometric inflation · Ricci curvature · Weyl curvature · QGUP · Chronos · Homogeneous shear.
 
 [Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/geometric-inflation.html) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Geometric_Inflation_from_Seed_to_a_Natural_Exit_v1_1.pdf) · [Latest version on Zenodo](https://doi.org/10.5281/zenodo.24704442)
+
+### 7. Entangling Time in Quantum Mechanics: An Internal Clock, Dynamical Mass and the Measurement Problem
+
+**Can geometry remember where a mass was?** Explore how a mass leaves a record in an internal clock. Adjust the phase in a two-path experiment and see what happens to interference.
+
+Salman Akhtar · v1.0 · 27 December 2026 · [DOI 10.5281/zenodo.25694060](https://doi.org/10.5281/zenodo.25694060)
+
+[Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/entangling-time.html) · [Try the experiment](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/entangling-time.html#experiment) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/Entangling_Time_v1.0.pdf)
+
+### 8. Positive Geometry: From Curvature Histories to Quantum Records
+
+**What do two clocks forget?** Swap the order of two stretches of a journey. See how the two clock laws of CERM give rise to positive geometry and how five measurements can recover a shape.
+
+Salman Akhtar · v1.0 · 27 December 2026 · [DOI 10.5281/zenodo.25694268](https://doi.org/10.5281/zenodo.25694268)
+
+[Story, abstract & citation](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/positive-geometry.html) · [Try the experiment](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/positive-geometry.html#experiment) · [Direct PDF](https://kalahari00.github.io/Conformal-Emergent-Reality-Model-CERM/CERM_Positive_Geometry_v1.0.pdf)
 
 ## Mathematics emerging from CERM
 
